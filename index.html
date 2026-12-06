@@ -10,6 +10,16 @@ html.moab-loading body{visibility:visible!important}html.moab-loading{background
 @media(max-width:700px){.accessBar{position:sticky;top:0;z-index:20;background:#071018;padding:6px 0}.accessNote{width:100%}}
 <style>.cover[tabindex],.miniCover[tabindex]{cursor:pointer}.cover[tabindex]:focus,.miniCover[tabindex]:focus{outline:3px solid var(--accent);outline-offset:-3px}.offlineBadge{display:inline-block;margin-left:6px;padding:3px 6px;border-radius:6px;border:1px solid var(--line);font-size:9px}.photoTools{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.photoBtn{cursor:pointer}.photoBtn input{display:none}
 </style></style><style>.highContrast{--bg:#000;--panel:#000;--panel2:#111;--line:#fff;--text:#fff;--muted:#eee;--accent:#ffeb3b}.highContrast .btn.primary{color:#000}.highContrast .tab,.highContrast .panel,.highContrast .card{border-width:2px}.statusDot{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid rgba(255,255,255,.7);box-shadow:0 0 0 2px rgba(0,0,0,.25);vertical-align:-2px;margin-right:4px}.statusDot.green{background:#31d17b}.statusDot.yellow{background:#ffd34d}.statusDot.red{background:#ef4b55}.statusDot.black{background:#050505}.statusLegend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:11px;color:var(--muted)}.statusLegend span{white-space:nowrap}.pendingGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.pendingCard{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:9px;display:flex;gap:9px;align-items:center}.pendingThumb{width:74px;height:74px;flex:0 0 74px;border-radius:8px;overflow:hidden;background:#071017;display:flex;align-items:center;justify-content:center}.pendingThumb img{width:100%;height:100%;object-fit:cover}.pendingThumb .disc{width:54px;height:54px}.pendingInfo{min-width:0}.pendingInfo b{font-size:11px}.pendingInfo .pTitle{font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pendingWhy{font-size:9px;color:var(--muted);line-height:1.35;margin-top:4px}.pendingActions{display:flex;gap:5px;margin-top:6px}.pendingActions .small{padding:5px 6px}@media(max-width:900px){.pendingGrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.pendingGrid{grid-template-columns:1fr}}
+</style><style id="moab-critico-v1">
+/* V16.24 — estilo crítico anti-flash: pinta a primeira tela escura (mogno) e
+   o pergaminho quente já na primeira pintura, antes dos blocos tardios
+   carregarem. Mesmos valores dos blocos finais; só antecipa a pintura. */
+@media screen{
+html{background:#2B1B12!important}
+body{background:linear-gradient(180deg,#E7D2A4,#DCC491 55%,#E7D2A4)!important}
+.moabInstallHint,#moabHomeSearch .moabSearchCard,#moabHomeDashboard .moabDashCard,.moabDashCard,#moabHomeRail{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;color:#F4EFE6!important}
+.mainHeader,.heroVinyl{background:linear-gradient(180deg,#E2C896,#D3B87E)!important}
+}
 </style><style id="photo-assistant-css">.photoAssistantGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.photoAssistantCard{background:#0b1620;border:1px solid var(--line);border-radius:12px;padding:10px}.photoAssistantCard.priority{border-color:#8b4b54}.photoAssistantTop{display:flex;justify-content:space-between;gap:8px;align-items:center}.photoAssistantTop b{font-size:12px}.photoNeed{display:flex;align-items:center;gap:7px;margin-top:8px;padding:7px;border:1px solid var(--line);border-radius:8px;background:#08131c}.photoNeed.done{border-color:#295b45;background:#10271d}.photoNeed .thumb{width:48px;height:48px;border-radius:6px;background:#071017;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none}.photoNeed img{width:100%;height:100%;object-fit:cover}.photoNeed small{display:block;color:var(--muted);font-size:9px}.photoNeed strong{font-size:10px}.photoProgress{height:8px;background:#071017;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:7px}.photoProgress>i{display:block;height:100%;background:var(--ok)}.photoQueueBar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.photoBig{font-size:16px;font-weight:900}.photoAssistantActions{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}@media(max-width:900px){.photoAssistantGrid{grid-template-columns:1fr 1fr}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.photoAssistantGrid{grid-template-columns:1fr}} </style><style id="moab-brand-design-v1">
 :root{
  --bg:#0b0d0f;--panel:#121518;--panel2:#191d20;--line:#30363a;--text:#f4f0e8;--muted:#a9aaa6;
@@ -3793,6 +3803,72 @@ body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroCount,body.hi
 body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast #moabHomeSearch .moabAllBtn{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
 body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
 body.highContrast .moabInstallHint small,body.highContrast #moabHomeSearch .moabSearchSub,body.highContrast #moabHomeRail .railBtn.primary,body.highContrast #moabHomeRail .railBtn.primary small{color:#fff!important}
+}
+</style>
+<style id="moab-pergaminho-vivo-v1">
+/* V16.24 — PERGAMINHO VIVO (fechamento da V16.23, conferida em tela real).
+   Diagnóstico das 3 causas, encontradas no código:
+   1. PERGAMINHO INVISÍVEL: a vinheta da V16.23 vivia no `body` com
+      `background-attachment:fixed` — o Chrome de celular IGNORA o fixed no
+      body, e o gradiente (dimensionado em % da ALTURA TOTAL do documento,
+      ~5000 px) esticava a página inteira: o anel escuro caía milhares de
+      pixels abaixo da primeira tela, e a primeira viewport só via o centro
+      transparente + a base bege plana. Além disso o painel do cabeçalho é
+      opaco (marfim plano), então nenhum envelhecimento do body aparecia
+      através dele. Correção: o envelhecimento agora vive num `body::before`
+      `position:fixed` (tamanho da VIEWPORT, não do documento), a base do
+      body ficou mais quente e profunda, e cabeçalho/herói ganharam o próprio
+      envelhecimento (vinheta interna + manchas) — nada plano.
+   2. CARTÕES AINDA CLAROS: a regra mogno da V16.22 existe no arquivo, mas a
+      V16.23 nunca REAFIRMOU o fundo dos cartões (só os títulos) — e o
+      telefone seguia servindo a versão em cache da V16.21 (pergaminho
+      #EFE4CB). Correção: o fundo mogno é reafirmado aqui, no ÚLTIMO bloco,
+      com seletores de especificidade máxima (incluindo as classes de cor
+      .blue/.green/.red/.brown/.purple/.teal/.loginGold), e o estilo crítico
+      no <head> já pinta escuro na primeira pintura.
+   3. VÃO CABEÇALHO/HERÓI: vários contribuidores empilhados, nenhum zerado
+      sem depender da classe `moabDashboardHome`: (a) a margem inferior de
+      24px do cartão de instalar colapsava através do cabeçalho (padding-bottom
+      0 + border-bottom 0) e vazava para baixo do painel; (b) o herói tinha
+      padding-top de 32px (V16.14) e min-height que só zeravam sob a classe;
+      (c) todas as regras de fusão dependiam da classe no body. Correção:
+      regras SEM a classe (`.app > .mainHeader`, `.mainHeader + .heroVinyl`
+      com sobreposição de -2px na borda compartilhada), margem inferior do
+      cartão de instalar zerada e padding-top do herói em 10px — com e sem
+      a classe.
+   4. FLASH: estilo crítico no <head> (moab-critico-v1) antecipa os fundos
+      escuros. Contraste AA mantido (creme 13,34:1 no mogno; bronze 7,33:1;
+      mogno 12,19:1 no pergaminho mais profundo). Só aparência. */
+@media screen{
+/* ---------- A. pergaminho vivo: base mais quente + vinheta da viewport ---------- */
+html{background:#2B1B12!important}
+body{background:linear-gradient(180deg,#E7D2A4,#DCC491 55%,#E7D2A4)!important;background-attachment:scroll!important}
+body::before{content:""!important;position:fixed!important;inset:0!important;z-index:0!important;pointer-events:none!important;background:radial-gradient(ellipse 118% 88% at 50% 45%,rgba(0,0,0,0) 52%,rgba(96,58,28,.20) 82%,rgba(58,32,12,.38) 100%),radial-gradient(300px 200px at 8% 6%,rgba(122,84,38,.20),transparent 70%),radial-gradient(280px 190px at 92% 12%,rgba(96,58,28,.18),transparent 70%),radial-gradient(220px 160px at 4% 88%,rgba(58,32,12,.22),transparent 70%),radial-gradient(200px 150px at 96% 90%,rgba(58,32,12,.20),transparent 70%),radial-gradient(140px 100px at 30% 40%,rgba(122,84,38,.10),transparent 70%),radial-gradient(120px 90px at 70% 60%,rgba(96,58,28,.10),transparent 70%)!important}
+.app{position:relative!important;z-index:1!important}
+/* ---------- B. cabeçalho e herói envelhecidos (nada plano) ---------- */
+.mainHeader{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.16),transparent 60%),radial-gradient(220px 120px at 6% 90%,rgba(122,84,38,.18),transparent 70%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.30),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 10px 30px rgba(43,27,18,.18)!important}
+body.moabDashboardHome .mainHeader{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.16),transparent 60%),radial-gradient(220px 120px at 6% 90%,rgba(122,84,38,.18),transparent 70%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.30),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 10px 30px rgba(43,27,18,.18)!important}
+.heroVinyl{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.14),transparent 60%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.28),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.16)!important}
+body.moabDashboardHome .heroVinyl{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.14),transparent 60%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.28),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.16)!important}
+/* ---------- C. fusão cabeçalho/herói — sem vão, com e sem a classe ---------- */
+.app > .mainHeader{margin-bottom:0!important;padding-bottom:10px!important}
+.mainHeader{margin-bottom:0!important}
+.mainHeader + .heroVinyl{margin-top:-2px!important;padding-top:10px!important;min-height:0!important}
+body.moabDashboardHome .mainHeader{margin-bottom:0!important;padding-bottom:10px!important}
+body.moabDashboardHome .heroVinyl{margin-top:-2px!important;padding-top:10px!important;min-height:0!important}
+.moabInstallHint{margin-bottom:0!important}
+body.moabDashboardHome .moabInstallHint{margin-bottom:0!important}
+.heroVinyl > *:first-child{margin-top:0!important}
+.heroVinyl > .heroDisc{margin-top:0!important}
+/* ---------- D. todos os cartões de atalho = tábuas de mogno ---------- */
+#moabHomeDashboard .moabDashCard,.moabDashCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
+#moabHomeDashboard .moabDashCard.blue,#moabHomeDashboard .moabDashCard.green,#moabHomeDashboard .moabDashCard.red,#moabHomeDashboard .moabDashCard.brown,#moabHomeDashboard .moabDashCard.purple,#moabHomeDashboard .moabDashCard.teal,#moabHomeDashboard .moabDashCard.loginGold,.moabDashCard.blue,.moabDashCard.green,.moabDashCard.red,.moabDashCard.brown,.moabDashCard.purple,.moabDashCard.teal,.moabDashCard.loginGold{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border-color:#A67C37!important;border-left-color:#A67C37!important;color:#F4EFE6!important}
+#moabHomeDashboard .moabDashCard small,.moabDashCard small{color:#EFE6D2!important}
+#moabHomeDashboard .moabDashCard .ico,.moabDashCard .ico{color:#C9A86A!important}
+/* ---------- alto contraste ---------- */
+body.highContrast::before{display:none!important}
+body.highContrast .mainHeader,body.highContrast .heroVinyl,body.highContrast #moabHomeDashboard .moabDashCard{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast #moabHomeDashboard .moabDashCard small{color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;background:none!important}
 }
 </style>
 
