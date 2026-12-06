@@ -1634,25 +1634,71 @@ window.moabFinalAudit=function(){
 
 <script id="moab-network-indicator-v2">(function(){function mark(){var b=document.getElementById('moabNetworkBadge');if(!b){var h=document.querySelector('.mainHeader .brandCopy');if(!h)return;b=document.createElement('span');b.id='moabNetworkBadge';b.className='pwaBadge';b.style.marginTop='6px';h.appendChild(b)}b.textContent=navigator.onLine?'● Internet disponível':'● Modo offline'}window.addEventListener('online',mark);window.addEventListener('offline',mark);document.addEventListener('DOMContentLoaded',()=>setTimeout(mark,400))})();</script>
 
-<style id="moab-install-ui-v3">
-.moabInstallHint{display:none;margin:10px 0;padding:12px;border:1px solid #465866;border-radius:14px;background:#0d1822;color:#d7e3ea}.moabInstallHint.show{display:block}.moabInstallHint b{color:#d7b56d}.moabInstallHint small{display:block;color:#9eb0ba;margin-top:4px;line-height:1.45}
+<style id="moab-install-ui-v4">
+.moabInstallHint{display:block;margin:12px 0 0;padding:14px;border:1px solid #6b5a2e;border-radius:14px;background:linear-gradient(180deg,#1a1408,#12100a);color:#f2e7c8}
+.moabInstallHint b{color:#d7b56d}
+.moabInstallHint small{display:block;color:#c9b98a;margin-top:4px;line-height:1.45;font-size:12px}
+.moabInstallBtn{width:100%;margin-top:10px;padding:14px 16px;font-size:16px;font-weight:800;border-radius:12px}
+.moabInstallBtn.waiting{opacity:.75}
+@media(max-width:700px){.moabInstallBtn{font-size:17px;padding:15px 16px}}
 </style>
-<script id="moab-install-ui-v3-js">
+<script id="moab-install-ui-v4-js">
 (function(){
- function ensureBox(){
-   var host=document.querySelector('.mainHeader .brandCopy'); if(!host)return;
-   if(document.getElementById('moabInstallHint'))return;
-   var box=document.createElement('div'); box.id='moabInstallHint'; box.className='moabInstallHint';
-   box.innerHTML='<b>Aplicativo pronto para instalação</b><small>O Chrome disponibilizou a instalação do Vinil do Meu Prezado neste aparelho.</small><button class="btn primary" id="moabInstallBtn" style="margin-top:8px">Instalar aplicativo</button>';
-   host.appendChild(box);
-   document.getElementById('moabInstallBtn').onclick=async function(){
-     var p=window.__moabDeferredInstallPrompt; if(!p)return;
-     p.prompt(); await p.userChoice; window.__moabDeferredInstallPrompt=null; box.classList.remove('show');
-   };
- }
- function refresh(){ensureBox();var b=document.getElementById('moabInstallHint');if(b)b.classList.toggle('show',!!window.__moabDeferredInstallPrompt)}
- window.addEventListener('moab-install-available',refresh); window.addEventListener('appinstalled',refresh);
- document.addEventListener('DOMContentLoaded',function(){setTimeout(refresh,700)});
+  var WAIT_MS=5000, waited=false, promptShown=false;
+  function isStandalone(){try{return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true;}catch(e){return false;}}
+  function openGuide(){
+    if(typeof openModal!=='function')return;
+    openModal('Instalar o aplicativo',
+      '<div style="line-height:1.6;font-size:15px">'
+      +'<p><b>Este navegador não instala aplicativos.</b></p>'
+      +'<p>Para instalar o Vinil do Meu Prezado no celular:</p>'
+      +'<ol style="padding-left:20px;margin:8px 0">'
+      +'<li>Abra o <b>Chrome</b> no celular.</li>'
+      +'<li>Acesse <b>vinildomeuprezado.github.io/vinil-do-meu-prezado/</b></li>'
+      +'<li>Toque no menu <b>\u22ee</b> no canto superior.</li>'
+      +'<li>Toque em <b>\u201cInstalar app\u201d</b> (ou \u201cAdicionar \u00e0 tela inicial\u201d).</li>'
+      +'</ol>'
+      +'<p>O \u00edcone do gramofone vai aparecer na sua tela inicial.</p></div>');
+  }
+  function openRetry(){
+    if(typeof openModal!=='function')return;
+    openModal('Instalar o aplicativo',
+      '<div style="line-height:1.6;font-size:15px"><p>A janela de instala\u00e7\u00e3o n\u00e3o apareceu ou foi dispensada.</p>'
+      +'<p>Recarregue a p\u00e1gina e toque em <b>Instalar app</b> novamente.</p>'
+      +'<p><button class="btn primary" style="width:100%;padding:13px" onclick="location.reload()">Recarregar a p\u00e1gina</button></p></div>');
+  }
+  function ensureBox(){
+    var host=document.querySelector('.mainHeader .brandCopy'); if(!host)return null;
+    var box=document.getElementById('moabInstallHint');
+    if(box)return box;
+    box=document.createElement('div'); box.id='moabInstallHint'; box.className='moabInstallHint';
+    box.innerHTML='<b>\uD83D\uDCF2 Leve o acervo no bolso</b><small>Instale o Vinil do Meu Prezado no celular e abra direto pelo \u00edcone, sem precisar do navegador.</small><button class="btn primary moabInstallBtn waiting" id="moabInstallBtn" type="button" disabled>\u23F3 Preparando instala\u00e7\u00e3o...</button>';
+    host.appendChild(box);
+    document.getElementById('moabInstallBtn').onclick=function(){
+      if(window.__moabDeferredInstallPrompt){
+        promptShown=true;
+        try{ if(window.moabInstallApp && window.moabInstallApp()) return; }catch(e){}
+      }
+      if(promptShown){ openRetry(); return; }
+      openGuide();
+    };
+    return box;
+  }
+  function refresh(){
+    var box=ensureBox(); if(!box)return;
+    if(isStandalone()){box.style.display='none';return;}
+    box.style.display='block';
+    var btn=document.getElementById('moabInstallBtn'); if(!btn)return;
+    if(window.__moabDeferredInstallPrompt || waited){
+      btn.disabled=false; btn.classList.remove('waiting'); btn.textContent='\uD83D\uDCF2 Instalar app';
+    } else {
+      btn.disabled=true; btn.classList.add('waiting'); btn.textContent='\u23F3 Preparando instala\u00e7\u00e3o...';
+    }
+  }
+  window.addEventListener('moab-install-available',refresh);
+  window.addEventListener('appinstalled',function(){var b=document.getElementById('moabInstallHint');if(b)b.style.display='none';});
+  function start(){refresh();setTimeout(function(){waited=true;refresh();},WAIT_MS);}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',start);}else{start();}
 })();
 </script>
 
