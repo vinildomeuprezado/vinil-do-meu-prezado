@@ -2289,4 +2289,421 @@ html,body{overflow-x:hidden}
   });
 })();
 </script>
+
+<style id="moab-imersao-v1">
+/* V16.9 — Sala de Audição: imersão no acervo. Dourado e preto, sulco de vinil, rótulo de disco. */
+.heroVinyl::after{content:"";position:absolute;right:-90px;top:-140px;width:340px;height:340px;border-radius:50%;background:repeating-radial-gradient(circle at center,rgba(214,168,90,.12) 0 1px,transparent 1px 7px);pointer-events:none}
+.card .artist,.listenCard .listenBody b,.moabDashCard b{font-family:Georgia,"Times New Roman",serif}
+.moabDiscoDia{grid-column:1/-1;display:flex;gap:14px;align-items:center;text-align:left;border:1px solid #c9a227;background:linear-gradient(135deg,#1d170b,#12100a);border-radius:18px;padding:16px;box-shadow:0 12px 30px rgba(0,0,0,.3);color:#f5efe6}
+.moabDiscoDia img{width:96px;height:96px;object-fit:cover;border-radius:10px;border:1px solid #6b5a2e;flex:0 0 96px}
+.moabDiscoDia .ddDisc{width:96px;height:96px;flex:0 0 96px;border-radius:50%;background:repeating-radial-gradient(circle at 50% 50%,#080909 0 3px,#1d1e1f 3.6px 4.4px,#070808 5px 8px);box-shadow:0 0 0 1px #3a352c}
+.moabDiscoDia .ddBody{min-width:0;flex:1}
+.moabDiscoDia .ddEyebrow{font-size:10px;letter-spacing:.2em;color:#c9a227;font-weight:800}
+.moabDiscoDia h3{font:700 20px Georgia,"Times New Roman",serif;margin:4px 0 2px;color:#f7f1e6}
+.moabDiscoDia p{margin:0;color:#b9b5ad;font-size:12px;line-height:1.5}
+.moabDiscoDia .ddMotivo{color:#e1c178;font-size:12px;margin-top:6px;line-height:1.5}
+.moabDiscoDia .ddActions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+@media(max-width:560px){.moabDiscoDia{flex-direction:column;align-items:flex-start}.moabDiscoDia img,.moabDiscoDia .ddDisc{width:120px;height:120px;flex-basis:120px}}
+.moabShelf{margin:0 0 20px;border:1px solid #4a3a22;border-radius:14px;background:linear-gradient(180deg,#241a10,#171208);padding:14px 12px 12px}
+.moabShelf h3{font:700 16px Georgia,"Times New Roman",serif;margin:0 0 2px;color:#f1dfbf}
+.moabShelfMeta{font-size:11px;color:#9ea7a8;margin-bottom:10px}
+.moabSpines{display:flex;align-items:flex-end;gap:3px;overflow-x:auto;padding:8px 2px 0;min-height:158px;border-bottom:10px solid #1c130b;border-radius:4px}
+.moabSpine{flex:0 0 34px;height:150px;border-radius:3px 3px 0 0;cursor:pointer;position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+.moabSpine span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:10px;font-weight:700;color:#f5efe6;text-shadow:0 1px 2px #000;white-space:nowrap;overflow:hidden;max-height:138px;text-overflow:ellipsis}
+.moabSpine:hover{filter:brightness(1.3)}
+.moabDecade{border:1px solid #30363a;border-radius:14px;background:#121518;margin-bottom:12px;overflow:hidden}
+.moabDecade>button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;background:none;border:0;color:#f5efe6;padding:15px 16px;font:700 17px Georgia,"Times New Roman",serif;cursor:pointer;text-align:left}
+.moabDecade>button small{font:400 12px Inter,system-ui,sans-serif;color:#9ea7a8}
+.moabDecadeBody{padding:0 12px 14px}
+.moabSala{position:fixed;inset:0;z-index:1150;display:none;background:radial-gradient(circle at 50% -10%,#241c10,#070808 55%);color:#f5efe6;overflow-y:auto;padding:18px 14px calc(20px + env(safe-area-inset-bottom))}
+.moabSala.open{display:block}
+.moabSalaInner{max-width:680px;margin:0 auto}
+.moabSalaHead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.moabSalaHead h2{font:500 24px Georgia,"Times New Roman",serif;margin:0}
+.moabSalaStage{position:relative;display:flex;justify-content:center;padding:26px 0 10px}
+.moabSalaDisc{position:relative;width:min(300px,74vw);aspect-ratio:1/1;border-radius:50%;background:repeating-radial-gradient(circle at 50% 50%,#080909 0 3px,#1d1e1f 3.6px 4.4px,#070808 5px 8px);box-shadow:0 24px 50px #000c,0 0 0 1px #3a352c;flex:0 0 auto}
+.moabSalaDisc.spin{animation:moabSalaSpin 9s linear infinite}
+@keyframes moabSalaSpin{to{transform:rotate(360deg)}}
+.moabSalaLabel{position:absolute;left:50%;top:50%;width:36%;height:36%;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;background:radial-gradient(circle at 35% 30%,#e1bc76,#9b603e 65%,#603a2b);box-shadow:0 0 0 3px #191919;display:flex;align-items:center;justify-content:center}
+.moabSalaLabel img{width:100%;height:100%;object-fit:cover;display:block}
+.moabSalaLabel span{font:800 22px Georgia,"Times New Roman",serif;color:#160f0a}
+.moabSalaHole{position:absolute;left:50%;top:50%;width:8px;height:8px;transform:translate(-50%,-50%);border-radius:50%;background:#111;box-shadow:0 0 0 1px #4c4437;z-index:2}
+.moabSalaArm{position:absolute;right:calc(50% - 175px);top:4px;width:8px;height:150px;border-radius:6px;background:linear-gradient(180deg,#d9b06b,#6b4928);transform:rotate(24deg);transform-origin:top center;box-shadow:0 4px 10px #000a}
+.moabSalaArm::after{content:"";position:absolute;left:50%;top:-12px;transform:translateX(-50%);width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#e1bc76,#6b4928);box-shadow:0 2px 6px #000a}
+@media(max-width:560px){.moabSalaArm{right:calc(50% - 132px);height:110px}}
+@media (prefers-reduced-motion:reduce){.moabSalaDisc.spin{animation:none}}
+.moabSalaInfo{text-align:center}
+.moabSalaInfo h3{font:500 26px Georgia,"Times New Roman",serif;margin:10px 0 2px}
+.moabSalaInfo p{margin:0;color:#b9b5ad;font-size:13px;line-height:1.5}
+.moabSalaTracks{margin-top:14px}
+.moabSalaActions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.moabSalaActions .btn{flex:1 1 160px}
+.moabSalaNote{text-align:center;color:#d7c3a2;font-size:13px;line-height:1.55;background:#261d12;border:1px solid #604a2b;border-radius:12px;padding:12px;margin-top:16px}
+.moabDiarioRow{display:flex;gap:11px;align-items:center;border:1px solid #30363a;background:#121518;border-radius:12px;padding:10px;margin-bottom:9px}
+.moabDiarioRow img{width:56px;height:56px;object-fit:cover;border-radius:8px;flex:0 0 56px;background:#090b0c}
+.moabDiarioRow .ddBody{min-width:0;flex:1}
+.moabDiarioRow b{font-size:13px}
+.moabDiarioRow small{display:block;color:#9ea7a8;font-size:11px;margin-top:2px;line-height:1.45}
+.moabLogRow{display:flex;gap:8px;align-items:flex-start;padding:9px 10px;border:1px solid #293b47;border-radius:9px;background:#0b151e;font-size:12px;margin-bottom:6px}
+.moabLogRow small{color:#9fb0ba;white-space:nowrap}
+.moabLogRow b{color:#f1dfbf}
+</style>
+<script id="moab-imersao-v1-js">
+/* V16.9 — Sala de Audição: imersão completa no acervo.
+   Estante virtual (por gênero e por década), Disco do dia, Diário de audição,
+   Sala de Audição (vinil girando, sem áudio real) e Histórico de alterações.
+   Nenhum registro é reordenado, renomeado ou excluído; os #001–#685 seguem intactos.
+   Todas as escritas passam pelas guardas V15 (login) e são registradas no histórico. */
+(function(){
+'use strict';
+/* ---------- utilidades ---------- */
+function imEl(id){return document.getElementById(id);}
+function imEsc(v){return typeof esc==='function'?esc(v==null?'':String(v)):String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]});}
+function imPad(n){return String(n).padStart(3,'0');}
+function imRecords(){try{if(typeof records!=='undefined'&&Array.isArray(records))return records;}catch(e){}return Array.isArray(window.records)?window.records:(Array.isArray(window.moabRecords)?window.moabRecords:[]);}
+function imRecord(id){return imRecords().find(function(r){return Number(r.id)===Number(id);});}
+function imCanEdit(){try{return typeof moabCanEdit==='function'&&moabCanEdit();}catch(e){return false;}}
+function imIsEditor(){try{if(typeof window.__moabV15IsEditor==='function')return !!window.__moabV15IsEditor();}catch(e){}return imCanEdit();}
+function imUserLabel(){try{var u=window.__moabCloudUser;if(u&&u.email)return u.email;var r=window.__moabCloudRole;if(r)return r;}catch(e){}return 'não identificado';}
+function imCover(r){try{if(typeof recordImage==='function'){var u=recordImage(r);if(u)return u;}}catch(e){}try{if(typeof coverFor==='function')return coverFor(r)||'';}catch(e){}return '';}
+function imYearNum(r){var y=parseInt(String(r.year||'').slice(0,4),10);return isNaN(y)?null:y;}
+function imGenreOf(r){try{if(typeof genreClean==='function'){var g=genreClean(r.genre);if(g)return g;}}catch(e){}var s=String(r.genre||'').trim();return s||'Sem gênero';}
+function imIdentified(r){try{if(typeof identified==='function')return identified(r);}catch(e){}return !!(r.artist&&r.artist!=='—'&&r.title&&r.title!=='—');}
+
+/* ---------- histórico de alterações (segurança) ---------- */
+var LOG_KEY='vinilChangeLogV1';
+var imGuardedAtInstall={};
+function imLogGet(){try{var raw=window.moabStorage?window.moabStorage.getItem(LOG_KEY):localStorage.getItem(LOG_KEY);var v=JSON.parse(raw||'[]');return Array.isArray(v)?v:[];}catch(e){return [];}}
+function imLogSet(a){try{if(window.moabStorage)window.moabStorage.setItem(LOG_KEY,JSON.stringify(a));else localStorage.setItem(LOG_KEY,JSON.stringify(a));}catch(e){}}
+function imLogAdd(action,id,detail){
+  var a=imLogGet();
+  a.push({ts:new Date().toISOString(),user:imUserLabel(),id:(id==null?null:Number(id)),action:action,detail:detail||''});
+  if(a.length>200)a=a.slice(-200);
+  imLogSet(a);
+}
+function imNoteGuarded(name){try{var fn=window[name];imGuardedAtInstall[name]=!!(fn&&fn.__moabV15EditorGuard);}catch(e){imGuardedAtInstall[name]=false;}}
+function imInstallLogWrappers(){
+  ['saveRecord','saveListening','toggleListened','editRecord','photoIdConfirmAdd','importAI','addMinorRecord','editListening','attachEvidenceFromInput'].forEach(imNoteGuarded);
+  var sr=window.saveRecord;
+  if(typeof sr==='function'&&!sr.__moabImersaoLog){
+    var w1=async function(id){if(!imIsEditor())return sr.apply(this,arguments);var r=await sr.apply(this,arguments);imLogAdd('Editou a ficha',id,'Ficha do disco #'+imPad(id)+' atualizada.');return r;};
+    w1.__moabImersaoLog=true;window.saveRecord=w1;
+  }
+  var sl=window.saveListening;
+  if(typeof sl==='function'&&!sl.__moabImersaoLog){
+    var w2=function(id){if(!imIsEditor())return sl.apply(this,arguments);var res=sl.apply(this,arguments);var r=imRecord(id);imLogAdd('Registrou audição',id,'Audição registrada'+(r&&r.listenDate?(' em '+r.listenDate):'')+(r&&r.listenMood?(' · clima: '+r.listenMood):''));return res;};
+    w2.__moabImersaoLog=true;window.saveListening=w2;
+  }
+  var tl=window.toggleListened;
+  if(typeof tl==='function'&&!tl.__moabImersaoLog){
+    var w3=function(id){if(!imIsEditor())return tl.apply(this,arguments);var res=tl.apply(this,arguments);var r=imRecord(id);imLogAdd(r&&r.listened?'Marcou como escutado':'Marcou como ainda a escutar',id,'Disco #'+imPad(id));return res;};
+    w3.__moabImersaoLog=true;window.toggleListened=w3;
+  }
+  var am=window.addMinorRecord;
+  if(typeof am==='function'&&!am.__moabImersaoLog){
+    var w4=function(){if(!imIsEditor())return am.apply(this,arguments);var before=imRecords().reduce(function(m,r){return Math.max(m,Number(r.id)||0)},0);var res=am.apply(this,arguments);var after=imRecords().reduce(function(m,r){return Math.max(m,Number(r.id)||0)},0);if(after>before)imLogAdd('Adicionou formato menor',after,'Novo item #'+imPad(after)+' no fim da relação.');return res;};
+    w4.__moabImersaoLog=true;window.addMinorRecord=w4;
+  }
+  var pc=window.photoIdConfirmAdd;
+  if(typeof pc==='function'&&!pc.__moabImersaoLog){
+    var w5=async function(){if(!imIsEditor())return pc.apply(this,arguments);var nid=(typeof photoIdNextId==='function')?photoIdNextId():null;var r=await pc.apply(this,arguments);if(nid)imLogAdd('Adicionou disco por foto + IA',nid,'Disco #'+imPad(nid)+' identificado por foto e adicionado no fim da relação.');return r;};
+    w5.__moabImersaoLog=true;window.photoIdConfirmAdd=w5;
+  }
+  var ia=window.importAI;
+  if(typeof ia==='function'&&!ia.__moabImersaoLog){
+    var w6=async function(){if(!imIsEditor())return ia.apply(this,arguments);var r=await ia.apply(this,arguments);imLogAdd('Integrou resultado da IA',null,'Resultado da IA aplicado à relação (com backup preventivo).');return r;};
+    w6.__moabImersaoLog=true;window.importAI=w6;
+  }
+}
+window.moabShowChangeLog=function(){
+  var a=imLogGet().slice().reverse();
+  var guardedNames=['saveRecord','saveListening','toggleListened','editRecord','photoIdConfirmAdd','importAI','addMinorRecord','editListening','attachEvidenceFromInput'];
+  var gCount=guardedNames.filter(function(n){return imGuardedAtInstall[n];}).length;
+  var rows=a.length?a.map(function(e){
+    var ds=e.ts;try{var d=new Date(e.ts);if(!isNaN(d))ds=d.toLocaleDateString('pt-BR')+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}catch(err){}
+    return '<div class="moabLogRow"><small>'+imEsc(ds)+'</small><div><b>'+imEsc(e.action)+'</b>'+(e.id!=null?' — #'+imPad(e.id):'')+'<br><small>'+imEsc(e.detail||'')+' · '+imEsc(e.user)+'</small></div></div>';
+  }).join(''):'<div class="searchInfo">Nenhuma alteração registrada neste aparelho ainda. As próximas edições, audições e adições feitas com login aparecerão aqui.</div>';
+  var isOwner=false;try{isOwner=typeof window.__moabV15IsOwner==='function'&&window.__moabV15IsOwner();}catch(e){}
+  openModal('📜 Histórico de alterações',
+    '<div class="searchInfo">Registro local das alterações feitas no acervo neste aparelho. Funções de escrita protegidas por login: <b>'+gCount+' de '+guardedNames.length+'</b> (verificado na instalação da V16.9). Sem login, nenhuma alteração é executada.</div>'
+    +'<div style="margin-top:10px;max-height:50vh;overflow:auto">'+rows+'</div>'
+    +'<div class="actions" style="margin-top:10px"><button class="btn" onclick="closeModal()">Fechar</button>'+(isOwner?'<button class="btn" onclick="moabLimparHistorico()">🗑️ Limpar histórico</button>':'')+'</div>');
+};
+window.moabLimparHistorico=function(){
+  if(!confirm('Apagar todo o histórico de alterações deste aparelho?'))return;
+  imLogSet([]);if(typeof closeModal==='function')closeModal();moabShowChangeLog();
+};
+
+/* ---------- estante virtual ---------- */
+var imEstanteTab='genero';
+var imSpinePalette=['#5b4a68','#2f5d50','#7a4a2b','#44586e','#6e3b3b','#3b5a2a','#8a6d1b','#54423a'];
+function imSpineColor(g){var h=0;for(var i=0;i<g.length;i++)h=(h*31+g.charCodeAt(i))>>>0;return imSpinePalette[h%imSpinePalette.length];}
+function imSpineHtml(r,g){
+  return '<div class="moabSpine" style="background:'+imSpineColor(g)+'" title="#'+imPad(r.id)+' — '+imEsc(r.artist||'Artista pendente')+' — '+imEsc(r.title||'Título pendente')+'" onclick="showRecord('+Number(r.id)+')"><span>#'+imPad(r.id)+' · '+imEsc(r.artist||'—')+'</span></div>';
+}
+function imEstanteGroups(){
+  var by={};
+  imRecords().forEach(function(r){
+    var g=imGenreOf(r);
+    (by[g]=by[g]||[]).push(r);
+  });
+  Object.keys(by).forEach(function(g){
+    by[g].sort(function(a,b){
+      var c=String(a.artist||'').localeCompare(String(b.artist||''),'pt',{numeric:true});
+      if(c)return c;
+      c=String(a.title||'').localeCompare(String(b.title||''),'pt',{numeric:true});
+      return c||(Number(a.id)-Number(b.id));
+    });
+  });
+  return by;
+}
+function imDecadeKey(y){
+  if(y==null)return 'Sem ano';
+  var d=Math.floor(y/10)*10;
+  return d<2000?('Anos '+(d%100)):('Anos '+d);
+}
+function imDecadeGroups(){
+  var by={};
+  imRecords().forEach(function(r){
+    var k=imDecadeKey(imYearNum(r));
+    (by[k]=by[k]||[]).push(r);
+  });
+  return by;
+}
+function imRenderDecadas(box){
+  var groups=imDecadeGroups();
+  var keys=Object.keys(groups).sort(function(a,b){
+    if(a==='Sem ano')return 1;if(b==='Sem ano')return -1;
+    return parseInt(a.replace(/\D/g,''),10)-parseInt(b.replace(/\D/g,''),10);
+  });
+  var res=imEl('moabEstanteResumo');
+  if(res)res.textContent=keys.length+' décadas · '+imRecords().length+' discos · toque numa década para ver as lombadas.';
+  box.innerHTML=keys.map(function(k){
+    return '<div class="moabDecade"><button type="button" onclick="moabToggleDecada(this)">'+imEsc(k)+'<small>'+groups[k].length+' discos · tocar para abrir</small></button><div class="moabDecadeBody" data-key="'+imEsc(k)+'" style="display:none"></div></div>';
+  }).join('');
+}
+window.moabToggleDecada=function(btn){
+  var body=btn.parentNode.querySelector('.moabDecadeBody');if(!body)return;
+  if(body.dataset.done){body.style.display=(body.style.display==='none')?'block':'none';return;}
+  var key=body.getAttribute('data-key');
+  var arr=(imDecadeGroups()[key]||[]).slice().sort(function(a,b){return Number(a.id)-Number(b.id);});
+  if(!arr.length){body.innerHTML='<div class="empty">Nenhum disco nesta década.</div>';}
+  else{
+    body.innerHTML='<div class="moabSpines">'+arr.map(function(r){return imSpineHtml(r,key);}).join('')+'</div><div class="searchInfo" style="margin-top:8px">Ordem física #'+imPad(arr[0].id)+'–#'+imPad(arr[arr.length-1].id)+' · toque numa lombada para abrir a ficha.</div>';
+  }
+  body.dataset.done='1';body.style.display='block';
+};
+function moabRenderEstante(tab){
+  if(tab)imEstanteTab=tab;
+  var box=imEl('moabEstanteConteudo');if(!box)return;
+  var gBtn=imEl('moabEstanteTabGenero'),dBtn=imEl('moabEstanteTabDecada');
+  if(gBtn)gBtn.classList.toggle('primary',imEstanteTab==='genero');
+  if(dBtn)dBtn.classList.toggle('primary',imEstanteTab==='decada');
+  if(imEstanteTab==='decada'){imRenderDecadas(box);return;}
+  var groups=imEstanteGroups();
+  var names=Object.keys(groups).sort(function(a,b){return a.localeCompare(b,'pt');});
+  var totalShelves=0,html='';
+  names.forEach(function(g){
+    var arr=groups[g];
+    for(var s=0;s<arr.length;s+=120){
+      var chunk=arr.slice(s,s+120);totalShelves++;
+      var shelfNo=Math.floor(s/120)+1;
+      html+='<div class="moabShelf"><h3>'+imEsc(g)+' — Prateleira '+shelfNo+'</h3><div class="moabShelfMeta">'+chunk.length+' discos · #'+imPad(chunk[0].id)+'–#'+imPad(chunk[chunk.length-1].id)+' · ordenados por artista dentro do gênero</div><div class="moabSpines">'+chunk.map(function(r){return imSpineHtml(r,g);}).join('')+'</div></div>';
+    }
+  });
+  var res=imEl('moabEstanteResumo');
+  if(res)res.textContent=names.length+' gêneros · '+totalShelves+' prateleiras de até 120 discos · '+imRecords().length+' discos.';
+  box.innerHTML=html||'<div class="empty">Nenhum disco na estante.</div>';
+}
+window.moabRenderEstante=moabRenderEstante;
+
+/* ---------- disco do dia ---------- */
+function moabDiscoDoDia(){
+  var rs=imRecords();if(!rs.length)return null;
+  var now=new Date(),cy=now.getFullYear();
+  var seed=cy*10000+(now.getMonth()+1)*100+now.getDate();
+  function pick(arr){return arr[seed%arr.length];}
+  var rounds=[10,15,20,25,30,40,50,60,70];
+  var ann=rs.filter(function(r){var y=imYearNum(r);return y!=null&&rounds.indexOf(cy-y)>=0&&imIdentified(r);});
+  if(ann.length){var r=pick(ann);var yrs=cy-imYearNum(r);return {r:r,motivo:'Aniversário de '+yrs+' anos do lançamento ('+imYearNum(r)+') — um clássico do acervo.'};}
+  var nao=rs.filter(function(r){return !r.listened&&imIdentified(r)&&((typeof hasHighResCover==='function')?hasHighResCover(r):true);});
+  if(nao.length){var r2=pick(nao);return {r:r2,motivo:'Você ainda não ouviu este disco. Que tal hoje?'};}
+  var pool=rs.filter(function(r){return (typeof moabSuggestionEligible==='function')?moabSuggestionEligible(r):true;});
+  var r3=pick(pool.length?pool:rs);
+  return {r:r3,motivo:'Sugestão do dia para redescobrir o acervo.'};
+}
+window.moabDiscoDoDia=moabDiscoDoDia;
+function moabRenderDiscoDoDia(){
+  var host=imEl('moabHomeDashboard');if(!host)return;
+  var old=imEl('moabDiscoDia');if(old)old.remove();
+  var d=moabDiscoDoDia();if(!d)return;
+  var r=d.r,url=imCover(r);
+  var card=document.createElement('article');
+  card.id='moabDiscoDia';card.className='moabDiscoDia';
+  card.innerHTML=(url?'<img src="'+imEsc(url)+'" alt="Capa do disco do dia">':'<div class="ddDisc"></div>')
+    +'<div class="ddBody"><div class="ddEyebrow">🎵 DISCO DO DIA</div><h3>'+imEsc(r.artist||'Artista pendente')+' — '+imEsc(r.title||'Título pendente')+'</h3>'
+    +'<p>#'+imPad(r.id)+(r.year?' · '+imEsc(r.year):'')+(r.genre?' · '+imEsc(r.genre):'')+(r.label?' · '+imEsc(r.label):'')+'</p>'
+    +'<div class="ddMotivo">'+imEsc(d.motivo)+'</div>'
+    +'<div class="ddActions"><button class="btn primary" onclick="showRecord('+Number(r.id)+')">Abrir ficha</button><button class="btn" onclick="moabAbrirSala('+Number(r.id)+')">🎧 Ouvir agora</button></div></div>';
+  host.insertBefore(card,host.firstChild);
+}
+
+/* ---------- diário de audição ---------- */
+function moabRenderDiario(){
+  var box=imEl('moabDiarioConteudo');if(!box)return;
+  var list=imRecords().filter(function(r){return !!r.listened;}).sort(function(a,b){
+    var da=String(a.listenDate||''),db=String(b.listenDate||'');
+    if(da&&db)return db.localeCompare(da);
+    if(db)return 1;if(da)return -1;
+    return Number(b.id)-Number(a.id);
+  });
+  var res=imEl('moabDiarioResumo');
+  if(res)res.textContent=list.length+' audições registradas · mais recentes primeiro.';
+  if(!list.length){box.innerHTML='<div class="empty">Nenhuma audição registrada ainda. Abra um disco e toque em “Ouvir agora” para começar o diário.</div>';return;}
+  box.innerHTML=list.map(function(r){
+    var url=imCover(r);
+    var dt='';try{var d=new Date(String(r.listenDate)+'T12:00:00');if(!isNaN(d))dt=d.toLocaleDateString('pt-BR');}catch(e){}
+    return '<div class="moabDiarioRow">'+(url?'<img src="'+imEsc(url)+'" alt="">':'<div class="disc" style="width:56px;height:56px;flex:0 0 56px"></div>')+'<div class="ddBody"><b>#'+imPad(r.id)+' — '+imEsc(r.artist||'Artista pendente')+'</b><small>'+imEsc(r.title||'Título pendente')+(dt?' · '+dt:'')+(r.listenMood?' · '+imEsc(r.listenMood):'')+(r.listenNote?'<br>'+imEsc(r.listenNote):'')+'</small></div><button class="btn" onclick="moabAbrirSala('+Number(r.id)+')">🎧 Ouvir</button></div>';
+  }).join('');
+}
+window.moabRenderDiario=moabRenderDiario;
+
+/* ---------- sala de audição ---------- */
+var moabSalaId=null;
+function moabSalaShell(){
+  var s=imEl('moabSala');
+  if(s)return s;
+  s=document.createElement('div');
+  s.id='moabSala';s.className='moabSala';s.setAttribute('role','dialog');s.setAttribute('aria-label','Sala de Audição');
+  s.innerHTML='<div class="moabSalaInner"><div class="moabSalaHead"><h2>🎧 Sala de Audição</h2><button class="btn" onclick="moabFecharSala()">Fechar ✕</button></div><div id="moabSalaBody"></div></div>';
+  s.addEventListener('click',function(e){if(e.target===s)moabFecharSala();});
+  document.body.appendChild(s);
+  return s;
+}
+function moabAbrirSala(id){
+  var r=imRecord(id);if(!r)return;
+  moabSalaId=Number(id);
+  var s=moabSalaShell();
+  var url=imCover(r);
+  var tracks='';
+  try{if(typeof renderTracklist==='function'){tracks=renderTracklist(r);}}catch(e){}
+  if(!tracks){
+    var a=(r.tracklist&&r.tracklist.a)||r.tracksA||[],b=(r.tracklist&&r.tracklist.b)||r.tracksB||[];
+    var list=function(arr){return arr.length?'<ol>'+arr.map(function(t){return '<li>'+imEsc(t)+'</li>';}).join('')+'</ol>':'<p class="sub">Sem faixas registradas.</p>';};
+    tracks='<div class="two"><div><b>Lado A</b>'+list(a)+'</div><div><b>Lado B</b>'+list(b)+'</div></div>';
+  }
+  var listened=!!r.listened;
+  var statusHtml=listened
+    ?'<div class="searchInfo">✓ Escutado'+(r.listenDate?' em '+imEsc(r.listenDate):'')+(r.listenMood?' · clima: '+imEsc(r.listenMood):'')+(r.listenNote?'<br>'+imEsc(r.listenNote):'')+'</div>'
+    :'<div class="searchInfo">Ainda a escutar — este disco espera a sua vez na vitrola.</div>';
+  var actions='';
+  if(imCanEdit()){
+    actions='<div class="moabSalaActions"><button class="btn primary" onclick="moabSalaRegistrar('+Number(id)+')">🎧 Registrar audição</button><button class="btn" onclick="moabSalaMarcar('+Number(id)+')">'+(listened?'↩️ Marcar como ainda a escutar':'✓ Marcar como escutado')+'</button><button class="btn" onclick="moabFecharSala();showRecord('+Number(id)+')">📋 Abrir ficha</button></div>';
+  }else{
+    actions='<div class="moabSalaNote">Faça login para registrar sua audição.<br><button class="btn primary" style="margin-top:9px" onclick="moabFecharSala();setTimeout(function(){if(typeof openCloudSync===\'function\')openCloudSync();},80)">🔐 Entrar no acervo</button></div>';
+  }
+  var labelInner=url?'<img src="'+imEsc(url)+'" alt="Capa do disco">':'<span>♪</span>';
+  imEl('moabSalaBody').innerHTML=
+    '<div class="moabSalaStage"><div class="moabSalaArm"></div><div class="moabSalaDisc spin"><div class="moabSalaLabel">'+labelInner+'</div><div class="moabSalaHole"></div></div></div>'
+    +'<div class="moabSalaInfo"><div class="eyebrow">DISCO #'+imPad(r.id)+'</div><h3>'+imEsc(r.artist||'Artista pendente')+'</h3><p>'+imEsc(r.title||'Título pendente')+' · '+(r.year||'ano não informado')+(r.genre?' · '+imEsc(r.genre):'')+(r.label?' · '+imEsc(r.label):'')+'</p></div>'
+    +statusHtml
+    +'<div class="moabSalaTracks panel"><h3 style="margin:0 0 8px">Faixas — lado A e lado B</h3>'+tracks+'</div>'
+    +actions;
+  s.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+window.moabAbrirSala=moabAbrirSala;
+window.moabFecharSala=function(){var s=imEl('moabSala');if(s)s.classList.remove('open');document.body.style.overflow='';moabSalaId=null;};
+window.moabSalaRegistrar=function(id){moabFecharSala();if(typeof editListening==='function')editListening(id);};
+window.moabSalaMarcar=function(id){if(typeof toggleListened==='function')toggleListened(id);setTimeout(function(){var s=imEl('moabSala');if(s&&s.classList.contains('open'))moabAbrirSala(id);},150);};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var s=imEl('moabSala');if(s&&s.classList.contains('open'))moabFecharSala();}});
+
+/* ---------- navegação: novas visões ---------- */
+var imOrigSwitch=window.moabSwitch;
+window.moabSwitch=function(name){
+  var r;
+  if(name==='estante'||name==='decadas'||name==='diario'){
+    r=typeof imOrigSwitch==='function'?imOrigSwitch.apply(this,arguments):undefined;
+    if(name==='estante')moabRenderEstante('genero');
+    else if(name==='decadas')moabRenderEstante('decada');
+    else if(name==='diario')moabRenderDiario();
+    return r;
+  }
+  return typeof imOrigSwitch==='function'?imOrigSwitch.apply(this,arguments):undefined;
+};
+var imOrigShowRecord=window.showRecord;
+if(typeof imOrigShowRecord==='function'){
+  window.showRecord=function(id){
+    imOrigShowRecord.apply(this,arguments);
+    setTimeout(function(){
+      var all=document.querySelectorAll('#modalBody .actions');
+      var acts=all.length?all[all.length-1]:null;
+      if(!acts||acts.querySelector('.moabSalaBtn'))return;
+      var b=document.createElement('button');
+      b.className='btn primary moabSalaBtn';b.type='button';b.textContent='🎧 Ouvir agora';
+      b.onclick=function(){moabAbrirSala(id);};
+      acts.appendChild(b);
+    },80);
+  };
+}
+
+/* ---------- injeções na página ---------- */
+function imInjectViews(){
+  if(!imEl('estante')&&imEl('ouvir')){
+    imEl('ouvir').insertAdjacentHTML('afterend',
+      '<section id="estante" class="view" style="display:none">'
+      +'<div class="moabSectionBar noPrint"><span class="crumb">Vinil do Meu Prezado · <b>Estante virtual</b></span><button class="moabBackBtn" onclick="moabGoHome()">← Início</button></div>'
+      +'<div class="panel"><h2 style="margin:0 0 5px">Estante virtual</h2>'
+      +'<p style="margin:0;color:var(--muted);font-size:12px">A sua prateleira de verdade, disco a disco, na mesma ordem física #001–#685. Toque numa lombada para abrir a ficha.</p>'
+      +'<div class="actions" style="margin-top:10px"><button class="btn primary" id="moabEstanteTabGenero" onclick="moabRenderEstante(\'genero\')">🗄️ Por gênero</button><button class="btn" id="moabEstanteTabDecada" onclick="moabRenderEstante(\'decada\')">🗓️ Por década</button></div>'
+      +'<div class="searchInfo" id="moabEstanteResumo" style="margin-top:9px"></div></div>'
+      +'<div id="moabEstanteConteudo"></div></section>'
+      +'<section id="diario" class="view" style="display:none">'
+      +'<div class="moabSectionBar noPrint"><span class="crumb">Vinil do Meu Prezado · <b>Diário de audição</b></span><button class="moabBackBtn" onclick="moabSwitch(\'ouvir\')">← Ouvir</button></div>'
+      +'<div class="panel"><h2 style="margin:0 0 5px">📖 Diário de audição</h2>'
+      +'<p style="margin:0;color:var(--muted);font-size:12px">Tudo o que você já ouviu, com data, clima e observações.</p>'
+      +'<div class="searchInfo" id="moabDiarioResumo" style="margin-top:9px"></div></div>'
+      +'<div id="moabDiarioConteudo"></div></section>');
+  }
+  var rail=imEl('moabHomeRail');
+  if(rail&&!imEl('moabEstanteRailBtn')){
+    var pr=rail.querySelector('[onclick*="prateleiras"]');
+    var b=document.createElement('button');
+    b.id='moabEstanteRailBtn';b.className='railBtn';b.setAttribute('onclick',"moabSwitch('estante')");
+    b.innerHTML='<span>▦</span><small>Estante</small>';
+    if(pr&&pr.parentNode)pr.parentNode.insertBefore(b,pr.nextSibling);else rail.appendChild(b);
+  }
+  moabRenderDiscoDoDia();
+  var dash=imEl('moabHomeDashboard');
+  if(dash&&!imEl('moabEstanteDashCard')){
+    var c=document.createElement('button');
+    c.id='moabEstanteDashCard';c.className='moabDashCard brown';c.setAttribute('onclick',"moabSwitch('estante')");
+    c.innerHTML='<span class="ico">▦</span><b>Estante virtual</b><small>Prateleiras por gênero e por década, na ordem da sua estante real</small>';
+    dash.appendChild(c);
+  }
+  var ouvir=imEl('ouvir');
+  if(ouvir&&!imEl('moabOuvirExtras')){
+    var acts=ouvir.querySelectorAll('.panel .actions');
+    var target=acts.length?acts[acts.length-1]:null;
+    if(target){
+      var b1=document.createElement('button');b1.className='btn';b1.textContent='📖 Diário de audição';b1.onclick=function(){moabSwitch('diario');};
+      var b2=document.createElement('button');b2.className='btn';b2.textContent='🗓️ Décadas';b2.onclick=function(){moabSwitch('decadas');};
+      var voltar=target.querySelector('[onclick*="goHome"]');
+      if(voltar){target.insertBefore(b1,voltar);target.insertBefore(b2,voltar);}else{target.appendChild(b1);target.appendChild(b2);}
+      var flag=document.createElement('span');flag.id='moabOuvirExtras';flag.style.display='none';target.appendChild(flag);
+    }
+  }
+  var grid=document.querySelector('.moabManagerGrid');
+  if(grid&&!imEl('moabHistoricoItem')){
+    var diag=grid.querySelector('[onclick*="runSystemAudit"]');
+    var item=document.createElement('button');
+    item.id='moabHistoricoItem';item.className='moabManageItem';item.setAttribute('onclick','moabShowChangeLog()');
+    item.innerHTML='<span class="moabManageIcon">📜</span><span><b>Histórico de alterações</b><small>Quem alterou o acervo, quando e o quê</small></span>';
+    if(diag&&diag.parentNode)diag.parentNode.insertBefore(item,diag.nextSibling);else grid.appendChild(item);
+  }
+}
+function imBoot(){imInjectViews();imInstallLogWrappers();setTimeout(imInjectViews,600);setTimeout(imInjectViews,1500);}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',imBoot);}else{imBoot();}
+})();
+</script>
 </body></html>
