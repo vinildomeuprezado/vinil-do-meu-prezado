@@ -2436,6 +2436,127 @@ body{background:linear-gradient(180deg,#160a0e,#1a0e12 55%,#120709)}
 .moabInstallHint b{color:#e0c07a}
 .moabInstallHint small{color:#d9c3cb}
 </style>
+<style id="moab-harmonia-v1">
+/* V16.13 — Harmonia visual da tela inicial (o Moab sentiu falta de harmonia:
+   cartões coloridos demais, dois heróis repetidos, fontes desajustadas).
+   Só aparência: nenhuma estrutura, dado, texto de conteúdo ou comportamento
+   foi alterado. O modo Alto contraste (.highContrast) é restaurado no fim. */
+:root{
+  --moab-f-hero:clamp(30px,5vw,40px);
+  --moab-f-card:20px;
+  --moab-f-body:15px;
+  --moab-f-small:13px;
+  --moab-f-eyebrow:11px;
+  --moab-lh-title:1.2;
+  --moab-lh-body:1.55;
+  --moab-gap:16px;
+  --moab-radius:20px;
+}
+
+/* ---------- 3. Escala tipográfica única ---------- */
+.mainHeader .brandCopy .eyebrow{font-size:11px!important;letter-spacing:.18em!important;color:#e0c07a!important}
+.mainHeader .brandCopy h1{font-size:var(--moab-f-hero)!important;line-height:1.05!important}
+.mainHeader .sub{display:none!important}
+
+/* ---------- 2. Um só herói: cabeçalho + hero fundidos ---------- */
+body.moabDashboardHome .mainHeader{margin:0!important;padding:26px 22px 0!important;background:linear-gradient(180deg,#2e1a21,#241019)!important;border:1px solid rgba(224,192,122,.25)!important;border-bottom:0!important;border-radius:22px 22px 0 0!important}
+body.moabDashboardHome .heroVinyl{margin:0 0 16px!important;border-top:0!important;border-radius:0 0 22px 22px!important;padding:16px 26px 24px!important;min-height:0!important;grid-template-columns:190px minmax(0,1fr)!important;background:linear-gradient(180deg,#241019,#1c0d12)!important}
+body.moabDashboardHome .heroVinyl .heroKicker,
+body.moabDashboardHome .heroVinyl .heroCopy h2,
+body.moabDashboardHome .heroVinyl .heroMetrics,
+body.moabDashboardHome .heroVinyl .heroBadge{display:none!important}
+body.moabDashboardHome .heroVinyl .heroDisc{width:178px!important;height:178px!important}
+body.moabDashboardHome .heroVinyl .heroCopy{padding:0 0 0 8px!important}
+body.moabDashboardHome .heroVinyl .heroCopy p{font-size:16px!important;line-height:1.55!important;color:#f2e8dc!important;max-width:none!important}
+body.moabDashboardHome .moabInstallHint{margin:16px 0!important}
+
+/* ---------- Instalação: texto à esquerda, como o resto ---------- */
+.moabInstallHint{text-align:left!important;padding:18px 20px!important;border-radius:20px!important}
+.moabInstallHint b{font-size:18px!important;line-height:1.3!important}
+.moabInstallHint small{font-size:13px!important;line-height:1.55!important;margin-top:6px!important}
+#moabInstallBtn{width:100%!important;min-height:48px!important;font-size:15px!important;border-radius:14px!important;margin-top:12px!important}
+
+/* ---------- 4. Busca: mesma altura e tipografia nos três controles ---------- */
+#moabHomeSearch{margin:0 0 16px!important}
+#moabHomeSearch .moabSearchCard{padding:16px 20px!important;border-radius:20px!important;background:linear-gradient(135deg,#2a151c,#22101a)!important;border-color:#5a3340!important}
+#moabHomeSearch .moabSearchInput{min-height:50px!important;font-size:16px!important;background:#200f15!important;border-color:#5a3340!important;border-radius:14px!important;color:#f2e8dc!important}
+#moabHomeSearch .moabSearchBtn{min-height:50px!important;font-size:15px!important;border-radius:14px!important;padding:13px 20px!important}
+#moabHomeSearch .moabAllBtn{flex:1 1 100%!important;min-height:50px!important;font-size:15px!important;border-radius:14px!important;background:#2a151c!important;border-color:#5a3340!important;color:#f2e8dc!important;margin:12px 0 0!important}
+
+/* ---------- 1. Cartões unificados: fim do arco-íris ---------- */
+#moabHomeDashboard{gap:14px!important;margin:0 0 16px!important}
+#moabHomeDashboard .moabDashCard{min-height:120px!important;border-radius:20px!important;padding:20px 48px 20px 20px!important;background:linear-gradient(135deg,#2e1820,#22101a)!important;border:1px solid #5a3340!important;border-left:3px solid rgba(224,192,122,.55)!important;box-shadow:0 10px 26px rgba(0,0,0,.35)!important}
+#moabHomeDashboard .moabDashCard.loginGold{background:linear-gradient(135deg,#3a2417,#241019)!important;border-color:#a8783f!important;border-left:3px solid #e0c07a!important}
+#moabHomeDashboard .moabDashCard:hover{transform:translateY(-3px)!important;border-color:#a8783f!important;box-shadow:0 16px 34px rgba(0,0,0,.45)!important}
+#moabHomeDashboard .moabDashCard .ico{font-size:26px!important;color:#e0c07a!important;margin-bottom:10px!important}
+#moabHomeDashboard .moabDashCard b{font-size:20px!important;line-height:1.25!important;color:#f2e8dc!important}
+#moabHomeDashboard .moabDashCard small{font-size:13px!important;line-height:1.5!important;color:#c9a9b2!important}
+#moabHomeDashboard .moabDashCard::after{background:rgba(224,192,122,.14)!important;color:#e0c07a!important}
+
+/* ---------- 5. Disco do Dia: capa maior, texto sem corte ---------- */
+.moabDiscoDia{border-radius:20px!important;padding:20px!important;gap:18px!important;align-items:center!important}
+.moabDiscoDia img,.moabDiscoDia .ddDisc{width:128px!important;height:128px!important;flex-basis:128px!important}
+.moabDiscoDia .ddEyebrow{font-size:11px!important}
+.moabDiscoDia h3{font-size:20px!important;line-height:1.3!important}
+.moabDiscoDia p{font-size:13px!important;line-height:1.55!important}
+.moabDiscoDia .ddMotivo{font-size:13px!important;line-height:1.55!important}
+.moabDiscoDia .ddActions{margin-top:12px!important}
+.moabDiscoDia .ddActions .btn{min-height:46px!important;font-size:15px!important;line-height:1.2!important;padding:11px 18px!important;border-radius:12px!important}
+
+/* ---------- 6. Menu inferior: mesmo tamanho, ativo leve ---------- */
+#moabHomeRail{width:84px!important}
+#moabHomeRail .railBtn{width:60px!important}
+#moabHomeRail .railBtn span{font-size:20px!important;line-height:1!important}
+#moabHomeRail .railBtn small{font-size:10px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
+#moabHomeRail .railBtn:hover{background:rgba(224,192,122,.10)!important;border-color:#5a3340!important;color:#e0c07a!important;transform:none!important}
+#moabHomeRail .railBtn.primary{background:rgba(224,192,122,.14)!important;border-color:rgba(224,192,122,.45)!important;color:#e0c07a!important;box-shadow:none!important}
+
+/* ---------- Alto contraste: restaura o modo de acessibilidade ---------- */
+body.highContrast.moabDashboardHome .mainHeader,
+body.highContrast.moabDashboardHome .heroVinyl{background:#000!important;border-color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard,
+body.highContrast .moabDiscoDia,
+body.highContrast .moabInstallHint,
+body.highContrast #moabHomeSearch .moabSearchCard{background:#000!important;border-color:#fff!important;color:#fff!important}
+body.highContrast .moabDashCard b,
+body.highContrast .moabDiscoDia h3,
+body.highContrast .moabInstallHint b,
+body.highContrast .mainHeader .brandCopy h1,
+body.highContrast .heroCopy p,
+body.highContrast #moabHomeSearch .moabSearchInput{color:#fff!important}
+body.highContrast .moabDashCard small,
+body.highContrast .moabDiscoDia p,
+body.highContrast .moabInstallHint small{color:#eee!important}
+body.highContrast .moabDashCard .ico,
+body.highContrast .moabDiscoDia .ddEyebrow,
+body.highContrast .moabInstallHint b{color:#ffeb3b!important}
+body.highContrast #moabHomeRail .railBtn.primary{background:#222!important;border-color:#ffeb3b!important;color:#ffeb3b!important}
+
+@media(max-width:900px){
+  .mainHeader .brandCopy h1{font-size:26px!important}
+  body.moabDashboardHome .mainHeader{padding:18px 14px 0!important;border-radius:18px 18px 0 0!important}
+  body.moabDashboardHome .heroVinyl{grid-template-columns:96px minmax(0,1fr)!important;padding:16px 18px!important;min-height:0!important;border-radius:0 0 18px 18px!important}
+  body.moabDashboardHome .heroVinyl .heroDisc{width:92px!important;height:92px!important}
+  body.moabDashboardHome .heroVinyl .heroCopy p{font-size:15px!important}
+  #moabHomeRail{width:auto!important}
+  #moabHomeRail .railBtn{flex:1 1 0!important;min-width:0!important;width:auto!important;height:54px!important}
+  #moabHomeRail .railBtn span{font-size:20px!important}
+  #moabHomeRail .railBtn small{font-size:10px!important}
+}
+@media(max-width:560px){
+  body.moabDashboardHome .heroVinyl{grid-template-columns:1fr!important}
+  body.moabDashboardHome .heroVinyl .heroCopy{text-align:center!important;padding:0!important}
+  #moabHomeSearch .moabSearchCard{padding:14px!important}
+  #moabHomeSearch .moabSearchBtn{font-size:0!important;padding:0!important;width:50px!important;min-height:50px!important;flex:0 0 50px!important}
+  #moabHomeSearch .moabSearchBtn::after{content:'⌕';font-size:20px}
+  #moabHomeSearch .moabAllBtn{width:100%!important}
+  .moabDiscoDia{flex-direction:column!important;align-items:flex-start!important}
+  .moabDiscoDia img,.moabDiscoDia .ddDisc{width:140px!important;height:140px!important;flex-basis:140px!important}
+  .moabDiscoDia .ddBody{width:100%!important}
+  .moabDiscoDia .ddActions{width:100%!important}
+  .moabDiscoDia .ddActions .btn{flex:1!important}
+}
+</style>
 <script id="moab-imersao-v1-js">
 /* V16.9 — Sala de Audição: imersão completa no acervo.
    Estante virtual (por gênero e por década), Disco do dia, Diário de audição,
