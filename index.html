@@ -3684,4 +3684,116 @@ body.highContrast .btn.primary,body.highContrast .moabNavBtn.primary,body.highCo
 }
 </style>
 
+<style id="moab-espirito-v1">
+/* V16.23 — ESPÍRITO (a correção de verdade; o Moab não gostou da V16.22).
+   Diagnóstico honesto, visto no print do celular dele (7:40): a página
+   estava CLARA DEMAIS — quase branca, doía os olhos. O pergaminho da
+   V16.22 era um bege claro e plano (vinheta alfa 0,06–0,10, invisível),
+   o cartão "Leve o acervo no bolso" continuava CLARO (a V16.20 o tinha
+   deixado em #EFE4CB e a V16.22 não o tocou) e os títulos em bronze
+   eram marrom chapado, não metal. O espírito pedido — antigo, clássico,
+   erudito — não chegava. A correção: a página é uma SALA DE MADEIRA
+   ESCURA E QUENTE (biblioteca antiga, salão de fonógrafo); o pergaminho
+   é só o papel sobre a mesa.
+   1. PERGAMINHO VISIVELMENTE ENVELHECIDO: base mais quente e mais
+      profunda (#EFE0BC/#E9D8B0, nunca bege claro e plano), vinheta quente
+      forte nas bordas (até 0,30 nos cantos), manchas de idade visíveis
+      (alfa 0,07–0,18) e beiradas levemente chamuscadas. Lê como papel
+      antigo à primeira vista; o centro, onde se lê, fica limpo.
+   2. TÁBUAS DE MOGNO NA PRIMEIRA TELA: o cartão de instalar, o cartão
+      de busca e os cartões da tela inicial são tábuas de mogno polido
+      (gradiente #3A2415 → #2B1B12, brilho de verniz, filete dourado),
+      texto claro sobre a madeira. A madeira escura DOMINA a primeira
+      tela; o claro fica só para o papel. O trilho inferior também vira
+      mogno. Os botões sobre a madeira viram PLACAS DE BRONZE (latão
+      com texto escuro) — metal gravado, não madeira sobre madeira.
+   3. TÍTULOS EM BRONZE QUE LEEM COMO METAL: gradiente de bronze
+      (brilho claro no topo, bronze escuro na base) + relevo de sombra,
+      como letra cortada em placa de metal. Sobre o mogno o gradiente
+      vai do claro ao escuro (11,8:1 a 5,0:1); sobre o pergaminho o
+      gradiente é pesado para o bronze escuro, porque bronze claro sobre
+      pergaminho não passa (o #C9A86A dá só 1,56:1). O corpo das letras
+      sobre pergaminho fica em #8A6D2B–#6B4E1A (3,36–4,5:1, texto grande
+      AA = 3:1); o brilho superior é só o filete de luz do metal.
+      Regra de segurança: o gradiente só aplica dentro de @supports
+      (background-clip:text); fora dele o título fica em bronze sólido
+      #8A6D2B (3,36:1) — nunca some. E o -webkit-text-fill-color dos
+      filhos (ornamento ✦, tagline em itálico) é restaurado
+      explicitamente, para o gradiente não apagar nada.
+   4. FUSÃO cabeçalho/herói: margem zero dos dois lados (o vão que
+      restava some) e herói em pergaminho mais profundo.
+   Contraste medido por cálculo (WCAG): bronze #C9A86A 7,33:1 no mogno
+   (7,76:1 no mogno mais escuro #241610); creme #EFE6D2 13,34:1 no mogno;
+   #8A6D2B 3,36:1 no pergaminho do cabeçalho e 3,73:1 no pergaminho do
+   herói (texto grande AA); #7C5A20 4,33:1 / 4,81:1; mogno #2B1B12
+   12,19:1 no pergaminho mais profundo; madeira #5C3A21 7,43:1; texto
+   escuro #2B1B12 sobre placa de bronze #B08D3E 5,0:1. Tudo AA.
+   Só aparência; nenhuma estrutura, dado, texto de função ou
+   comportamento foi alterado. Tudo dentro de @media screen para não
+   tocar o catálogo impresso (A4). */
+@media screen{
+/* ---------- 1. pergaminho VISIVELMENTE envelhecido ---------- */
+body{background:radial-gradient(ellipse 130% 100% at 50% 40%,rgba(0,0,0,0) 46%,rgba(96,58,28,.16) 78%,rgba(58,32,12,.30) 100%),radial-gradient(480px 260px at 6% 4%,rgba(122,84,38,.14),transparent 70%),radial-gradient(420px 240px at 94% 14%,rgba(96,58,28,.13),transparent 70%),radial-gradient(200px 140px at 2% 92%,rgba(58,32,12,.18),transparent 70%),radial-gradient(180px 130px at 98% 88%,rgba(58,32,12,.16),transparent 70%),radial-gradient(700px 380px at 50% 108%,rgba(96,58,28,.12),transparent 70%),radial-gradient(120px 90px at 22% 55%,rgba(122,84,38,.07),transparent 70%),radial-gradient(90px 70px at 78% 62%,rgba(96,58,28,.07),transparent 70%),linear-gradient(180deg,#EFE0BC,#E9D8B0 55%,#EFE0BC)!important;background-attachment:fixed!important}
+/* ---------- 2. cabeçalho: pergaminho mais profundo ---------- */
+.mainHeader{background:linear-gradient(180deg,#E6D8B4,#DCC79C)!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 10px 30px rgba(43,27,18,.12)!important}
+body.moabDashboardHome .mainHeader{border-bottom:0!important;border-radius:22px 22px 0 0!important;margin-bottom:0!important}
+/* ---------- 3. título do app em bronze metal (sobre pergaminho) ---------- */
+.mainHeader .brandCopy h1{color:#8A6D2B!important}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+.mainHeader .brandCopy h1{background:linear-gradient(180deg,#D9BE7A 0%,#B08D3E 15%,#8A6D2B 45%,#6B4E1A 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(43,27,18,.55),0 -1px 0 rgba(255,248,225,.45)!important}
+}
+.mainHeader .brandCopy h1::after{-webkit-text-fill-color:#A67C37!important}
+/* ---------- 4. fusão cabeçalho/herói: sem vão ---------- */
+body.moabDashboardHome .heroVinyl{margin-top:0!important}
+.mainHeader + .heroVinyl{margin-top:0!important}
+body.moabDashboardHome .heroVinyl{background:linear-gradient(180deg,#EFE0BC,#E9D8B0)!important;border:2px solid #A67C37!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.14)!important}
+/* ---------- 3b. contagem "685 discos" em bronze metal (texto grande) ---------- */
+.heroCount{color:#8A6D2B!important}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+.heroCount,.heroVinyl .heroCopy h2{background:linear-gradient(180deg,#D9BE7A 0%,#B08D3E 15%,#8A6D2B 45%,#6B4E1A 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(43,27,18,.55),0 -1px 0 rgba(255,248,225,.45)!important}
+}
+.heroVinyl .heroCopy h2 em{-webkit-text-fill-color:#2B1B12!important;color:#2B1B12!important}
+/* ---------- 2b. cartão de instalar: tábua de mogno lustrado ---------- */
+.moabInstallHint{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
+.moabInstallHint b{color:#C9A86A!important}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+.moabInstallHint b{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
+}
+.moabInstallHint small{color:#EFE6D2!important}
+/* ---------- 2c. botão de instalar: placa de bronze ---------- */
+#moabInstallBtn{background:linear-gradient(180deg,#D9BE7A,#B08D3E 55%,#A67C37)!important;color:#2B1B12!important;border:1px solid #7C5A20!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.55),0 4px 12px rgba(0,0,0,.35)!important}
+#moabInstallBtn.waiting{opacity:.75!important}
+/* ---------- 2d. cartão de busca: tábua de mogno lustrado ---------- */
+#moabHomeSearch .moabSearchCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important}
+#moabHomeSearch .moabSearchEyebrow{color:#C9A86A!important}
+#moabHomeSearch .moabSearchSub{color:#EFE6D2!important}
+#moabHomeSearch .moabSearchInput{background:#F4EFE6!important;color:#2B1B12!important;border:1px solid #A67C37!important}
+#moabHomeSearch .moabSearchInput::placeholder{color:#7A6A52!important}
+#moabHomeSearch .moabSearchTitle{color:#C9A86A!important}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+#moabHomeSearch .moabSearchTitle{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
+}
+/* ---------- 2e. botões da busca: placas de bronze ---------- */
+#moabHomeSearch .moabSearchBtn,#moabHomeSearch .moabAllBtn{background:linear-gradient(180deg,#D9BE7A,#B08D3E 55%,#A67C37)!important;color:#2B1B12!important;border:1px solid #7C5A20!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.55),0 4px 12px rgba(0,0,0,.35)!important}
+/* ---------- 3c. títulos dos cartões e do Disco do Dia: bronze metal ---------- */
+#moabHomeDashboard .moabDashCard b,.moabDashCard b{color:#C9A86A!important}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+#moabHomeDashboard .moabDashCard b,.moabDashCard b{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
+.moabDiscoDia h3{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
+}
+/* ---------- 2f. trilho inferior: mogno lustrado ---------- */
+#moabHomeRail{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;border:1px solid #A67C37!important;box-shadow:0 -4px 18px rgba(43,27,18,.35)!important}
+#moabHomeRail .railBtn{color:#EFE6D2!important;background:transparent!important}
+#moabHomeRail .railBtn small{color:#EFE6D2!important}
+#moabHomeRail .railBtn.primary{background:linear-gradient(145deg,#4A3418,#2B1B12)!important;border-color:#A67C37!important;color:#C9A86A!important}
+#moabHomeRail .railBtn.primary small{color:#C9A86A!important}
+/* ---------- alto contraste: restaura o modo de acessibilidade ---------- */
+body.highContrast .moabInstallHint,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast #moabHomeRail,body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroCount,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeSearch .moabSearchTitle,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .moabInstallHint b{color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;background:none!important}
+body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast #moabHomeSearch .moabAllBtn{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
+body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
+body.highContrast .moabInstallHint small,body.highContrast #moabHomeSearch .moabSearchSub,body.highContrast #moabHomeRail .railBtn.primary,body.highContrast #moabHomeRail .railBtn.primary small{color:#fff!important}
+}
+</style>
+
 </body></html>
