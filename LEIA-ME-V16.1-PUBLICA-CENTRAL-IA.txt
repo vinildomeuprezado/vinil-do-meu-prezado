@@ -1,0 +1,17 @@
+VINIL DO MEU PREZADO — V16.1 PUBLICA + CENTRAL IA
+
+BASE
+Esta versão foi derivada diretamente da V16 UNIFICADA enviada anteriormente.
+
+ACESSO PÚBLICO
+Sem login: pesquisa na tela inicial, busca por artista/álbum/gênero/gravadora/catálogo/observações e consulta do acervo completo.
+Com login autorizado: Gerenciamento, edição, backup administrativo, identificação/atualização inteligente e sincronização.
+
+CENTRAL IA
+Uma única ação reúne pesquisa automática, capas, metadados, faixas e preparação para IA visual dos casos pendentes.
+
+INTEGRIDADE
+A sequência física #001–#685 é protegida e conferida antes/depois das atualizações.
+
+GRAMOFONE
+Mantido o gramofone 3D da V16 aprovada, sem alteração de proporção.

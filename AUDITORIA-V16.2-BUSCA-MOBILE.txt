@@ -1,0 +1,18 @@
+AUDITORIA V16.2 — CORREÇÃO BUSCA MOBILE
+
+Backup registros: 685
+Sequência #001–#685: True
+Capas/assets: 336 arquivos
+Blocos JavaScript: 27
+Sintaxe JavaScript: OK
+Correção V16.2 presente: True
+Busca pública sem login: True
+Campo de busca: True
+Botão Todos os discos: True
+Manifest presente: True
+Service Worker presente: True
+Ícone 192 presente: True
+Ícone 512 presente: True
+index SHA-256: 54920b5962ea45e6eeea7bf91dcfea690fe6c74c6629a1c7d2da35df821ac8d3
+
+Correção específica: em telas <=560px o botão de busca passa a ser um botão de 52px somente com o ícone, impedindo o texto "Pesquisar" de transbordar sobre a interface. O pseudo-elemento decorativo do cartão recebe pointer-events:none. A busca pública ganhou listener direto de click/Enter e uma rotina robusta de filtragem.

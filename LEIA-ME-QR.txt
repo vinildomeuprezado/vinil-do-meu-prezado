@@ -1,0 +1,55 @@
+QR CODE DO "VINIL DO MEU PREZADO" — LEIA-ME
+==============================================
+
+PROBLEMA: O QR CODE ATUAL ESTÁ QUEBRADO
+----------------------------------------
+Os dois cartões de QR que acompanham este pacote apontam para:
+    https://celebrated-piroshki-4bdf64.netlify.app/
+Esse endereço NÃO existe — abre uma página de erro 404 da Netlify.
+Quem apontar a câmera para o cartão de visitas NÃO chega ao acervo.
+
+Não reimprima esses cartões até gerar QRs novos com o endereço certo.
+
+COMO RESOLVER (PASSO A PASSO)
+-----------------------------
+1. Publique o conteúdo desta pasta (index.html, sw.js, manifest.webmanifest,
+   pasta icons/, pasta assets/) num endereço HTTPS de verdade.
+   Exemplos: Netlify (arraste a pasta no painel), GitHub Pages, Vercel,
+   ou qualquer hospedagem com HTTPS.
+2. Anote o endereço final, por exemplo:
+       https://vinil-do-meu-prezado.netlify.app/
+3. Rode o gerador (precisa de Python com a biblioteca qrcode):
+       pip install "qrcode[pil]"
+       python3 gerar-qr.py https://vinil-do-meu-prezado.netlify.app/
+   Ele cria os dois arquivos novos, com o logo do gramofone no centro:
+       QR_Vinil_do_Meu_Prezado_GRAMOFONE.png
+       QR_Vinil_do_Meu_Prezado_CARTAO_VISITAS.png
+4. Antes de imprimir, aponte a câmera do celular para o QR novo e confira
+   se ele abre o acervo. Só depois mande imprimir os cartões.
+
+O QUE JÁ FOI FEITO NESTA VERSÃO CORRIGIDA (V16.3)
+--------------------------------------------------
+- O logo do gramofone 3D agora existe como arquivo (antes só existia
+  embutido dentro do index.html):
+      assets/logo-gramofone.jpg   (520x480, arte original)
+      assets/logo-gramofone.png   (mesma arte em PNG)
+      assets/logo-gramofone-quadrado.png (480x480, para os ícones)
+  O cabeçalho do app e o menu lateral agora usam o arquivo, e os ícones
+  do app (icons/icon-192.png e icons/icon-512.png) foram refeitos com
+  o gramofone sobre fundo escuro.
+- Service worker: registro relativo (./sw.js) para funcionar em subpasta,
+  e nome do cache atualizado para vinil-do-meu-prezado-v16.3.
+- As funções norm, esc2 e $m, apontadas como "duplicadas" na auditoria,
+  NÃO foram removidas: cada uma vive dentro do seu próprio módulo
+  (função isolada) e é usada por ele — removê-las quebraria o app.
+  Só existe uma definição global de cada nome; o resto são cópias locais.
+
+PENDÊNCIAS QUE NÃO DÁ PARA RESOLVER SEM O MOAB
+----------------------------------------------
+- O endereço real de publicação (só ele sabe onde o app está hospedado).
+- As 349 capas que faltam (#001–#012 e #239–#575): esses discos aparecem
+  como "Sem capa registrada". Não foram inventadas capas.
+- A chave do Supabase está embutida no index.html. A chave publicável
+  pode ficar no cliente, mas a segurança depende 100% das regras RLS
+  configuradas no Supabase — confira se as tabelas não permitem escrita
+  por qualquer visitante.

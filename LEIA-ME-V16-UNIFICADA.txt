@@ -1,0 +1,19 @@
+VINIL DO MEU PREZADO — V16 UNIFICADA
+
+Base: V16-FINAL-AUDITADA-RESPONSIVA enviada pelo usuário.
+
+Alteração principal desta versão:
+- IA / identificação e Atualização/Pesquisa foram unificadas em uma única Central: “Identificação e atualização inteligente”.
+- O fluxo mostra progresso item a item e uma mensagem final de conclusão.
+- Antes da execução, é criado backup preventivo.
+- A sequência física #001–#685 é verificada antes e depois.
+- A etapa automática pesquisa metadados e capas; itens que não podem ser confirmados são preparados para IA visual.
+- O importador de resultados da IA valida IDs e evita sobrescrever dados existentes sem confiança alta.
+- A fila de chamadas ao MusicBrainz foi protegida contra excesso de requisições.
+- O gramofone 3D da V16 foi preservado.
+
+Publicação:
+Envie o conteúdo deste pacote para o diretório raiz do deploy, mantendo index.html, manifest.webmanifest, sw.js, icons/ e backup/.
+
+Importante:
+A etapa de IA visual preparada pelo aplicativo não é uma chamada automática a um modelo externo: o app prepara o pacote/protocolo e valida o JSON devolvido pela IA.

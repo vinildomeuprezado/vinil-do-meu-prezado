@@ -1,0 +1,12 @@
+{
+  "script_count": 26,
+  "script_failures": [],
+  "serviceWorkerRegistrations": 1,
+  "beforeinstallprompt": 1,
+  "publicConsultation": true,
+  "managerGate": true,
+  "centralIA": true,
+  "legacyIALabels": 0,
+  "innerHTMLAssignments": 54,
+  "index_sha256": "704d3a0b90afa89d7c635d189be8145e9121b04f278acd39102851a812e30264"
+}

@@ -1,0 +1,24 @@
+AUDITORIA V16.3 — REALTIME
+
+{
+  "685_ids": 685,
+  "id_sequence": true,
+  "realtime_subscription": 1,
+  "cloudSubscribe_calls": 5,
+  "realtime_status": true,
+  "safe_pull_snapshot": true,
+  "publication_sql": true,
+  "manifest": true,
+  "sw": true,
+  "icons": true,
+  "script_blocks": 27,
+  "syntax_errors": 0,
+  "duplicate_named_functions": {
+    "norm": 2,
+    "esc2": 2,
+    "$m": 2
+  },
+  "sql_has_publication_guard": true,
+  "assets_count": 336,
+  "index_sha256": "6022dc4885bdff0bff8cd86d827c62eadaf159d3e75902ea00809985406c24e7"
+}

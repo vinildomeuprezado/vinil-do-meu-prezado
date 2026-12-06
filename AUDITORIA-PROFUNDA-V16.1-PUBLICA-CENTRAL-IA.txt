@@ -1,0 +1,20 @@
+{
+  "685_records": true,
+  "sequence_literals": true,
+  "central_button": true,
+  "smart_function": true,
+  "ai_packet": true,
+  "public_search": true,
+  "manager_gate": true,
+  "public_flag": true,
+  "logo_contain": true,
+  "supabase": true,
+  "pwa_manifest": true,
+  "sw": true,
+  "icons": true,
+  "all_js_syntax": true,
+  "no_identified_tdz": true,
+  "sha256_index": "8bcd827d10a83e5cbf38a45d9437b4ed4cd880936354fa7a657d0ba23b783158",
+  "script_count": 27,
+  "script_failures": []
+}

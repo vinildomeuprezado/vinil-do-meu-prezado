@@ -1,0 +1,46 @@
+AUDITORIA PROFUNDA — VINIL DO MEU PREZADO — V16 UNIFICADA
+Data: 21/09/2026
+Base: V16-FINAL-AUDITADA-RESPONSIVA enviada pelo usuário
+
+[OK] Base V16 possui 685 registros no backup
+[OK] Sequência do backup exatamente #001–#685
+[OK] Uma única ação de identificação/atualização no Gerenciamento
+[OK] Aba duplicada IA removida da barra principal
+[OK] Fluxo unificado executável
+[OK] Preparação da etapa IA visual
+[OK] Progresso visível
+[OK] Backup preventivo antes da atualização
+[OK] Verificação de sequência antes/depois
+[OK] Proteção do importador IA contra IDs inválidos/duplicados
+[OK] Importador IA preserva dados existentes salvo confiança alta
+[OK] MusicBrainz com fila de 1 chamada por intervalo
+[OK] MusicBrainz API presente
+[OK] Cover Art Archive presente
+[OK] Apple/iTunes presente
+[OK] Deezer presente
+[OK] Capa externa não substitui foto física
+[OK] Gramofone usa contain
+[OK] PWA manifest referenciado
+[OK] Service worker registrado
+[OK] beforeinstallprompt presente
+[OK] Supabase preservado
+[OK] Todos os scripts passam node --check
+
+HTML bytes: 842242
+HTML SHA-256: b9004192e70e41cf8c94d1a7d62a9af6c26735cafc7d8f4c49e871b6f891357a
+Backup records: 685
+IDs first/last: [1] / [685]
+Script blocks: 26
+Manifest bytes: 608
+Service worker bytes: 1213
+Logo CSS blocks detected: 10
+
+VALIDAÇÃO DE SINTAXE: todos os 26 blocos <script> foram extraídos e passaram por node --check.
+TESTE DE NAVEGADOR: tentativa de execução headless local não concluiu dentro do limite do ambiente de auditoria; portanto não é declarada como teste funcional Android/Chrome.
+
+OBSERVAÇÃO DE IA: o navegador não possui, por si só, uma chave de modelo de IA para análise visual. Esta versão integra a etapa automática de pesquisa e prepara um pacote/protocolo estruturado para IA visual, além de validar o JSON retornado.
+
+FONTES TÉCNICAS DA PESQUISA:
+MusicBrainz API: https://musicbrainz.org/doc/MusicBrainz_API
+MusicBrainz Rate Limiting: https://musicbrainz.org/doc/MusicBrainz_API/Rate_Limiting
+Cover Art Archive API: https://musicbrainz.org/doc/Cover_Art_Archive/API
