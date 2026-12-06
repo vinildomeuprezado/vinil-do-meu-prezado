@@ -1224,11 +1224,11 @@ body{min-height:100vh;}
   'use strict';
   function el(id){return document.getElementById(id)}
   function hideHomeOnly(){
-    ['moabHomeSearch','moabHomeResults','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','moabPublicAccessNote'].forEach(function(id){var x=el(id);if(x)x.style.setProperty('display','none','important')});
+    ['moabHomeSearch','moabHomeResults','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','moabPublicAccessNote','appCreditsFooter'].forEach(function(id){var x=el(id);if(x)x.style.setProperty('display','none','important')});
     var hero=document.querySelector('.heroVinyl');if(hero)hero.style.setProperty('display','none','important');
   }
   function showHomeOnly(){
-    ['moabHomeSearch','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','moabPublicAccessNote'].forEach(function(id){var x=el(id);if(x)x.style.removeProperty('display')});
+    ['moabHomeSearch','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','moabPublicAccessNote','appCreditsFooter'].forEach(function(id){var x=el(id);if(x)x.style.removeProperty('display')});
     var hero=document.querySelector('.heroVinyl');if(hero)hero.style.removeProperty('display');
     var hr=el('moabHomeResults');if(hr)hr.style.setProperty('display','none','important');
   }
@@ -1385,7 +1385,7 @@ window.moabFinalAudit=function(){
  window.openMinorOrganizationHelp=function(){openModal('Organização dos formatos menores','<div class="techNote"><p><b>A sequência física continua única:</b> um novo item recebe o próximo número disponível.</p><p><b>A organização é independente:</b> os formatos menores não entram na ordem das prateleiras de LPs.</p><p><b>Local físico:</b> use Armário, sequência e posição próprios.</p><p>O número físico continua identificando o item; o armário identifica onde ele está guardado.</p></div>')};
  window.renderMenor=function(){var a=records.filter(function(r){return r.type==='MENOR'}).slice().sort(function(x,y){return String(x.cabinet||x.shelf||'').localeCompare(String(y.cabinet||y.shelf||''),'pt',{numeric:true})||Number(x.cabinetPosition||x.shelfPosition||99999)-Number(y.cabinetPosition||y.shelfPosition||99999)||Number(x.cabinetSequence||x.shelfSequence||99999)-Number(y.cabinetSequence||y.shelfSequence||99999)||x.id-y.id});var el=document.getElementById('menorList');if(el)el.innerHTML=a.length?a.map(card).join(''):'<div class="empty">Nenhum formato menor cadastrado.</div>'};
  var oldShow=window.showRecord;if(typeof oldShow==='function')window.showRecord=function(id){oldShow(id);setTimeout(function(){var acts=document.querySelector('#modalBody .actions');if(acts&&!acts.querySelector('.techOpenBtn')){var b=document.createElement('button');b.className='btn techOpenBtn';b.textContent='📋 Ficha técnica';b.onclick=function(){openTechnicalSheet(id)};acts.prepend(b)}},30)};
- document.addEventListener('DOMContentLoaded',function(){var f=document.getElementById('appCreditsFooter');if(f)f.style.display='none';if(typeof renderMenor==='function')renderMenor()});
+ document.addEventListener('DOMContentLoaded',function(){if(typeof renderMenor==='function')renderMenor()});
 })();
 </script>
 <script id="moab-pwa-register-v4">
@@ -3129,6 +3129,7 @@ body.highContrast .modal .sheet,body.highContrast .sheet{background:#000!importa
 </style>
 <style id="moab-sala-consolidada-v1">
 /* V16.33 (2026-12-06) — AUTODIAGNÓSTICO: dourado vivo padronizado (h1 / instalar / selo Disco do Dia), respiro no fim da página; migração de dados e travas de credencial no JS. */
+/* V16.35 (2026-12-06) — rodapé de créditos só na home: entra em hideHomeOnly/showHomeOnly (mesmo padrão da nota pública na V16.34) + regra abaixo garantindo visível na home; removido o esconde-footer do DOMContentLoaded de moab-v45-ficha-menor-js. */
 /* ============ V16.29 — "CONSOLIDAÇÃO DA SALA" (2026-12-06) ============
    O CSS da tela inicial tinha 51 blocos e ~1460 regras empilhadas desde a
    V16.3 (pergaminho claro, mogno, bronze, gradientes de texto) — e a tela
@@ -3201,6 +3202,8 @@ body{background:radial-gradient(ellipse 130% 55% at 50% 0%,rgba(224,178,94,.22),
 .moabInstallHint small{display:block!important;color:#EFE6D2!important;margin-top:3px!important;line-height:1.35!important;font-size:11px!important}
 #moabInstallBtn,#moabInstallBtn.waiting,#moabInstallBtn:disabled{display:block!important;width:100%!important;min-height:36px!important;font-size:16px!important;font-variant:small-caps!important;letter-spacing:.16em!important;font-weight:800!important;margin-top:6px!important;padding:8px 14px!important;border-radius:14px!important;background:#D9BE7A!important;color:#211507!important;border:1px solid #8A6D2B!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.6),0 4px 12px rgba(0,0,0,.4)!important;opacity:1!important;-webkit-text-fill-color:#211507!important}
 #moabNetworkBadge{display:block!important;margin:6px 0 0!important;padding:0!important;color:#EFE6D2!important;font-size:12px!important;line-height:1.4!important;opacity:1!important}
+/* V16.35 — rodapé de créditos só na home: no DOM ele fica logo antes de #ouvir, então aparecia entre o cabeçalho e a visão em Ouvir (e no fim das outras visões). Fora da home o hideHomeOnly() o esconde (inline !important); aqui só se garante que NA home ele aparece, vencendo a regra antiga `.moabDashboardHome .footer{display:none!important}` do bloco moab-navigation-audit-fix (ID vence classe). */
+body.moabDashboardHome #appCreditsFooter{display:block!important}
 
 /* ---------- D. Herói: madeira escura, sem emenda com o cabeçalho ---------- */
 .app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{display:grid!important;grid-template-columns:1fr!important;gap:6px!important;align-items:center!important;text-align:center!important;background:#211507!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:none!important;margin:0 0 8px!important;margin-top:0!important;padding:0 14px 10px!important;min-height:0!important;height:auto!important;scroll-margin-bottom:140px!important;position:relative!important}
