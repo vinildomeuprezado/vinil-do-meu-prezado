@@ -4031,5 +4031,71 @@ body.highContrast .heroVinyl .heroCopy h2{background:none!important;color:#ffeb3
 body.highContrast .modal .sheet,body.highContrast .sheet{background:#000!important;color:#fff!important}
 </style>
 
+<style id="moab-sala-fechamento-v1">
+/* V16.27 — FECHAMENTO DA SALA DO CASTELO.
+   A sala chegou na V16.26; restavam 6 defeitos vistos em tela real. A direção é a
+   mesma: a sala de um castelo — madeira escura, latão, luz de lamparina — onde se
+   ouve um vinil tomando um bom vinho. Nada de bege claro, nada de letra que some. */
+/* 1 — A frase do Moab tem que se ler. Causa: a tagline ainda carregava a cor
+   mogno escuro #2B1B12 da era do pergaminho claro (linha ~3382) sobre a madeira
+   escura. Agora é creme claro sobre a madeira: ~14,6:1 (AA folgado). */
+.heroCopy p .heroTagline,.heroTagline{color:#F2E6CF!important;text-shadow:0 1px 3px rgba(0,0,0,.65)!important}
+/* 2 — Gramofone inteiro numa tela só. Causa: a foto era larga demais (520px de
+   largura = 480px de altura) para o espaço que sobra depois do cabeçalho
+   (~1140px) e antes da barra inferior, ainda mais com a barra de endereço do
+   navegador roubando altura da viewport. Conta: viewport 1920 − cabeçalho
+   ~1110 (compactado) − barra ~90 = ~720px livres; a foto agora tem no máximo
+   400px de largura = 369px de altura (32vh = 614px não limita), e o herói
+   inteiro (foto + placa + frase + métricas ≈ 566px) cabe antes da barra.
+   Como o fundo é background-size:contain, encolher a caixa nunca corta a foto. */
+body.moabDashboardHome .heroVinyl .heroDisc,.heroVinyl .heroDisc{width:auto!important;max-width:min(400px,92%)!important;max-height:32vh!important;aspect-ratio:13/12!important;height:auto!important}
+/* Compactar o cabeçalho para dar ar à foto: menos padding no topo e no cartão
+   de instalar, menos margem entre o cartão e o selo de rede. */
+.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{padding:14px 16px 0!important}
+.moabInstallHint{margin:10px 0 6px!important;padding:12px 14px!important}
+#moabNetworkBadge{margin:2px 0 0!important}
+/* 3 — Cabeçalho e herói: UM SÓ painel. A emenda vinha do fundo em gradiente
+   (cada painel calculava o seu, e qualquer fresta mostrava o fundo do body) e
+   de sobras de margem/padding na junção. Agora os dois têm o MESMO fundo
+   sólido de madeira, a mesma borda dourada, sem sombra, sem raio separado na
+   junção, e o herói sobrepõe o cabeçalho em 2px — não há mais onde aparecer
+   uma linha. */
+.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{background:#211507!important;border:2px solid #8A6D2B!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;box-shadow:none!important;margin-bottom:0!important}
+.app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{background:#211507!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:none!important;margin-top:-2px!important}
+.mainHeader>*:last-child,.mainHeader .brandCopy>*:last-child{margin-bottom:0!important}
+.heroVinyl>*:first-child{margin-top:0!important}
+/* 4 — Rótulos do trilho inferior sem grudar. Causa: 11px com quebra livre
+   transbordava dos botões de ~46px e pintava por cima do vizinho
+   ("PrateleiraEstante", "IdentificaGestão"). Agora 9,5px sem tracking, com
+   hifenização em pt-BR ("Prate-leira", "Identi-ficar"), ícone menor para a
+   segunda linha caber, e overflow cortado dentro do próprio botão — um rótulo
+   nunca mais pinta por cima do outro. */
+#moabHomeRail{height:68px!important;left:6px!important;right:6px!important;padding:5px 6px!important}
+#moabHomeRail .railBtn{height:56px!important;padding:3px 1px!important;min-width:0!important;overflow:hidden!important}
+#moabHomeRail .railBtn span{font-size:19px!important;line-height:1!important;color:#E0C080!important}
+#moabHomeRail .railBtn small{font-size:9.5px!important;line-height:1.2!important;white-space:normal!important;hyphens:auto!important;overflow-wrap:break-word!important;letter-spacing:0!important;text-align:center!important;color:#EFE6D2!important}
+/* 5 — Títulos dourados dos cartões com contraste firme. Causa: o gradiente de
+   bronze da V16.23 descia até #8A6D2B (3,36:1) na base das letras. Novo
+   gradiente vai do dourado claro #E0C080 ao bronze #C9A86A: 9,6:1 a 7,4:1
+   sobre o mogno — firme em toda a letra, mantendo o relevo de metal. */
+#moabHomeDashboard .moabDashCard b,.moabDashCard b,.moabDiscoDia h3{color:#E0C080!important}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+#moabHomeDashboard .moabDashCard b,.moabDashCard b,.moabDiscoDia h3{background:linear-gradient(180deg,#F6E7B8 0%,#EED9A0 25%,#E0C080 50%,#D9BE7A 75%,#C9A86A 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
+}
+/* 6 — Modal da Ficha: o botão "Fechar" era um retângulo bege claro porque o
+   .btn genérico ainda carregava o fundo #FAF7F0 da era do pergaminho (linha
+   ~3410); a caixa "Selecione um tópico" (.techNote) era pergaminho claro por
+   decisão da V16.25. Ambos agora são madeira escura com texto creme. */
+.modal .sheet .btn{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;color:#EFE6D2!important;border:1px solid #8A6D2B!important}
+.modal .sheet .techNote{background:#241608!important;border:1px solid #5C3A21!important;color:#EFE6D2!important}
+.modal .sheet .techNote b{color:#E0C080!important}
+.modal .sheet .techNote p{color:#EFE6D2!important}
+/* Alto contraste continua valendo */
+body.highContrast .heroCopy p .heroTagline{color:#fff!important;text-shadow:none!important}
+body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDashCard b,body.highContrast .moabDiscoDia h3{background:none!important;color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important}
+body.highContrast .modal .sheet .btn{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast .modal .sheet .techNote{background:#000!important;color:#fff!important}
+</style>
+
 
 </body></html>
