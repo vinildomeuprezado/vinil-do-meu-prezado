@@ -2347,6 +2347,94 @@ html,body{overflow-x:hidden}
 .moabLogRow{display:flex;gap:8px;align-items:flex-start;padding:9px 10px;border:1px solid #293b47;border-radius:9px;background:#0b151e;font-size:12px;margin-bottom:6px}
 .moabLogRow small{color:#9fb0ba;white-space:nowrap}
 .moabLogRow b{color:#f1dfbf}
+<style id="moab-paleta-vinho-v1">
+/* V16.11 — Paleta "Vinho Veludo": vinho escuro, dourado claro e creme. Sobrescreve só cores; não toca em estrutura, dados ou blocos anteriores. O modo Alto contraste (.highContrast) continua valendo por especificidade. */
+:root{
+  --bg:#1a0e12;--panel:#2a151c;--panel2:#351a23;--line:#5a3340;
+  --text:#f2e8dc;--muted:#c9a9b2;--accent:#e0c07a;--accent2:#c98a5a;
+  --ok:#7cc79b;--warn:#e0c07a;--danger:#ef8a92;
+  --paper:#f2e8dc;--vinyl:#160a0e;--green:#7fa88d;
+  --moab-bg:#1a0e12;--moab-panel:#2a151c;--moab-panel2:#351a23;
+  --moab-gold:#e0c07a;--moab-gold2:#a8783f;--moab-cream:#f2e8dc;
+  --moab-muted:#c9a9b2;--moab-line:#5a3340;
+}
+html.moab-loading{background:#160a0e}
+body{background:linear-gradient(180deg,#160a0e,#1a0e12 55%,#120709)}
+.panel{background:rgba(42,21,28,.96)}
+.field input,.field select,.field textarea{background:#200f15}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#a87a8a}
+.cover,.miniCover,.listenCard .miniCover,.coverModal img,.detailCover,.pendingThumb,.photoNeed .thumb,.photoProgress{background:#1f0d13}
+.chip,.small{background:#200f15}
+.tab.active{background:#40222d;border-color:#7a4a5c}
+.sheet{background:#241219}
+.searchInfo,.candidate{background:#200f15}
+.shelfBox,.rec{background:#241019}
+.shelfItem{border-top-color:#4a2836}
+.infoTable div:nth-child(odd){background:#200f15}
+.infoTable div:nth-child(even){background:#241019}
+.techTabs button{background:#2a151c;color:#f2e8dc}
+.techTabs button.active{border-color:#cda763;background:#3d222b;color:#f6dfad}
+.techPanel{background:#22101a}
+.techGrid>div:nth-child(odd){background:#2a151c;color:#d9c3cb}
+.techGrid>div:nth-child(even){background:#1f0d14;color:#f2e8dc}
+.moodBtn{background:#241019}
+.moodBtn:hover{border-color:#a87a8a}
+.photoAssistantCard{background:#241019}
+.photoNeed{background:#200f15}
+.photoNeed.done{border-color:#2c6b4a;background:#1d3325}
+.evidenceCard{background:#221019}
+.status{background:#16301f}
+.status.pending{background:#3d222b;color:#eacb87;border-color:#6b4a35}
+.num{background:#120709cc;border-color:#5a3340}
+.coverState{background:#120709cc;border-color:#5a3340;color:#d9c3cb}
+.repeat{background:#2e1a12;border-color:#6b4a35}
+.shelf{color:#e8c9d4;background:#33202c;border-color:#5a3340}
+.stateNo{color:#eacb87;background:#3d222b}
+.chip.warn{border-color:#9b7a31;background:#3a2418}
+.chip.danger{border-color:#9b4b4b;background:#3a171c}
+/* Hero: vinho no lugar do preto, dourado claro e textura de sulco em tom de vinho */
+.heroVinyl{background:linear-gradient(115deg,#221016 0%,#2e1a21 52%,#1c0d12 100%);border-color:rgba(224,192,122,.25)}
+.heroVinyl:before{background:radial-gradient(circle,rgba(224,192,122,.15),transparent 68%)}
+.heroVinyl::after{background:repeating-radial-gradient(circle at center,rgba(224,192,122,.14) 0 1px,transparent 1px 7px)}
+.heroCopy h2{color:#f7efe2}
+.heroCopy h2 em{color:#e0c07a}
+.heroCopy p{color:#cbb3ba}
+.heroMetrics{color:#a08b92}
+.heroMetrics b{color:#f2e8dc}
+.heroBadge{background:#1f0d13;border-color:#6b4a35}
+.heroBadge span{color:#b39a8f}
+.heroBadge strong{color:#e0c07a}
+.heroBadge small{color:#a08b92}
+.logo{border-color:#7a5560}
+/* V16.9 — Disco do dia, Estante, Décadas, Sala de Audição, Diário e Histórico */
+.moabDiscoDia{background:linear-gradient(135deg,#2e1a20,#1a0e12)}
+.moabDiscoDia .ddEyebrow{color:#e0c07a}
+.moabDiscoDia h3{color:#f7efe2}
+.moabDiscoDia p{color:#cbb3ba}
+.moabDiscoDia img{border-color:#6b4a35}
+.moabShelf{border-color:#5a3340;background:linear-gradient(180deg,#2e1a21,#1c0d12)}
+.moabShelfMeta{color:#b39aa3}
+.moabSpines{border-bottom-color:#2e1420}
+.moabDecade{border-color:#5a3340;background:#2a151c}
+.moabDecade>button{color:#f2e8dc}
+.moabDecade>button small{color:#b39aa3}
+.moabSala{background:radial-gradient(circle at 50% -10%,#3a1c26,#120709 55%);color:#f2e8dc}
+.moabSalaNote{background:#2e1a21;border-color:#6b4a35}
+.moabDiarioRow{border-color:#5a3340;background:#2a151c}
+.moabDiarioRow img{background:#1f0d13}
+.moabDiarioRow small{color:#b39aa3}
+.moabLogRow{border-color:#5a3340;background:#22101a}
+.moabLogRow small{color:#b39aa3}
+/* Navegação, Gestão e instalação */
+.moabNavBtn{border-color:#5a3340;background:#2a151c;color:#f2e8dc}
+.moabNavBtn.primary{background:linear-gradient(135deg,#e0c07a,#c08a4e);color:#17120b;border-color:#e0c07a}
+.moabManagerSheet{background:linear-gradient(180deg,#2a151c,#1a0e12);border-color:#5a3340}
+.moabCloudSheet{background:linear-gradient(180deg,#2a151c,#1a0e12);border-color:#5a3340;color:#f2e8dc}
+#moabHomeRail{border-color:#5a3340;background:linear-gradient(180deg,rgba(42,21,28,.98),rgba(26,14,18,.98))}
+.moabPublicAccessNote{background:#241019}
+.moabInstallHint{border-color:#6b4a35;background:linear-gradient(180deg,#2e1a21,#1c0d12);color:#f2e7c8}
+.moabInstallHint b{color:#e0c07a}
+.moabInstallHint small{color:#d9c3cb}
 </style>
 <script id="moab-imersao-v1-js">
 /* V16.9 — Sala de Audição: imersão completa no acervo.
