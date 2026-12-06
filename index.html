@@ -3967,5 +3967,69 @@ body{background:linear-gradient(180deg,#E7D2A4,#DCC491)!important}
 }
 </style>
 
+<style id="moab-sala-castelo-v1">
+/* V16.26 — A SALA DO CASTELO.
+   Refutação (lei de design): o pergaminho claro como fundo FALHOU 3 vezes em tela de
+   celular — lê como bege vazio e ofuscante, nunca como papel antigo. A foto do gramofone
+   do próprio Moab mostra o caminho: ele está contra um fundo ESCURO, com a corneta de
+   latão brilhando. A sala de um castelo é escura e quente — madeira, latão, luz de
+   lamparina. A sala vira madeira escura; o pergaminho vira o PAPEL dentro dela
+   (rótulos, molduras, a placa do "685 discos", o campo de busca, a ficha).
+   Sobre o escuro, a luz quente e o envelhecimento finalmente aparecem. */
+/* 1 — A sala: madeira escura e quente, luz de lamparina vinda de cima, cantos escuros */
+html{background:#160D07!important}
+body{background:radial-gradient(ellipse 130% 55% at 50% 0%,rgba(224,178,94,.22),rgba(224,178,94,0) 62%),radial-gradient(ellipse 150% 110% at 50% 55%,rgba(0,0,0,0) 52%,rgba(0,0,0,.45) 100%),repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 2px,rgba(0,0,0,0) 2px 110px),linear-gradient(180deg,#2B1A0D,#1E120A 45%,#150C06)!important;background-color:#1E120A!important}
+.app{background:transparent!important;padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}
+/* 2 — Cabeçalho e herói: UM SÓ bloco de madeira, sem borda clara entre eles.
+   O vão de ~275px medido em tela não tinha elemento nem margem que o explicasse
+   (o CSS já dizia margin-top:-6px); com o mesmo fundo escuro dos dois lados,
+   qualquer espaço restante lê como madeira, nunca como faixa bege. */
+.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{margin:0!important;margin-bottom:0!important;padding:20px 20px 0!important;min-height:0!important;border:2px solid #8A6D2B!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;background:linear-gradient(180deg,#2E1E10,#241608 65%,#1E120A)!important;box-shadow:none!important}
+.app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{margin:0 0 16px!important;margin-top:0!important;padding:0 14px 22px!important;min-height:0!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;background:linear-gradient(180deg,#1E120A,#1A0E08 70%,#160D07)!important;box-shadow:none!important;grid-template-columns:1fr!important;align-items:start!important;gap:18px!important;scroll-margin-bottom:120px!important}
+.heroVinyl>*:first-child{margin-top:0!important}
+.heroVinyl>.heroDisc{margin-top:0!important}
+.mainHeader .sub{color:#D9C39A!important;font-size:14px!important}
+.mainHeader .eyebrow{color:#C9A86A!important}
+#moabNetworkBadge{color:#D9C39A!important}
+.moabInstallHint small{font-size:15px!important;line-height:1.55!important}
+/* 3 — Gramofone inteiro e cabendo na tela: altura limitada, largura automática, centrado.
+   Antes renderizava 763x718px e só 473px cabiam na primeira tela. */
+.heroVinyl .heroDisc,.heroDisc{width:auto!important;max-width:min(520px,100%)!important;max-height:46vh!important;aspect-ratio:13/12!important;height:auto!important;margin:0 auto!important;padding:10px!important;background-color:#F4EFE6!important}
+/* A placa do "685 discos": PAPEL pergaminho com bronze escuro gravado (5,30:1, AA).
+   O título "VINIL DO MEU PREZADO" continua bronze metálico em gradiente sobre a madeira. */
+body.moabDashboardHome .heroVinyl .heroCopy h2,.heroVinyl .heroCopy h2{display:inline-block!important;background:linear-gradient(180deg,#F2E8D2,#E4D2A8)!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#6B4E1A!important;color:#6B4E1A!important;text-shadow:0 1px 0 rgba(255,248,225,.75)!important;border:1px solid #A67C37!important;border-radius:12px!important;padding:12px 24px!important;box-shadow:inset 0 0 0 2px #F7F0DC,inset 0 0 0 3px #C9B183,0 8px 22px rgba(0,0,0,.5)!important;font-size:clamp(40px,10vw,64px)!important;line-height:1.05!important}
+.heroCopy p{color:#F2E6CF!important;font-size:17px!important}
+.heroMetrics{color:#D9C39A!important;font-size:12px!important}
+.heroMetrics b{color:#F2E6CF!important;font-size:13px!important}
+/* 4 — Letras visíveis de verdade (a V16.25 subiu, mas a conferência em tela disse
+   que os textos pequenos continuavam pequenos) */
+.moabDashCard small{font-size:16px!important;line-height:1.55!important}
+.moabDashCard b{font-size:22px!important}
+.moabDashCard{scroll-margin-bottom:120px!important}
+.moabSearchInput{font-size:16px!important}
+.moabSearchSub{font-size:15px!important;line-height:1.5!important}
+.ddMotivo{font-size:16px!important;line-height:1.6!important}
+.ddEyebrow{font-size:14px!important}
+.ddBody h3{font-size:22px!important;line-height:1.3!important}
+#moabHomeRail .railBtn small,.railBtn small{font-size:11px!important;line-height:1.3!important}
+#moabHomeRail .railBtn span{font-size:21px!important}
+/* 5 — Modais e menus no mesmo clima: madeira escura, texto creme, títulos em bronze.
+   A ficha interna (.techNote) continua pergaminho: é o papel sobre a mesa de madeira. */
+.modal{background:rgba(10,6,3,.85)!important}
+.modal .sheet,.sheet{background:linear-gradient(180deg,#2B1B12,#241608 70%,#1E120A)!important;border:2px solid #8A6D2B!important;color:#F2E6CF!important;font-size:17px!important;line-height:1.55!important;box-shadow:inset 0 0 0 3px #2B1B12,inset 0 0 0 4px #8A6D2B,0 -20px 70px rgba(0,0,0,.6)!important}
+.modal .sheet h2,.sheet h2{color:#C9A86A!important}
+.modal .sheet .searchInfo,.sheet .searchInfo{background:#241608!important;border:1px solid #5C3A21!important;color:#EFE6D2!important}
+.modal .sheet .searchInfo b,.sheet .searchInfo b{color:#C9A86A!important}
+.modal .sheet .field label{color:#D9C39A!important}
+.modal .sheet .panel,.sheet .panel{background:#1E120A!important;border-color:#5C3A21!important;color:#F2E6CF!important}
+.moabPublicAccessNote{background:#2B1B12!important;color:#EFE6D2!important;border:1px solid #5C3A21!important}
+.moabPublicAccessNote b{color:#C9A86A!important}
+.moabPublicAccessNote small{color:#EFE6D2!important}
+.footer{color:#B09A6A!important;font-size:12px!important}
+/* Alto contraste continua valendo */
+body.highContrast .heroVinyl .heroCopy h2{background:none!important;color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;border-color:#ffeb3b!important;box-shadow:none!important}
+body.highContrast .modal .sheet,body.highContrast .sheet{background:#000!important;color:#fff!important}
+</style>
+
 
 </body></html>
