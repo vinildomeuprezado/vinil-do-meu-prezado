@@ -3625,5 +3625,63 @@ body.highContrast #moabHomeRail{background:#000!important;border-color:#fff!impo
 body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
 }
 </style>
+<style id="moab-classico-v1">
+/* V16.22 — CLÁSSICO: a imagem final do Moab (atemporal, contido, como
+   um cartaz do início do século XX ou a capa de um livro raro — nada de
+   efeito da moda, nada chamativo; elegância pela sobriedade).
+   1. FUNDO — pergaminho antigo com marcas do tempo e pequenos corroídos
+      de queimado: vinheta quente nas bordas + manchas sutis de idade
+      (alfa muito baixo, só nas extremidades) sobre o pergaminho #F4EFE6.
+      Sem textura por cima de texto: as manchas ficam nas bordas e o
+      centro, onde se lê, fica limpo.
+   2. TÁBUAS DE MOGNO LUSTRADO — cartões e botões principais são tábuas
+      de mogno polido (gradiente #3A2415 → #2B1B12, brilho de verniz no
+      topo, filete fino dourado). É o retorno do marrom que o Moab gostou
+      nos cartões, agora como madeira polida. Texto claro sobre o mogno.
+   3. LETRAS BEM VISÍVEIS — texto escuro sobre pergaminho, texto claro
+      sobre o mogno. Nada de letra apagada.
+   4. TÍTULOS EM BRONZE GRAVADO — títulos dos cartões e do Disco do Dia
+      em bronze envelhecido #C9A86A com leve relevo (sombra que simula
+      letra cortada em metal). Bronze SÓ sobre o mogno escuro (7,33:1) e
+      nunca para texto pequeno corrido. Os títulos sobre pergaminho
+      (título do app, "685 discos", títulos das telas) ficam em mogno
+      escuro #2B1B12 — o bronze sobre pergaminho dá só 1,97:1 e seria
+      letra apagada, por isso não é usado ali (regra do próprio Moab).
+   Contraste medido (WCAG): bronze #C9A86A 7,33:1 no mogno (6,44:1 no
+   topo mais claro da tábua); creme #EFE6D2 13,34:1 no mogno; pergaminho
+   #F4EFE6 14,46:1 no mogno; mogno 14,46:1 no pergaminho; madeira #5C3A21
+   8,81:1 no pergaminho. Tudo AA.
+   Só aparência; nenhuma estrutura, dado, texto de função ou
+   comportamento foi alterado. Tudo dentro de @media screen para não
+   tocar o catálogo impresso (A4). */
+@media screen{
+/* ---------- 1. pergaminho antigo: vinheta + marcas do tempo ---------- */
+body{background:radial-gradient(ellipse 120% 90% at 50% 42%,rgba(0,0,0,0) 58%,rgba(90,58,33,.10) 100%),radial-gradient(420px 220px at 8% 6%,rgba(120,85,40,.06),transparent 70%),radial-gradient(380px 200px at 92% 18%,rgba(96,58,28,.06),transparent 70%),radial-gradient(90px 60px at 4% 88%,rgba(60,35,15,.07),transparent 70%),radial-gradient(70px 50px at 96% 82%,rgba(60,35,15,.06),transparent 70%),radial-gradient(560px 300px at 50% 100%,rgba(90,58,33,.07),transparent 70%),linear-gradient(180deg,#F4EFE6,#EFE7D3 60%,#F4EFE6)!important;background-attachment:fixed!important}
+/* ---------- 2. tábuas de mogno lustrado: cartões ---------- */
+#moabHomeDashboard .moabDashCard,.moabDashCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
+#moabHomeDashboard .moabDashCard.loginGold{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important}
+#moabHomeDashboard .moabDashCard:hover,.moabDashCard:hover{border-color:#C9A86A!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.22),0 14px 28px rgba(43,27,18,.28)!important}
+/* ---------- 4. títulos em bronze gravado + 3. texto claro sobre o mogno ---------- */
+#moabHomeDashboard .moabDashCard b,.moabDashCard b{color:#C9A86A!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.14)!important}
+#moabHomeDashboard .moabDashCard small,.moabDashCard small{color:#EFE6D2!important}
+#moabHomeDashboard .moabDashCard .ico,.moabDashCard .ico{color:#C9A86A!important}
+.moabDashCard::after{background:#2B1B12!important;color:#F4EFE6!important;border:1px solid #A67C37!important}
+/* ---------- Disco do Dia: também tábua de mogno ---------- */
+.moabDiscoDia{background:linear-gradient(180deg,#3A2415,#2B1B12 60%,#241610)!important;border:2px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),inset 0 0 0 3px #2B1B12,inset 0 0 0 4px #A67C37,0 10px 26px rgba(43,27,18,.22)!important}
+.moabDiscoDia .ddEyebrow{color:#C9A86A!important}
+.moabDiscoDia h3{color:#C9A86A!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.14)!important}
+.moabDiscoDia p{color:#F4EFE6!important}
+.moabDiscoDia .ddMotivo{color:#EFE6D2!important}
+/* ---------- 2. botões principais: tábuas de mogno lustrado ---------- */
+.btn.primary,.moabNavBtn.primary,#moabInstallBtn,#moabHomeSearch .moabSearchBtn{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;color:#F4EFE6!important;border:1px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.20)!important}
+.btn.primary:hover,.moabNavBtn.primary:hover,#moabInstallBtn:hover,#moabHomeSearch .moabSearchBtn:hover{background:linear-gradient(180deg,#4A2E1A,#33200F)!important}
+#moabHomeSearch .moabAllBtn{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;color:#F4EFE6!important;border:1px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.20)!important}
+/* ---------- alto contraste: restaura o modo de acessibilidade ---------- */
+body.highContrast,body.highContrast .panel,body.highContrast .card,body.highContrast .sheet,body.highContrast .stat,body.highContrast #moabHomeDashboard .moabDashCard,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast .moabDiscoDia,body.highContrast .field input,body.highContrast .field select,body.highContrast .field textarea,body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .heroCount,body.highContrast .mainHeader .brandCopy h1,body.highContrast .mainHeader .brandCopy .sub,body.highContrast .heroVinyl .heroCopy h2{color:#ffeb3b!important;text-shadow:none!important}
+body.highContrast #moabHomeDashboard .moabDashCard small,body.highContrast .moabDiscoDia p,body.highContrast .moabDiscoDia .ddMotivo{color:#fff!important}
+body.highContrast .btn.primary,body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast #moabHomeSearch .moabAllBtn,body.highContrast .tab.active{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
+}
+</style>
 
 </body></html>
