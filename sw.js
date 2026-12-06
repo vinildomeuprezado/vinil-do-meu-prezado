@@ -1,4 +1,4 @@
-const CACHE='vinil-do-meu-prezado-v16.20';
+const CACHE='vinil-do-meu-prezado-v16.21';
 const CORE=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./assets/logo-gramofone.jpg','./assets/logo-gramofone.png','./assets/fonts/playfair-display-var.woff2','./assets/fonts/playfair-display-italic-var.woff2','./assets/fonts/cinzel-var.woff2','./assets/fonts/lora-var.woff2','./assets/fonts/lora-italic-var.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

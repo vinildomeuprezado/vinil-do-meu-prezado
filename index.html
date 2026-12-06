@@ -1674,7 +1674,7 @@ window.moabFinalAudit=function(){
     var box=document.getElementById('moabInstallHint');
     if(box)return box;
     box=document.createElement('div'); box.id='moabInstallHint'; box.className='moabInstallHint';
-    box.innerHTML='<b>\uD83D\uDCF2 Leve o acervo no bolso</b><small>Instale o Vinil do Meu Prezado no celular e abra direto pelo \u00edcone, sem precisar do navegador.</small><button class="btn primary moabInstallBtn waiting" id="moabInstallBtn" type="button" disabled>\u23F3 Preparando instala\u00e7\u00e3o...</button>';
+    box.innerHTML='<b>Leve o acervo no bolso</b><small>Instale o Vinil do Meu Prezado no celular e abra direto pelo \u00edcone, sem precisar do navegador.</small><button class="btn primary moabInstallBtn waiting" id="moabInstallBtn" type="button" disabled>Preparando instala\u00e7\u00e3o...</button>';
     host.appendChild(box);
     document.getElementById('moabInstallBtn').onclick=function(){
       if(window.__moabDeferredInstallPrompt){
@@ -1692,9 +1692,9 @@ window.moabFinalAudit=function(){
     box.style.display='block';
     var btn=document.getElementById('moabInstallBtn'); if(!btn)return;
     if(window.__moabDeferredInstallPrompt || waited){
-      btn.disabled=false; btn.classList.remove('waiting'); btn.textContent='\uD83D\uDCF2 Instalar app';
+      btn.disabled=false; btn.classList.remove('waiting'); btn.textContent='Instalar app';
     } else {
-      btn.disabled=true; btn.classList.add('waiting'); btn.textContent='\u23F3 Preparando instala\u00e7\u00e3o...';
+      btn.disabled=true; btn.classList.add('waiting'); btn.textContent='Preparando instala\u00e7\u00e3o...';
     }
   }
   window.addEventListener('moab-install-available',refresh);
@@ -3553,10 +3553,11 @@ body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBt
    - Ícones dos cartões passam para o ouro escuro #7C5A20 (5,9:1 no
      cartão novo — firme, sem deixar de ser dourado).
    Contraste medido (WCAG, verificado por cálculo): #2B1B12 14,5:1 no
-   pergaminho, 15,5:1 no cartão claro e 12,7:1 no cartão #EFE4CB;
+   pergaminho, 15,5:1 no cartão claro e 13,1:1 no cartão #EFE4CB;
    #5C3A21 (secundário) 8,8:1 / 9,4:1 / 8,0:1; texto pergaminho sobre
-   mogno (botões) 14,5:1; placeholder #7A6A52 5,2:1. Nenhum texto em
-   dourado claro sobre pergaminho.
+   mogno (botões) 14,5:1; ícones em ouro escuro #7C5A20 5,0:1 no cartão
+   novo; placeholder #7A6A52 5,2:1. Nenhum texto em dourado claro sobre
+   pergaminho.
    Só aparência; nenhuma estrutura, dado, texto de função ou
    comportamento foi alterado. Tudo dentro de @media screen para não
    tocar o catálogo impresso (A4). */
@@ -3596,6 +3597,27 @@ body.moabDashboardHome .moabInstallHint{margin:10px 0 6px!important}
 /* ---------- 4. rótulos do trilho sem hífen, numa linha só ---------- */
 #moabHomeRail .railBtn small{font-size:6.5px!important;line-height:1.15!important;white-space:nowrap!important;hyphens:manual!important;overflow-wrap:normal!important;letter-spacing:0!important}
 #moabHomeRail .railBtn{padding:4px 1px!important}
+/* ---------- CLÁSSICO (norte do Moab: atemporal, contido, sem enfeite) ----------
+   Elegância pela sobriedade — o que era enfeite demais, simplifica:
+   - o segundo divisor "✦ ✦ ✦" ao fim do herói duplicava o que já está
+     sob o título: sai (fica só um, sob o título);
+   - o círculo decorativo dourado no canto do cabeçalho (regra antiga)
+     era um resto solto: sai;
+   - o brilho radial dourado atrás do gramofone era efeito: sai, a
+     gravura se basta sozinha emoldurada;
+   - a sombra do quadro do gramofone suaviza (o filete duplo clássico
+     fica);
+   - o botão de busca perde o emoji 🔎 e vira só "Pesquisar" em Cinzel
+     (só acima de 560px: abaixo disso ele continua sendo só o ícone ⌕,
+     como já era). */
+body.moabDashboardHome .heroVinyl::after{display:none!important}
+.mainHeader:after{display:none!important}
+body.moabDashboardHome .heroVinyl:before{background:none!important}
+body.moabDashboardHome .heroVinyl .heroDisc{box-shadow:0 10px 24px rgba(43,27,18,.18),inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2!important}
+@media(min-width:561px){
+#moabHomeSearch .moabSearchBtn{font-size:0!important}
+#moabHomeSearch .moabSearchBtn::after{content:"Pesquisar"!important;font-family:'Cinzel',Georgia,serif!important;font-size:15px!important;font-weight:700!important;letter-spacing:.06em!important}
+}
 /* ---------- alto contraste: restaura o modo de acessibilidade ---------- */
 body.highContrast .mainHeader,body.highContrast .heroVinyl,body.highContrast #moabHomeDashboard .moabDashCard,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast .moabDiscoDia{background:#000!important;color:#fff!important;border-color:#fff!important}
 body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroCount,body.highContrast .mainHeader .brandCopy .sub,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .moabSearchTitle{color:#ffeb3b!important}
