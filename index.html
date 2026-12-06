@@ -4097,5 +4097,69 @@ body.highContrast .modal .sheet .btn{background:#000!important;color:#fff!import
 body.highContrast .modal .sheet .techNote{background:#000!important;color:#fff!important}
 </style>
 
+<style id="moab-sala-v16-28">
+/* V16.28 — A FOTO VOLTA E A SALA FICA DE UMA PEÇA.
+   Direção: a sala do castelo — madeira escura, latão, luz de lamparina — onde se
+   ouve um vinil tomando um bom vinho. O pergaminho é o PAPEL dentro da sala
+   (a moldura da foto, a placa do "685 discos"), nunca o fundo. */
+/* 1 — A FOTO DO GRAMOFONE VOLTA. Causa confirmada no código: a V16.26 trocou o
+   .heroDisc para width:auto + margin:0 auto e a V16.27 manteve. Num item de grade
+   com margens automáticas, o stretch é ignorado e a largura vira fit-content;
+   a caixa está VAZIA (os filhos estão com display:none), o fit-content é zero,
+   e o aspect-ratio zera a altura — sem caixa, o background-image não tem onde
+   pintar. A V16.25 usava width:100% e a foto aparecia (763x718px medidos).
+   Correção: width:100% de volta (o max-width de 400px limita), aspect-ratio
+   13/12, max-height 32vh; a foto cabe inteira numa tela. */
+.heroDisc,body.moabDashboardHome .heroVinyl .heroDisc,.heroVinyl .heroDisc{display:block!important;width:100%!important;max-width:400px!important;aspect-ratio:13/12!important;height:auto!important;max-height:32vh!important;margin:0 auto!important;padding:10px!important;background-color:#F4EFE6!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-origin:content-box!important;border:2px solid #A67C37!important;border-radius:6px!important;box-shadow:inset 0 0 0 3px #F4EFE6,inset 0 0 0 4px #A67C37,0 10px 26px rgba(0,0,0,.45)!important}
+.heroDisc>.heroGroove,.heroDisc>.heroLabel,.heroDisc>.heroHole,.heroDisc::before,.heroDisc::after{display:none!important}
+/* 2 + 3 — CABEÇALHO E HERÓI: UM SÓ PAINEL. Auditoria feita: a cascata já dizia
+   fundo sólido #211507 nos dois, sem borda e sem raio na junção, margin-top -2px
+   — e mesmo assim a emenda persistia em tela. A causa é o que fica ATRÁS de
+   qualquer fresta: o fundo do body é um gradiente (luz de lamparina + vinheta),
+   diferente do sólido #211507 dos painéis — qualquer fresta lia como faixa.
+   Correção estrutural: os painéis viram JANELAS TRANSPARENTES sobre o ÚNICO
+   fundo da sala (o gradiente do body, contínuo por trás de tudo). Não há mais
+   dois fundos para discordar: painel e fresta mostram a mesma madeira, e a
+   moldura dourada externa continua uma só. Junção reafirmada com a maior
+   especificidade: sem raio, sem borda, sem margem, sem padding, sem sombra. */
+.app{background:transparent!important}
+.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{margin:0!important;margin-bottom:0!important;padding:14px 16px 0!important;min-height:0!important;border:2px solid #8A6D2B!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;background:transparent!important;box-shadow:none!important}
+.app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{margin:0 0 16px!important;margin-top:-2px!important;padding:0 14px 22px!important;min-height:0!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;background:transparent!important;box-shadow:none!important}
+.mainHeader>*:last-child,.mainHeader .brandCopy>*:last-child{margin-bottom:0!important}
+.heroVinyl>*:first-child{margin-top:0!important}
+.mainHeader .brand,.mainHeader .brandCopy{margin-bottom:0!important;padding-bottom:0!important}
+#moabInstallHint{margin-bottom:0!important}
+#moabNetworkBadge{margin-bottom:0!important}
+/* 4 — RÓTULOS DO TRILHO SEM HÍFEN. Causa: a V16.27 pôs hyphens:auto a 9,5px e o
+   navegador hifenizou ("Prate-leira", "Identi-ficar") — hífen já tinha sido
+   vetado pelo Moab. Correção: hifenização removida, uma linha só por rótulo
+   (nowrap), 9px. Conta: trilho com ~862px úteis / 8 botões ≈ 107px por botão;
+   "Identificar" a 9px mede ~55px — cabe com folga, sem grudar nem hifenizar. */
+#moabHomeRail .railBtn{flex:1 1 0!important;min-width:0!important;overflow:hidden!important}
+#moabHomeRail .railBtn small{font-size:9px!important;line-height:1.2!important;white-space:nowrap!important;hyphens:none!important;overflow-wrap:normal!important;word-break:normal!important;letter-spacing:0!important;text-align:center!important;color:#EFE6D2!important}
+/* 5 — TÍTULOS DOS CARTÕES EM OURO SÓLIDO. Causa: o gradiente com
+   background-clip:text não rende dourado vivo neste navegador — nas letras
+   pequenas (22px) os tons escuros da base dominam e o título lê como
+   dourado-oliva apagado. Correção: NUNCA mais gradiente de texto — cor sólida
+   dourada clara e viva #F6E7B8 (~12:1 sobre o mogno, AA) com relevo de sombra.
+   O mesmo vale para o título do cartão de instalar, que usava a mesma técnica. */
+#moabHomeDashboard .moabDashCard b,.moabDashCard b,.moabDiscoDia h3,.moabInstallHint b{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#F6E7B8!important;color:#F6E7B8!important;text-shadow:0 1px 0 rgba(0,0,0,.7),0 0 14px rgba(238,217,160,.28)!important}
+/* 6 — SELO E BOTÃO DE INSTALAR LEGÍVEIS. Causa do selo "Acervo pessoal":
+   a regra da V16.26 (.mainHeader .sub, 0,2,0) perdia para a regra antiga
+   (.mainHeader .brandCopy .sub, 0,3,0, cor #7C5A20) — especificidade vence
+   ordem. O selo ficava dourado-oliva escuro (~2,5:1) sobre a madeira.
+   Correção: mesma especificidade 0,3,0 com creme claro (~13:1). Botão:
+   gradiente dourado com texto escuro a 75% de opacidade (estado "waiting")
+   apagava a leitura — agora é latão sólido, texto escuro, opacidade total. */
+.mainHeader .brandCopy .sub{color:#F2E6CF!important;font-size:14px!important;text-shadow:0 1px 3px rgba(0,0,0,.6)!important}
+#moabInstallBtn,#moabInstallBtn.waiting{background:#D9BE7A!important;color:#211507!important;border:1px solid #8A6D2B!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.6),0 4px 12px rgba(0,0,0,.4)!important;opacity:1!important;font-weight:800!important}
+/* Alto contraste continua valendo (as transparências não podem vazar para ele) */
+body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .moabInstallHint b{background:none!important;color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important}
+body.highContrast .mainHeader .brandCopy .sub{color:#fff!important;text-shadow:none!important}
+body.highContrast #moabInstallBtn{background:#ffeb3b!important;color:#000!important;border-color:#ffeb3b!important}
+body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
+</style>
+
 
 </body></html>
