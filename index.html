@@ -2717,6 +2717,111 @@ body.highContrast .heroVinyl .heroDisc{border-color:#ffeb3b!important;outline-co
 body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn{color:#000!important;background:#ffeb3b!important}
 }
 </style>
+<style id="moab-gramofone-v1">
+/* V16.16 — Gramofone de verdade (o Moab viu a V16.15 no celular dele):
+   1) "O logo foi ampliado?" — FOI, mas ele não podia ver: o bloco antigo
+   de design (linha ~1340) tem `.heroDisc{display:none!important}` em
+   telas <=560px, e a V16.15 só mudou largura/altura — o disco continuava
+   INVISÍVEL no celular dele. Aqui o disco volta a aparecer E cresce de
+   verdade: 240px no celular, 300px no desktop, emoldurado como o rótulo
+   central de um disco (anel duplo dourado). É a primeira coisa que se vê.
+   2) "A caixa do texto parece que perdeu um pedaço" — o "685 discos"
+   ficava sob o menu inferior fixo ao rolar: folga de rolagem reforçada
+   (padding inferior do app 100px -> 130px em <=900px, scroll-padding e
+   scroll-margin de 140px, respiro extra no painel do herói).
+   3) "As letras estão em um amarelo forte mas não combinam com o fundo"
+   — o dourado #d4af37 era amarelo vivo demais. Paleta AMOSTRADA DA
+   PRÓPRIA LOGO com PIL (assets/logo-gramofone.jpg, 520x480):
+   média dos pixels claros (latão) #d1a065; destaques #e0c080 / #e0c060;
+   latão profundo #a06020 / #a06040; média dos tons médios (madeira)
+   #6a391a; base #462917; fundo #271710. Dourado antigo dessaturado
+   #c9a06a no lugar do amarelo vivo; fundo marrom-madeira profundo e
+   quente (não vinho frio); textos creme papel antigo #f2e6cf.
+   Latão antigo, não tinta amarela. Contraste WCAG AA verificado.
+   4) "Não me leva em uma viagem ao tempo" — sépia quente no herói
+   (gradiente mogno -> marrom escuro, como madeira envernizada e papel
+   envelhecido), filetes duplos finos dourados, versalete com tracking,
+   itálico serifado nas frases de clima.
+   5) "OUVIR AGORA" quebrava em duas linhas no Disco do Dia — nowrap,
+   tracking e tamanho ajustados para caber numa linha só.
+   Clareza continua sendo o limite: vintage sim, legibilidade sempre.
+   Só aparência; nada de estrutura, dados, textos de função ou
+   comportamento foi alterado. Tudo dentro de @media screen para não
+   tocar o catálogo impresso (A4). */
+@media screen{
+:root{
+  --moab-brass:#c9a06a;--moab-brass2:#a0763a;--moab-brass-hi:#e0c080;
+  --moab-mahogany:#462917;--moab-wood:#6a391a;--moab-wine:#271710;--moab-wine2:#2a1a0e;
+  --moab-cream:#f2e6cf;--moab-sand:#d9c39a;
+  --bg:#271710;--panel:#2a1a0e;--panel2:#3d2412;--line:rgba(201,160,106,.45);
+  --text:#f2e6cf;--muted:#d9c39a;--accent:#c9a06a;--accent2:#a0763a;
+  --moab-gold:#c9a06a;--moab-cream2:#f2e6cf;--moab-muted:#d9c39a;--moab-line:rgba(201,160,106,.45);
+}
+html{scroll-padding-bottom:140px!important}
+body{background:linear-gradient(180deg,#2e1c0f,#271710 55%,#1e120a)!important}
+/* ---------- título e selo em latão antigo (amostrado da logo) ---------- */
+.mainHeader .brandCopy h1{color:#c9a06a!important;text-shadow:0 2px 16px rgba(0,0,0,.55)!important}
+.mainHeader .brandCopy h1::after{background:linear-gradient(90deg,transparent,#c9a06a,transparent)!important}
+.mainHeader .brandCopy .sub{color:#c9a06a!important}
+/* ---------- herói: madeira envernizada sépia + filete duplo ---------- */
+body.moabDashboardHome .mainHeader{background:linear-gradient(180deg,#462917,#271710)!important;border-color:rgba(201,160,106,.45)!important}
+body.moabDashboardHome .heroVinyl{background:linear-gradient(160deg,#462917 0%,#2e1c0f 55%,#271710 100%)!important;border-color:rgba(201,160,106,.5)!important;box-shadow:0 22px 60px rgba(0,0,0,.65),inset 0 0 0 1px rgba(201,160,106,.16)!important;margin-bottom:30px!important}
+body.moabDashboardHome .heroVinyl:before{background:radial-gradient(circle,rgba(224,192,128,.20),transparent 65%)!important}
+/* ---------- 1. gramofone INEQUÍVOCO: 300px desktop, 240px celular ----------
+   display:block é ESSENCIAL: o bloco antigo escondia .heroDisc em <=560px. */
+body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:300px!important;height:300px!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:cover!important;background-position:center!important;border-radius:50%!important;border:3px double #c9a06a!important;outline:1px solid rgba(201,160,106,.55)!important;outline-offset:7px!important;box-shadow:0 24px 55px rgba(0,0,0,.65),0 0 70px rgba(224,192,128,.16)!important;animation:none!important;margin:0 auto 22px!important}
+@media(max-width:900px){body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:240px!important;height:240px!important}}
+@media(max-width:560px){body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:240px!important;height:240px!important}}
+/* ---------- 2. "685 discos" nunca cortado pelo menu inferior fixo ----------
+   A barra fixa tem 66px + 8px de base = 74px; a folga agora é 130px. */
+@media(max-width:900px){
+  .app{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
+  body.moabDashboardHome .heroVinyl{padding-bottom:36px!important}
+  body.moabDashboardHome .heroVinyl .heroCopy{padding-bottom:8px!important}
+  .heroVinyl{scroll-margin-bottom:140px!important}
+  #moabHomeDashboard .moabDashCard{scroll-margin-bottom:140px!important}
+}
+/* ---------- 3. paleta amostrada da logo em todos os detalhes ---------- */
+.heroCount{color:#c9a06a!important}
+.heroTagline{color:#f2e6cf!important}
+#moabHomeDashboard .moabDashCard{background:linear-gradient(135deg,#33200f,#271710)!important;border-color:rgba(201,160,106,.45)!important;border-left-color:#c9a06a!important}
+#moabHomeDashboard .moabDashCard .ico{color:#c9a06a!important}
+#moabHomeDashboard .moabDashCard b{color:#c9a06a!important}
+#moabHomeDashboard .moabDashCard small{color:#d9c39a!important}
+#moabHomeDashboard .moabDashCard:hover{border-color:#c9a06a!important}
+#moabHomeSearch .moabSearchCard{border-color:rgba(201,160,106,.45)!important}
+#moabHomeSearch .moabSearchInput{border-color:rgba(201,160,106,.45)!important;color:#f2e6cf!important;background:#241207!important}
+#moabHomeSearch .moabSearchInput::placeholder{color:#b39a7a!important}
+#moabHomeSearch .moabAllBtn{color:#c9a06a!important}
+#moabHomeSearch .moabSearchTitle{color:#f2e6cf!important}
+.moabNavBtn.primary{background:linear-gradient(135deg,#e0c080,#c9a06a)!important;color:#2a1a0e!important;border-color:#c9a06a!important}
+#moabInstallBtn{background:linear-gradient(135deg,#e0c080,#c9a06a)!important;color:#2a1a0e!important;border-color:#c9a06a!important}
+.moabInstallHint{border-color:rgba(201,160,106,.45)!important}
+.moabInstallHint b{color:#c9a06a!important}
+.moabInstallHint small{color:#d9c39a!important}
+.moabDiscoDia{background:linear-gradient(135deg,#462917,#271710)!important;border-color:rgba(201,160,106,.45)!important}
+.moabDiscoDia .ddEyebrow{color:#c9a06a!important}
+.moabDiscoDia h3{color:#f2e6cf!important}
+.moabDiscoDia p{color:#d9c39a!important}
+.moabDiscoDia .ddMotivo{color:#d9c39a!important;font-style:italic!important}
+#moabHomeRail .railBtn small{color:#d9c39a!important}
+#moabHomeRail .railBtn.primary{color:#c9a06a!important;border-color:rgba(201,160,106,.45)!important}
+/* ---------- 5. "OUVIR AGORA" numa linha só ---------- */
+.moabDiscoDia .ddActions{flex-wrap:nowrap!important}
+.moabDiscoDia .ddActions .btn{white-space:nowrap!important;letter-spacing:.05em!important;font-size:14px!important;flex:1 1 0!important;min-width:0!important;padding:11px 8px!important}
+/* ---------- alto contraste preservado (meu bloco vem depois do da V16.15) ---------- */
+body.highContrast .mainHeader .brandCopy h1{color:#ffeb3b!important;text-shadow:none!important}
+body.highContrast .mainHeader .brandCopy .sub{color:#ffeb3b!important}
+body.highContrast .heroCount{color:#ffeb3b!important}
+body.highContrast .heroTagline{color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard b{color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard small{color:#eee!important}
+body.highContrast #moabHomeDashboard .moabDashCard{border-color:#fff!important}
+body.highContrast .heroVinyl .heroDisc{border-color:#ffeb3b!important;outline-color:#ffeb3b!important;box-shadow:none!important}
+body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn{color:#000!important;background:#ffeb3b!important}
+}
+</style>
+
 <script id="moab-charme-v1-js">
 /* V16.15 — Charme vintage: tagline da viagem + kicker "Acervo pessoal".
    cleanHome() (V16.14) reaplica o subtítulo antigo 250ms depois do load;
