@@ -3871,5 +3871,101 @@ body.highContrast .mainHeader,body.highContrast .heroVinyl,body.highContrast #mo
 body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast #moabHomeDashboard .moabDashCard small{color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;background:none!important}
 }
 </style>
+<style id="moab-classico-v16-25">
+/* ============ V16.25 — "VISÍVEL E CLÁSSICO" (2026-12-06) ============
+   Feedback do Moab sobre a V16.24: melhorou, mas (1) letras pequenas,
+   (2) modal Ficha do Acervo quase branco, dói os olhos, (3) pergaminho
+   envelhecido invisível, (4) vão entre cabeçalho e gramofone,
+   (5) gramofone cortado. Causas e correções:
+   1. LETRAS — .moabDashCard small estava 13px; .searchInfo (texto da
+      Ficha) 11px; .acervoInfoBtn small 14px; rail 6.5px (quase ilegível);
+      .moabInstallHint small 12px; .heroCopy p 16px; .sheet sem tamanho
+      próprio (herdava 15px). Tudo subido, hierarquia mantida.
+   2. MODAL CLARO — .sheet tinha #FAF7F0 (creme quase branco) e os
+      painéis internos #F4EFE6; agora pergaminho envelhecido PROFUNDO
+      com moldura dupla dourada, botões da Ficha como tábuas de mogno,
+      backdrop mais escuro. Gestão e nuvem já eram mogno escuro.
+   3. PERGAMINHO INVISÍVEL — o body::before existe mas fica ATRÁS do
+      .app (z-index:0 vs .app z-index:1) e a vinheta em % some no meio
+      da tela. O envelhecimento agora mora NAS SUPERFÍCIES VISÍVEIS:
+      o próprio .app (manchas em px ancoradas na primeira tela +
+      gradiente quente) e cabeçalho/herói com manchas próprias fortes.
+   4. VÃO — a cascata já zerava margem/padding do herói, mas o vão
+      persistia no telefone: restavam suspeitos (min-height 132px do
+      cabeçalho, margens dos filhos do cabeçalho, sombra inferior do
+      cabeçalho, topo claro e sem borda do herói lendo como fundo da
+      página). Fusão total: min-height 0, padding-bottom 0, margens dos
+      filhos zeradas, sobreposição negativa de -6px, MESMO fundo nos
+      dois painéis, sem sombra entre eles — um bloco contínuo.
+   5. GRAMOFONE — o .heroDisc tinha width máx. 460px e padding 14px
+      (moldura grossa comendo a foto); os filhos heroLabel/heroHole só
+      eram escondidos sob body.moabDashboardHome. Agora: foto em 100%
+      da coluna (máx. 520px = largura nativa do arquivo, sem ampliar),
+      moldura fina (10px), TODOS os filhos escondidos sem condição, sem
+      vinheta por cima — a foto inteira, emoldurada, sem nada cobrindo.
+   Mantido: títulos bronze metálico com relevo, 8 cartões mogno,
+   contagem dinâmica, tagline, explicações, ícone de chave, contraste AA.
+   Só apresentação — nenhum registro, chave ou função foi tocado. */
+@media screen{
+/* --- 3. ENVELHECIMENTO NAS SUPERFÍCIES VISÍVEIS --- */
+body{background:linear-gradient(180deg,#E7D2A4,#DCC491)!important}
+.app,.app{background:
+ radial-gradient(520px 260px at 12% 90px,rgba(122,84,38,.24),transparent 70%),
+ radial-gradient(460px 240px at 88% 380px,rgba(96,58,28,.20),transparent 70%),
+ radial-gradient(620px 300px at 55% 820px,rgba(140,100,50,.14),transparent 70%),
+ radial-gradient(700px 340px at 50% 0%,rgba(96,58,28,.10),transparent 65%),
+ linear-gradient(180deg,#E9D8B0 0%,#E5D3A6 45%,#DCC491 100%)!important}
+.mainHeader,body.moabDashboardHome .mainHeader{background:
+ radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.28),transparent 60%),
+ radial-gradient(220px 120px at 6% 90%,rgba(122,84,38,.30),transparent 70%),
+ radial-gradient(200px 110px at 92% 8%,rgba(96,58,28,.22),transparent 70%),
+ radial-gradient(300px 160px at 50% 108%,rgba(58,32,12,.20),transparent 70%),
+ linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;
+ box-shadow:inset 0 0 60px rgba(96,58,28,.42),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183!important}
+.heroVinyl,body.moabDashboardHome .heroVinyl{background:
+ radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.26),transparent 60%),
+ radial-gradient(240px 130px at 8% 4%,rgba(122,84,38,.26),transparent 70%),
+ radial-gradient(220px 120px at 94% 20%,rgba(96,58,28,.20),transparent 70%),
+ radial-gradient(340px 180px at 50% 108%,rgba(58,32,12,.18),transparent 70%),
+ linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;
+ box-shadow:inset 0 0 60px rgba(96,58,28,.40),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.16)!important}
+/* --- 4. FUSÃO CABEÇALHO + HERÓI: UM BLOCO CONTÍNUO --- */
+.mainHeader,body.moabDashboardHome .mainHeader{margin:0!important;margin-bottom:0!important;padding-bottom:0!important;min-height:0!important;border-bottom:0!important}
+.mainHeader .brand,.mainHeader .brandCopy{margin-bottom:0!important;padding-bottom:0!important}
+#moabInstallHint{margin-bottom:0!important}
+#moabNetworkBadge{margin-bottom:0!important}
+.heroVinyl,body.moabDashboardHome .heroVinyl{margin:0!important;margin-top:-6px!important;padding:0 14px 22px!important;min-height:0!important;border-top:0!important;gap:18px!important}
+/* --- 5. GRAMOFONE INTEIRO, MAIOR, SEM NADA POR CIMA --- */
+.heroDisc,body.moabDashboardHome .heroVinyl .heroDisc{width:100%!important;max-width:520px!important;aspect-ratio:13/12!important;height:auto!important;padding:10px!important;background-color:#F4EFE6!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-origin:content-box!important;border:2px solid #A67C37!important;border-radius:6px!important;box-shadow:inset 0 0 0 3px #F4EFE6,inset 0 0 0 4px #A67C37,0 10px 26px rgba(43,27,18,.20)!important;margin:0 auto!important}
+.heroDisc>.heroGroove,.heroDisc>.heroLabel,.heroDisc>.heroHole,.heroDisc::before,.heroDisc::after{display:none!important}
+/* --- 1. LETRAS MAIORES (clássico, mas visível) --- */
+.moabDashCard small{font-size:15px!important;line-height:1.5!important}
+.moabDashCard b{font-size:21px!important}
+.heroCopy p{font-size:17px!important;line-height:1.55!important}
+.heroCopy p .heroTagline{font-size:17px!important;line-height:1.55!important}
+.mainHeader .brandCopy .sub{font-size:14px!important;letter-spacing:.22em!important}
+.moabInstallHint b{font-size:17px!important}
+.moabInstallHint small{font-size:14px!important;line-height:1.55!important}
+#moabHomeRail .railBtn small{font-size:9px!important;line-height:1.25!important;white-space:normal!important;hyphens:none!important;overflow-wrap:break-word!important}
+.moabDiscoDia p{font-size:15px!important;line-height:1.6!important}
+.moabDiscoDia .ddMotivo{font-size:15px!important;line-height:1.6!important}
+.moabDiscoDia .ddEyebrow{font-size:13px!important}
+.moabManagerSheet small,.moabCloudSheet small{font-size:14px!important;line-height:1.45!important}
+/* --- 2. MODAIS NO MESMO CLIMA QUENTE E ESCURO --- */
+.modal{background:rgba(20,12,6,.78)!important}
+.modal .sheet{background:linear-gradient(160deg,#E7D6AC,#D9C08C 70%,#CDB27E)!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 -20px 70px rgba(0,0,0,.5)!important;color:#2B1B12!important;font-size:17px!important;line-height:1.55!important}
+.modal .sheet h2{color:#2B1B12!important;font-size:22px!important}
+.modal .sheet .searchInfo{background:#DCC491!important;border:1px solid #B99B5E!important;color:#2B1B12!important;font-size:16px!important;line-height:1.55!important}
+.modal .sheet .panel{background:#DCC491!important;border:1px solid #B99B5E!important}
+.modal .sheet .acervoInfoBtn{background:linear-gradient(135deg,#3A2415,#2B1B12)!important;border:1px solid rgba(201,168,106,.65)!important;color:#F2E6CF!important}
+.modal .sheet .acervoInfoBtn b{color:#C9A86A!important;font-size:21px!important}
+.modal .sheet .acervoInfoBtn small{color:#E3D3AE!important;font-size:16px!important;line-height:1.45!important}
+.modal .sheet .techNote{color:#2B1B12!important;font-size:17px!important;line-height:1.6!important;background:rgba(220,196,145,.55)!important;border:1px solid #C9B18A!important;border-radius:10px!important;padding:14px!important}
+.modal .sheet .field label{color:#2B1B12!important;font-size:16px!important}
+.modal .sheet .btn{font-size:16px!important;min-height:48px!important}
+.modal .sheet .detailGrid,.modal .sheet .infoTable{font-size:16px!important}
+}
+</style>
+
 
 </body></html>
