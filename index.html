@@ -3281,4 +3281,233 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
   window.addEventListener('load',function(){setTimeout(enforcePhotoGuards,500);});
 })();
 </script>
+<style id="moab-fontes-v1">
+/* V16.19 — Fontes editoriais clássicas (todas SIL OFL, livres para embutir):
+   Playfair Display (títulos de destaque), Cinzel (rótulos e títulos) e
+   Lora (corpo de texto). Arquivos woff2 variáveis (subset latin), baixados
+   do Google Fonts e servidos LOCALMENTE em assets/fonts/ — o app continua
+   100% offline; nenhum link externo. Fallback Georgia/serifa.
+   Faixas de peso confirmadas com fontTools: Playfair 400–900, Cinzel
+   400–900, Lora 400–700 (normal e itálico); Playfair itálico é estático 700. */
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400 900;font-display:swap;src:url('./assets/fonts/playfair-display-var.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:700;font-display:swap;src:url('./assets/fonts/playfair-display-italic-var.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:400 900;font-display:swap;src:url('./assets/fonts/cinzel-var.woff2') format('woff2');}
+@font-face{font-family:'Lora';font-style:normal;font-weight:400 700;font-display:swap;src:url('./assets/fonts/lora-var.woff2') format('woff2');}
+@font-face{font-family:'Lora';font-style:italic;font-weight:400 700;font-display:swap;src:url('./assets/fonts/lora-italic-var.woff2') format('woff2');}
+</style>
+<style id="moab-pergaminho-v1">
+/* V16.19 — Pergaminho nobre.
+   Conceito do Moab, inspirado no exemplo "Maison Phonographe — Relíquias
+   Sonoras" que ele mandou. Usado como INSPIRAÇÃO, não como lei: o conteúdo
+   continua sendo o do Vinil do Meu Prezado (gramofone, contagem dinâmica,
+   "Escolha o vinil certo para o momento.", "Acervo pessoal", os cartões
+   reais) — NADA inventado: sem "fundada em 1898", sem "Modelo Imperial
+   1912", sem textos de história ou catálogo do exemplo.
+   Do exemplo, aproveitados: a paleta exata (pergaminho #F4EFE6, cartão
+   #FAF7F0, mogno escuro #2B1B12, madeira média #5C3A21, ouro velho
+   #A67C37, borda suave #D6C7B2), a moldura dupla estilo livro antigo
+   (borda externa 2px dourada + interna 1px suave), o cabeçalho com kicker
+   em versalete espaçado + título Cinzel, o botão clássico (fundo mogno
+   escuro, texto pergaminho, Cinzel, borda dourada), o divisor ornamental
+   "✦ ✦ ✦", os cartões com borda suave sobre pergaminho e o rodapé com
+   frase e borda superior.
+   Gramofone (refinamento do Moab): o círculo CORTAVA a corneta e a base e
+   tirava a beleza dele. O emblema circular SAI: o gramofone aparece
+   INTEIRO, sem corte, emoldurado como retrato/gravura (moldura dupla
+   dourada fina com respiro, fundo claro), grande e em destaque no herói.
+   CONTRASTE (lei, não gosto — medido com cálculo WCAG):
+   - #A67C37 sobre pergaminho dá 3,30:1 — NÃO serve como texto corrido nem
+     pequeno; por isso o ouro velho fica para bordas, filetes, ornamentos e
+     texto GRANDE, e o texto dourado pequeno usa o ouro escuro #7C5A20
+     (5,49:1 no pergaminho, 5,88:1 no cartão — AA em tudo).
+   - Texto mogno #2B1B12: 14,46:1 no pergaminho, 15,48:1 no cartão.
+   - Madeira média #5C3A21 (secundário): 8,81:1 / 9,43:1.
+   - Texto pergaminho sobre mogno (botões): 14,46:1.
+   - Verde #1E6B3A: 5,70:1; vermelho #A93226: 5,78:1; placeholder: 5,24:1.
+   Clareza continua sendo o limite: vintage sim, legibilidade sempre.
+   Só aparência; nada de estrutura, dados, textos de função ou
+   comportamento foi alterado. Tudo dentro de @media screen para não tocar
+   o catálogo impresso (A4). A Sala de Audição (V16.9) fica escura de
+   propósito: é a sala de escuta — o quarto escuro dentro da casa clara. */
+@media screen{
+:root{
+  --bg:#F4EFE6;--panel:#FAF7F0;--panel2:#EFE7D6;--line:#D6C7B2;
+  --text:#2B1B12;--muted:#5C3A21;--accent:#A67C37;--accent2:#7C5A20;
+  --ok:#1E6B3A;--warn:#7C5A20;--danger:#A93226;
+  --moab-gold:#A67C37;--moab-goldtext:#7C5A20;--moab-wood:#5C3A21;
+  --moab-mahogany:#2B1B12;--moab-card:#FAF7F0;--moab-line-soft:#D6C7B2;
+  --moab-parchment:#F4EFE6;
+}
+html.moab-loading{background:#F4EFE6!important}
+body{font-family:'Lora',Georgia,'Times New Roman',serif!important;background:linear-gradient(180deg,#F4EFE6,#F1EAD9 60%,#F4EFE6)!important;color:#2B1B12!important}
+button,input,select,textarea{font-family:'Lora',Georgia,'Times New Roman',serif!important}
+h1,h2,h3{font-family:'Cinzel',Georgia,'Times New Roman',serif!important}
+.titleLink{color:#7C5A20!important;text-decoration-color:#A67C37!important}
+.titleLink:hover{color:#2B1B12!important}
+/* ---------- cabeçalho: livro antigo, kicker em versalete + título Cinzel ---------- */
+.mainHeader{background:#FAF7F0!important;border:2px solid #A67C37!important;border-radius:18px!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 10px 30px rgba(43,27,18,.12)!important;padding:22px!important}
+body.moabDashboardHome .mainHeader{border-radius:22px 22px 0 0!important;border-bottom:0!important}
+.mainHeader .brandCopy h1{font-family:'Cinzel',Georgia,'Times New Roman',serif!important;font-weight:700!important;letter-spacing:.02em!important;color:#2B1B12!important;text-shadow:none!important}
+.mainHeader .brandCopy h1::after{content:"✦ ✦ ✦"!important;display:block!important;width:auto!important;height:auto!important;background:none!important;color:#A67C37!important;font-family:Georgia,serif!important;font-size:13px!important;letter-spacing:.6em!important;text-align:center!important;margin:12px auto 0!important}
+.mainHeader .brandCopy .sub{display:block!important;font-family:'Cinzel',Georgia,'Times New Roman',serif!important;font-variant:small-caps!important;font-size:13px!important;letter-spacing:.32em!important;color:#7C5A20!important;margin:10px auto 0!important;max-width:600px!important;text-align:center!important}
+.mainHeader .brandCopy .eyebrow{display:none!important}
+.mainHeader .brand .logo,.logo.gramophoneLogo{border-color:#A67C37!important}
+/* ---------- herói: moldura dupla, gramofone INTEIRO como gravura ---------- */
+body.moabDashboardHome .heroVinyl{background:#FAF7F0!important;border:2px solid #A67C37!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 14px 34px rgba(43,27,18,.14)!important;grid-template-columns:1fr!important;text-align:center!important}
+body.moabDashboardHome .heroVinyl:before{background:radial-gradient(circle,rgba(166,124,55,.16),transparent 65%)!important}
+body.moabDashboardHome .heroVinyl::after{content:"✦ ✦ ✦"!important;display:block!important;text-align:center!important;color:#A67C37!important;font-family:Georgia,serif!important;font-size:13px!important;letter-spacing:.6em!important;margin-top:24px!important}
+/* O gramofone INTEIRO: nada de círculo (cortava a corneta e a base).
+   background-size:contain + origin:content-box mostram a foto completa
+   dentro do respiro de 14px de pergaminho claro; moldura dupla dourada
+   fina (borda 2px + anel interno suave) como a "hero-imagem" do exemplo.
+   aspect-ratio 13/12 = 520:480, as dimensões reais da logo. */
+body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:min(460px,92%)!important;aspect-ratio:13/12!important;height:auto!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-origin:content-box!important;background-color:#FAF7F0!important;border:2px solid #A67C37!important;border-radius:6px!important;outline:none!important;padding:14px!important;box-shadow:0 18px 40px rgba(43,27,18,.28),inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2!important;animation:none!important;margin:0 auto 24px!important}
+body.moabDashboardHome .heroVinyl .heroDisc .heroGroove,body.moabDashboardHome .heroVinyl .heroDisc .heroLabel,body.moabDashboardHome .heroVinyl .heroDisc .heroHole{display:none!important}
+body.moabDashboardHome .heroVinyl .heroCopy{text-align:center!important;padding:0!important;max-width:680px!important;margin:0 auto!important}
+.heroVinyl .heroKicker{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;font-size:11px!important;letter-spacing:.24em!important;color:#7C5A20!important}
+.heroVinyl .heroCopy h2{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;color:#2B1B12!important;text-shadow:none!important}
+.heroVinyl .heroCopy h2 em{font-family:'Playfair Display',Georgia,serif!important;font-style:italic!important;font-weight:700!important;color:#7C5A20!important}
+.heroVinyl .heroCopy p{font-family:'Lora',Georgia,serif!important;font-size:16px!important;line-height:1.55!important;color:#2B1B12!important;max-width:none!important}
+.heroCount{font-family:'Playfair Display',Georgia,serif!important;font-weight:700!important;color:#7C5A20!important}
+.heroTagline{font-family:'Lora',Georgia,serif!important;font-style:italic!important;font-size:17px!important;color:#2B1B12!important}
+.heroMetrics span{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#5C3A21!important}
+.heroMetrics b{color:#2B1B12!important}
+.heroVinyl .heroBadge{background:#F4EFE6!important;border:1px solid #A67C37!important;color:#2B1B12!important}
+.heroVinyl .heroBadge span{color:#7C5A20!important}
+.heroVinyl .heroBadge strong{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
+.heroVinyl .heroBadge small{color:#5C3A21!important}
+/* ---------- cartões: pergaminho claro, borda suave, filete dourado ---------- */
+#moabHomeDashboard .moabDashCard,.moabDashCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important;border-left:3px solid #A67C37!important;box-shadow:0 8px 20px rgba(43,27,18,.10)!important;color:#2B1B12!important}
+#moabHomeDashboard .moabDashCard .ico,.moabDashCard .ico{color:#A67C37!important}
+#moabHomeDashboard .moabDashCard b,.moabDashCard b{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;font-size:20px!important;letter-spacing:.02em!important;color:#2B1B12!important}
+#moabHomeDashboard .moabDashCard small,.moabDashCard small{display:block!important;font-family:'Lora',Georgia,serif!important;font-style:italic!important;font-size:13px!important;line-height:1.5!important;color:#5C3A21!important;margin-top:6px!important}
+.moabDashCard::after{background:#F4EFE6!important;color:#7C5A20!important;border:1px solid #D6C7B2!important}
+#moabHomeDashboard .moabDashCard:hover,.moabDashCard:hover{border-color:#A67C37!important;box-shadow:0 14px 28px rgba(43,27,18,.16)!important}
+#moabHomeDashboard .moabDashCard.loginGold{background:#FAF7F0!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important}
+.moabDashCard.blue,.moabDashCard.purple{background:#FAF7F0!important}
+/* ---------- busca ---------- */
+#moabHomeSearch .moabSearchCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important;box-shadow:0 8px 20px rgba(43,27,18,.10)!important}
+#moabHomeSearch .moabSearchEyebrow{font-family:'Cinzel',Georgia,serif!important;color:#7C5A20!important}
+#moabHomeSearch .moabSearchTitle{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;color:#2B1B12!important}
+#moabHomeSearch .moabSearchSub{font-family:'Lora',Georgia,serif!important;color:#5C3A21!important}
+#moabHomeSearch .moabSearchInput{background:#FFFFFF!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
+#moabHomeSearch .moabSearchInput::placeholder{color:#7A6A52!important}
+#moabHomeSearch .moabSearchInput:focus{border-color:#A67C37!important;box-shadow:0 0 0 3px rgba(166,124,55,.22)!important;outline:none!important}
+#moabHomeSearch .moabAllBtn{background:transparent!important;border:1px solid #A67C37!important;color:#2B1B12!important;font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;letter-spacing:.06em!important}
+.moabPublicAccessNote{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#5C3A21!important}
+.moabPublicAccessNote b{color:#2B1B12!important}
+/* ---------- botões clássicos: placa de metal gravada (mogno + pergaminho + ouro) ---------- */
+.btn{background:#FAF7F0!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
+.btn:hover{border-color:#A67C37!important}
+.btn.primary,.moabNavBtn.primary,#moabInstallBtn,#moabHomeSearch .moabSearchBtn{background:#2B1B12!important;color:#F4EFE6!important;border:1px solid #A67C37!important;font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;letter-spacing:.05em!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.22)!important}
+.btn.primary:hover,.moabNavBtn.primary:hover,#moabInstallBtn:hover,#moabHomeSearch .moabSearchBtn:hover{background:#3A2415!important}
+.small{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
+.moabInstallHint{background:#F4EFE6!important;border:1px solid #D6C7B2!important}
+.moabInstallHint b{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
+.moabInstallHint small{font-family:'Lora',Georgia,serif!important;color:#5C3A21!important}
+.tab{background:#FAF7F0!important;color:#5C3A21!important;border:1px solid #D6C7B2!important}
+.tab.active{background:#2B1B12!important;color:#F4EFE6!important;border-color:#A67C37!important}
+.moodBtn{background:#FAF7F0!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
+.moodBtn:hover{border-color:#A67C37!important}
+.techTabs button{background:#FAF7F0!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
+.techTabs button.active{background:#2B1B12!important;color:#F4EFE6!important;border-color:#A67C37!important}
+/* ---------- menu inferior / trilho ---------- */
+#moabHomeRail{background:rgba(250,247,240,.98)!important;border:1px solid #D6C7B2!important;box-shadow:0 10px 30px rgba(43,27,18,.18)!important}
+#moabHomeRail .railBtn{color:#2B1B12!important}
+#moabHomeRail .railBtn small{color:#5C3A21!important}
+#moabHomeRail .railBtn.primary{color:#7C5A20!important;border-color:#A67C37!important}
+#moabHomeRail .railLogo,#moabHomeRail .railBrand{color:#2B1B12!important}
+/* ---------- Disco do Dia: destaque com moldura dupla ---------- */
+.moabDiscoDia{background:#FAF7F0!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 10px 26px rgba(43,27,18,.12)!important}
+.moabDiscoDia .ddEyebrow{font-family:'Cinzel',Georgia,serif!important;color:#7C5A20!important}
+.moabDiscoDia h3{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
+.moabDiscoDia p{font-family:'Lora',Georgia,serif!important;color:#2B1B12!important}
+.moabDiscoDia .ddMotivo{font-family:'Lora',Georgia,serif!important;color:#5C3A21!important;font-style:italic!important}
+/* ---------- grade de discos: capas em moldura escura quente (o disco é preto) ---------- */
+.card{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.cover{background:#241A12!important}
+.card .artist{font-family:'Lora',Georgia,serif!important;font-weight:700!important;color:#2B1B12!important}
+.card .title{color:#2B1B12!important}
+.meta span{border:1px solid #D6C7B2!important;color:#5C3A21!important;background:#F4EFE6!important}
+.notes{color:#5C3A21!important}
+.num{background:rgba(43,27,18,.88)!important;color:#F4EFE6!important;border:1px solid #A67C37!important}
+.coverState{background:rgba(43,27,18,.88)!important;color:#F4EFE6!important;border:1px solid #A67C37!important}
+.coverModal img{border:1px solid #D6C7B2!important;background:#241A12!important}
+.detailCover{border:1px solid #D6C7B2!important;background:#241A12!important}
+.listenCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.listenCard .miniCover{background:#241A12!important}
+/* ---------- painéis, estatísticas, formulários, modais ---------- */
+.panel{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.stat{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.stat b{font-family:'Playfair Display',Georgia,serif!important;color:#2B1B12!important}
+.stat span{color:#5C3A21!important}
+.field label{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;font-size:11px!important;letter-spacing:.08em!important;color:#7C5A20!important}
+.field input,.field select,.field textarea{background:#FFFFFF!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#A67C37!important;box-shadow:0 0 0 3px rgba(166,124,55,.22)!important;outline:none!important}
+.chip{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#5C3A21!important}
+.chip.ok{border-color:#1E6B3A!important;background:#E3EFE6!important;color:#1E6B3A!important}
+.chip.warn{border-color:#A67C37!important;background:#F5ECD6!important;color:#7C5A20!important}
+.chip.danger{border-color:#A93226!important;background:#F7E3DE!important;color:#8C2B1F!important}
+.table th{color:#5C3A21!important}
+.table th,.table td{border-bottom:1px solid #D6C7B2!important}
+.searchInfo{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#5C3A21!important}
+.candidate{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.candidate small{color:#5C3A21!important}
+.rec{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.rec small{color:#5C3A21!important}
+.shelfBox{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.shelfBox h3{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
+.shelfItem{border-top:1px solid #E9DFC8!important}
+.infoTable{border:1px solid #D6C7B2!important}
+.infoTable div{border-bottom:1px solid #D6C7B2!important}
+.infoTable div:nth-child(odd){color:#5C3A21!important;background:#F4EFE6!important}
+.infoTable div:nth-child(even){background:#FAF7F0!important;color:#2B1B12!important}
+.techPanel{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.techPanel h3{color:#2B1B12!important}
+.techGrid{border:1px solid #D6C7B2!important}
+.techGrid>div{border-bottom:1px solid #D6C7B2!important}
+.techGrid>div:nth-child(odd){background:#F4EFE6!important;color:#5C3A21!important}
+.techGrid>div:nth-child(even){background:#FAF7F0!important;color:#2B1B12!important}
+.techNote{color:#5C3A21!important}
+.photoAssistantCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.photoAssistantCard.priority{border-color:#A93226!important}
+.photoNeed{background:#F4EFE6!important;border:1px solid #D6C7B2!important}
+.photoNeed small{color:#5C3A21!important}
+.photoNeed.done{border-color:#1E6B3A!important;background:#E3EFE6!important}
+.photoProgress{background:#EFE7D6!important;border:1px solid #D6C7B2!important}
+.photoProgress>i{background:#1E6B3A!important}
+.evidenceCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.evidenceCard small{color:#5C3A21!important}
+.pendingCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.pendingWhy{color:#5C3A21!important}
+.pendingThumb{background:#241A12!important}
+.identifyHero{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
+.identifyHero h2{color:#2B1B12!important}
+.identifyHero p{color:#5C3A21!important}
+.modal{background:rgba(43,27,18,.55)!important}
+.sheet{background:#FAF7F0!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 20px 50px rgba(43,27,18,.35)!important}
+.sheet h2{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
+.moabManagerModal,#moabCloudModal{background:rgba(43,27,18,.55)!important}
+.footer{border-top:1px solid #D6C7B2!important;padding-top:14px!important;color:#5C3A21!important;font-family:'Lora',Georgia,serif!important;font-style:italic!important}
+.empty{color:#5C3A21!important}
+.offlineBadge{border:1px solid #D6C7B2!important;color:#5C3A21!important;background:#F4EFE6!important}
+.autoBackupStatus{color:#5C3A21!important}
+.accessNote{color:#5C3A21!important}
+.creditsLarge h3{color:#2B1B12!important}
+.creditsLarge p{color:#5C3A21!important}
+.creditsLarge b{color:#7C5A20!important}
+/* ---------- alto contraste: restaura o modo de acessibilidade ----------
+   (meu bloco redefine :root depois da regra original; sem isto o modo
+   seria sobrescrito pelo pergaminho.) */
+body.highContrast{--bg:#000;--panel:#000;--panel2:#111;--line:#fff;--text:#fff;--muted:#eee;--accent:#ffeb3b}
+body.highContrast,body.highContrast .panel,body.highContrast .card,body.highContrast .sheet,body.highContrast .stat,body.highContrast #moabHomeDashboard .moabDashCard,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast .moabDiscoDia,body.highContrast .field input,body.highContrast .field select,body.highContrast .field textarea,body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroCount,body.highContrast .mainHeader .brandCopy .sub,body.highContrast .heroVinyl .heroCopy h2{color:#ffeb3b!important;text-shadow:none!important}
+body.highContrast .heroTagline,body.highContrast .heroCopy p,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast #moabHomeDashboard .moabDashCard small,body.highContrast .moabSearchTitle,body.highContrast .stat b{color:#fff!important}
+body.highContrast .btn.primary,body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast .tab.active{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
+body.highContrast .heroVinyl .heroDisc{border-color:#ffeb3b!important;box-shadow:none!important}
+body.highContrast #moabHomeRail{background:#000!important;border-color:#fff!important}
+body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
+}
+</style>
+
 </body></html>
