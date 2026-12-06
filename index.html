@@ -966,7 +966,7 @@ document.addEventListener('DOMContentLoaded',injectBackupUI);setTimeout(injectBa
     const heroP=document.querySelector('.heroCopy p'); if(heroP) heroP.textContent='Um acervo particular de '+records.length+' posições físicas, preservando capas, edições, histórias e o prazer de redescobrir cada disco.';
     const hero=document.querySelector('.heroVinyl');
     if(hero && !$m('moabPrimaryNav')) hero.insertAdjacentHTML('afterend',`<nav id="moabPrimaryNav" class="moabPrimaryNav noPrint" aria-label="Navegação principal"><button class="moabNavBtn primary" onclick="moabSwitch('ouvir')">🎧 Ouvir e descobrir</button><button class="moabNavBtn gear" onclick="openManager()" aria-label="Gerenciamento">⚙️</button></nav>`);
-    const nav=$m('moabPrimaryNav'); if(nav && !$m('moabHomeSearch')) nav.insertAdjacentHTML('afterend',`<section id="moabHomeSearch" class="moabHomeSearch noPrint"><div class="moabSearchCard"><div class="moabSearchEyebrow">Seu acervo · ${records.length} posições</div><h2 class="moabSearchTitle">Encontre um disco</h2><p class="moabSearchSub">Pesquise por artista, álbum, gênero, gravadora, catálogo ou observação.</p><div class="moabSearchRow"><input id="moabHomeQuery" class="moabSearchInput" type="search" autocomplete="off" placeholder="Ex.: Beatles, Roberto Carlos, CBS..." onkeydown="if(event.key==='Enter')moabHomeSearch()"><button class="moabSearchBtn" onclick="moabHomeSearch()">🔎 Pesquisar</button></div><button class="moabAllBtn" onclick="moabShowAll()">Todos os discos · ordem da prateleira</button>
+    const nav=$m('moabPrimaryNav'); if(nav && !$m('moabHomeSearch')) nav.insertAdjacentHTML('afterend',`<section id="moabHomeSearch" class="moabHomeSearch noPrint"><div class="moabSearchCard"><div class="moabSearchEyebrow">Seu acervo · ${records.length} posições</div><h2 class="moabSearchTitle">Encontre um disco</h2><p class="moabSearchSub">Pesquise por artista, álbum, gênero, gravadora, catálogo ou observação.</p><div class="moabSearchRow"><input id="moabHomeQuery" class="moabSearchInput" type="search" autocomplete="off" placeholder="Ex.: Beatles, Roberto Carlos, CBS..." onkeydown="if(event.key==='Enter')moabHomeSearch()"><button class="moabSearchBtn" onclick="moabHomeSearch()">🔎 Pesquisar</button></div><button class="moabAllBtn" onclick="moabShowAll()">Todos os discos</button>
 </div></section><section id="moabHomeResults" class="moabHomeResults noPrint" style="display:none"></section><div id="moabPublicAccessNote" class="moabPublicAccessNote noPrint"><span>🔓</span><b>Consulta pública</b><small>Pesquisa e consulta do acervo funcionam sem login. O login é necessário apenas para Gerenciamento, edição e sincronização.</small></div>`);
     if(!$m('moabManagerModal')) document.body.insertAdjacentHTML('beforeend',`
       <div id="moabManagerModal" class="moabManagerModal" onclick="if(event.target===this)closeManager()">
@@ -1557,7 +1557,7 @@ window.moabFinalAudit=function(){
     var h=document.querySelector('.heroCopy h2');
     var p=document.querySelector('.heroCopy p');
     if(h) h.innerHTML='Uma coleção feita para ser <em>ouvida.</em>';
-    if(p) p.textContent=records.length+' discos · sua coleção organizada para ouvir e cuidar.';
+    if(p) p.innerHTML='<span class="heroCount"><span class="heroNum">'+records.length+'</span> discos</span><span class="heroTagline">sua coleção organizada para ouvir e cuidar.</span>';
   }
   function cleanCredits(){
     if(typeof window.openCredits!=='function') return;
@@ -2556,6 +2556,69 @@ body.highContrast #moabHomeRail .railBtn.primary{background:#222!important;borde
   .moabDiscoDia .ddActions{width:100%!important}
   .moabDiscoDia .ddActions .btn{flex:1!important}
 }
+</style>
+<style id="moab-elegancia-v1">
+/* V16.14 — Refinamento de elegância (o Moab achou a V16.13 ainda crua).
+   Direção dele: coleção de vinil elegante, antiga, restrita, para pessoas
+   exigentes e de gosto depurado. Inspiração na logo do gramofone: latão
+   dourado, vinho profundo, filetes finos, serifada clássica, respiro.
+   Só aparência: nenhuma estrutura, dado, texto de função ou comportamento
+   foi alterado. Os textos descritivos dos cartões foram ESCONDIDOS via CSS
+   (não apagados do HTML) para poder reverter. Alto contraste restaurado. */
+
+/* ---------- Herói centrado: disco no topo, duas linhas ---------- */
+body.moabDashboardHome .heroVinyl{grid-template-columns:1fr!important;text-align:center!important;padding:32px 26px 30px!important;margin:0 0 24px!important;border-bottom:1px solid rgba(224,192,122,.45)!important}
+body.moabDashboardHome .heroVinyl .heroDisc{margin:0 auto 20px!important}
+body.moabDashboardHome .heroVinyl .heroCopy{padding:0!important;text-align:center!important;max-width:680px!important;margin:0 auto!important}
+body.moabDashboardHome .heroVinyl .heroCopy p{font-size:16px!important}
+.heroCount{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(46px,11vw,70px)!important;line-height:1.02!important;font-weight:700!important;color:#e0c07a!important;letter-spacing:.02em!important}
+.heroCount .heroNum{font-size:1.15em!important}
+.heroTagline{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-style:italic!important;font-size:clamp(17px,4.5vw,22px)!important;line-height:1.5!important;color:#f2e8dc!important;margin-top:12px!important}
+
+/* ---------- Respiro: mais espaço entre as seções ---------- */
+body.moabDashboardHome .moabInstallHint{margin:0 0 24px!important}
+#moabHomeSearch{margin:0 0 24px!important}
+#moabHomeDashboard{gap:16px!important;margin:0 0 24px!important}
+
+/* ---------- Cartões: só ícone + título elegante, sem explicação ---------- */
+#moabHomeDashboard .moabDashCard small{display:none!important}
+#moabHomeDashboard .moabDashCard{min-height:98px!important;padding:20px 48px 20px 22px!important}
+#moabHomeDashboard .moabDashCard .ico{font-size:28px!important;margin-bottom:10px!important}
+#moabHomeDashboard .moabDashCard b{font-family:Georgia,'Times New Roman',serif!important;font-size:23px!important;line-height:1.25!important;font-weight:700!important;font-variant:small-caps!important;letter-spacing:.07em!important}
+
+/* ---------- Botões: rótulos grandes, versalete dourado, como convite ---------- */
+#moabHomeSearch .moabSearchTitle{font-family:Georgia,'Times New Roman',serif!important;font-size:24px!important;letter-spacing:.02em!important}
+#moabPrimaryNav .moabNavBtn{font-size:16px!important;font-variant:small-caps!important;letter-spacing:.1em!important;font-weight:800!important}
+@media(min-width:561px){
+  #moabHomeSearch .moabSearchBtn{font-size:17px!important;font-variant:small-caps!important;letter-spacing:.14em!important;font-weight:800!important}
+  #moabHomeSearch .moabAllBtn{font-size:18px!important;font-variant:small-caps!important;letter-spacing:.18em!important;font-weight:700!important;color:#e0c07a!important}
+}
+@media(max-width:560px){
+  #moabHomeSearch .moabSearchBtn::after{font-size:22px!important}
+  #moabHomeSearch .moabAllBtn{font-size:17px!important;font-variant:small-caps!important;letter-spacing:.16em!important;font-weight:700!important;color:#e0c07a!important}
+}
+
+/* ---------- Cartão de instalação: discreto, não compete com o herói ---------- */
+.moabInstallHint{padding:14px 18px!important}
+.moabInstallHint b{font-size:15px!important;font-variant:small-caps!important;letter-spacing:.1em!important}
+.moabInstallHint small{font-size:12px!important}
+#moabInstallBtn{min-height:44px!important;font-size:16px!important;font-variant:small-caps!important;letter-spacing:.16em!important;font-weight:800!important;margin-top:10px!important}
+
+/* ---------- Disco do Dia: mesmo espírito ---------- */
+.moabDiscoDia h3{font-size:24px!important;line-height:1.25!important;letter-spacing:.01em!important}
+.moabDiscoDia .ddEyebrow{font-size:12px!important;letter-spacing:.26em!important}
+.moabDiscoDia .ddMotivo{font-size:13px!important}
+.moabDiscoDia .ddActions .btn{font-size:16px!important;font-variant:small-caps!important;letter-spacing:.12em!important;font-weight:800!important;min-height:48px!important}
+
+/* ---------- Menu inferior: rótulos maiores e legíveis, sem corte ---------- */
+#moabHomeRail .railBtn{height:62px!important}
+#moabHomeRail .railBtn small{font-size:11px!important;line-height:1.2!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;hyphens:auto!important;overflow-wrap:break-word!important;letter-spacing:.02em!important}
+
+/* ---------- Alto contraste: restaura o modo de acessibilidade ---------- */
+body.highContrast .heroCount{color:#ffeb3b!important}
+body.highContrast .heroTagline{color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard b{color:#fff!important}
+body.highContrast #moabHomeSearch .moabAllBtn{color:#ffeb3b!important}
 </style>
 <script id="moab-imersao-v1-js">
 /* V16.9 — Sala de Audição: imersão completa no acervo.
