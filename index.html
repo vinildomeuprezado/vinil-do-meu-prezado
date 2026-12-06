@@ -759,9 +759,9 @@ document.addEventListener('DOMContentLoaded',injectBackupUI);setTimeout(injectBa
     const heroTitle=document.querySelector('.heroCopy h2'); if(heroTitle) heroTitle.innerHTML='Uma coleção feita para ser <em>ouvida.</em>';
     const heroP=document.querySelector('.heroCopy p'); if(heroP) heroP.textContent='Um acervo particular de '+records.length+' posições físicas, preservando capas, edições, histórias e o prazer de redescobrir cada disco.';
     const hero=document.querySelector('.heroVinyl');
-    if(hero && !$m('moabPrimaryNav')) hero.insertAdjacentHTML('afterend',`<nav id="moabPrimaryNav" class="moabPrimaryNav noPrint" aria-label="Navegação principal"><button class="moabNavBtn primary" onclick="moabSwitch('ouvir')">♫ Ouvir e descobrir</button><button class="moabNavBtn gear" onclick="openManager()" aria-label="Gerenciamento">⚙</button></nav>`);
-    const nav=$m('moabPrimaryNav'); if(nav && !$m('moabHomeSearch')) nav.insertAdjacentHTML('afterend',`<section id="moabHomeSearch" class="moabHomeSearch noPrint"><div class="moabSearchCard"><div class="moabSearchEyebrow">Seu acervo · ${records.length} posições</div><h2 class="moabSearchTitle">Encontre um disco</h2><p class="moabSearchSub">Pesquise por artista, álbum, gênero, gravadora, catálogo ou observação.</p><div class="moabSearchRow"><input id="moabHomeQuery" class="moabSearchInput" type="search" autocomplete="off" placeholder="Ex.: Beatles, Roberto Carlos, CBS..." onkeydown="if(event.key==='Enter')moabHomeSearch()"><button class="moabSearchBtn" onclick="moabHomeSearch()">⌕ Pesquisar</button></div><button class="moabAllBtn" onclick="moabShowAll()">Todos os discos</button>
-</div></section><section id="moabHomeResults" class="moabHomeResults noPrint" style="display:none"></section><div id="moabPublicAccessNote" class="moabPublicAccessNote noPrint"><span>⚿</span><b>Consulta pública</b><small>Pesquisa e consulta do acervo funcionam sem login. O login é necessário apenas para Gerenciamento, edição e sincronização.</small></div>`);
+    if(hero && !$m('moabPrimaryNav')) hero.insertAdjacentHTML('afterend',`<nav id="moabPrimaryNav" class="moabPrimaryNav noPrint" aria-label="Navegação principal"><button class="moabNavBtn primary" onclick="moabSwitch('ouvir')">♫ Ouvir e descobrir</button></nav>`);
+    const nav=$m('moabPrimaryNav'); if(nav && !$m('moabHomeSearch')) nav.insertAdjacentHTML('afterend',`<section id="moabHomeSearch" class="moabHomeSearch noPrint"><div class="moabSearchCard"><div class="moabSearchEyebrow">Seu acervo · ${records.length} posições</div><h2 class="moabSearchTitle">Encontre um disco</h2><p class="moabSearchSub">Pesquise por artista, álbum, gênero, gravadora, catálogo ou observação.</p><div class="moabSearchRow"><input id="moabHomeQuery" class="moabSearchInput" type="search" autocomplete="off" placeholder="Ex.: Beatles, Roberto Carlos, CBS..." onkeydown="if(event.key==='Enter')moabHomeSearch()"></div><div class="moabSearchActions"><button class="moabSearchBtn" onclick="moabHomeSearch()">⌕ Pesquisar</button><button class="moabAllBtn" onclick="moabShowAll()">Todos os discos</button></div>
+</div></section><section id="moabHomeResults" class="moabHomeResults noPrint" style="display:none"></section>`);
     if(!$m('moabManagerModal')) document.body.insertAdjacentHTML('beforeend',`
       <div id="moabManagerModal" class="moabManagerModal" onclick="if(event.target===this)closeManager()">
         <input id="importFile" type="file" accept=".json" hidden>
@@ -1101,11 +1101,11 @@ body.moabHomeState #catalogo,body.moabHomeState #ouvir{display:none!important}bo
   'use strict';
   function el(id){return document.getElementById(id)}
   function hideHomeOnly(){
-    ['moabHomeSearch','moabHomeResults','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','moabPublicAccessNote','appCreditsFooter'].forEach(function(id){var x=el(id);if(x)x.style.setProperty('display','none','important')});
+    ['moabHomeSearch','moabHomeResults','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','appCreditsFooter'].forEach(function(id){var x=el(id);if(x)x.style.setProperty('display','none','important')});
     var hero=document.querySelector('.heroVinyl');if(hero)hero.style.setProperty('display','none','important');
   }
   function showHomeOnly(){
-    ['moabHomeSearch','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','moabPublicAccessNote','appCreditsFooter'].forEach(function(id){var x=el(id);if(x)x.style.removeProperty('display')});
+    ['moabHomeSearch','moabHomeDashboard','moabHomeHighlights','moabPrimaryNav','appCreditsFooter'].forEach(function(id){var x=el(id);if(x)x.style.removeProperty('display')});
     var hero=document.querySelector('.heroVinyl');if(hero)hero.style.removeProperty('display');
     var hr=el('moabHomeResults');if(hr)hr.style.setProperty('display','none','important');
   }
@@ -2527,7 +2527,7 @@ body.moabDashboardHome #appCreditsFooter{display:block}
 /* V16.31 — moldura de pergaminho REMOVIDA: foto direto na madeira, só 1px de filete dourado. */
 /* V16.32/V16.33 — foto por ALTURA (24vh, máx. 220px): cabe verticalmente; altura DEFINIDA + aspect-ratio = nunca colapsa. */
 /* V16.38 — a foto em si corta a base na borda do arquivo: background-size 88% dá ~11px de respiro dentro do filete, sem mudar a caixa nem o arquivo. */
-.heroDisc,body.moabDashboardHome .heroVinyl .heroDisc,.heroVinyl .heroDisc{display:block;height:min(24vh,220px);width:auto;max-width:300px;min-width:0;aspect-ratio:13/12;min-height:0;margin:0 auto;justify-self:center;padding:0;background-color:transparent;background-image:url('./assets/logo-gramofone.jpg');background-size:88% auto;background-repeat:no-repeat;background-position:center;border:1px solid var(--ouro-filete);border-radius:0;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.heroDisc,body.moabDashboardHome .heroVinyl .heroDisc,.heroVinyl .heroDisc{display:block;height:min(24vh,220px);width:auto;max-width:300px;min-width:0;aspect-ratio:13/12;min-height:0;margin:0 auto;justify-self:center;padding:0;background-color:transparent;background-image:url('./assets/logo-gramofone.jpg?v=1640b');background-size:contain;background-repeat:no-repeat;background-position:center;border:1px solid var(--ouro-filete);border-radius:0;box-shadow:0 10px 24px rgba(0,0,0,.45)}
 .heroDisc>.heroGroove,.heroDisc>.heroLabel,.heroDisc>.heroHole,.heroDisc::before,.heroDisc::after{display:none}
 .heroVinyl .heroKicker,.heroVinyl .heroBadge,.heroVinyl .heroMetrics{display:none}
 .heroVinyl .heroCopy{text-align:center;padding:0;max-width:680px;margin:0 auto}
@@ -2544,11 +2544,17 @@ body.moabDashboardHome #appCreditsFooter{display:block}
 #moabHomeSearch{margin:0 0 16px;max-width:none;padding:0}
 #moabPrimaryNav .moabNavBtn{background:linear-gradient(180deg,var(--madeira-topo),var(--madeira-elevado) 55%,#241610);color:var(--creme);border:1px solid var(--ouro-filete)}
 #moabPrimaryNav .moabNavBtn.primary{background:linear-gradient(180deg,var(--madeira-topo),var(--madeira-elevado) 55%,#241610);color:var(--creme);border:1px solid var(--ouro-filete)}
+/* V16.40 — engrenagem removida (era só um atalho para Gestão, já no trilho e no cartão); botão único ocupa a linha */
+#moabPrimaryNav{display:flex;gap:8px}
+#moabPrimaryNav .moabNavBtn.primary{flex:1}
 #moabHomeSearch .moabSearchCard{background:linear-gradient(180deg,var(--madeira-topo),var(--madeira-elevado) 55%,#241610);border:1px solid var(--ouro-filete);border-left:3px solid var(--ouro-filete);box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25);color:var(--papel-claro);padding:16px}
 #moabHomeSearch .moabSearchEyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:var(--t-micro);color:var(--ouro-latao);font-weight:700;text-align:center}
 #moabHomeSearch .moabSearchTitle{font-family:'Cinzel',Georgia,'Times New Roman',serif;font-size:var(--t-titulo);line-height:1.1;text-align:center}
-#moabHomeSearch .moabSearchSub{color:var(--creme-2);font-size:var(--t-corpo);line-height:1.5}
+#moabHomeSearch .moabSearchSub{color:var(--creme-2);font-size:var(--t-corpo);line-height:1.5;text-align:center}
 #moabHomeSearch .moabSearchRow{display:flex;gap:10px;align-items:center;max-width:760px;margin:0 auto}
+/* V16.40 — Pesquisar + Todos os discos numa só linha, centralizados; descrição centralizada (item 5) */
+#moabHomeSearch .moabSearchActions{display:flex;justify-content:center;gap:8px;margin:12px auto 0;max-width:760px;flex-wrap:wrap}
+#moabHomeSearch .moabSearchActions .moabSearchBtn,#moabHomeSearch .moabSearchActions .moabAllBtn{flex:0 1 auto;white-space:nowrap}
 #moabHomeSearch .moabSearchInput{flex:1;min-width:0;background:var(--papel-claro);color:var(--papel-texto);border:1px solid var(--ouro-filete);border-radius:var(--raio);padding:15px 17px;font-size:var(--t-corpo);outline:none}
 #moabHomeSearch .moabSearchInput::placeholder{color:var(--placeholder)}
 #moabHomeSearch .moabSearchInput:focus{border-color:var(--ouro-filete);box-shadow:0 0 0 3px rgba(166,124,55,.22);outline:none}
@@ -2661,10 +2667,6 @@ a.btn.moabSpotifyAlbum:hover,.modal .sheet a.btn.moabSpotifyAlbum:hover{backgrou
 .statusDot.black{background:#050505}
 .empty{color:var(--areia);font-size:var(--t-legenda)}
 .footer{color:var(--areia);font-size:var(--t-micro);text-align:center;margin-top:15px;line-height:1.5;font-family:'Lora',Georgia,'Times New Roman',serif;font-style:italic;border-top:1px solid var(--ouro-filete);padding-top:14px}
-.moabPublicAccessNote{display:flex;gap:8px;align-items:flex-start;background:var(--madeira-painel);border:1px solid var(--ouro-filete);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:var(--t-legenda);color:var(--creme-2)}
-.moabPublicAccessNote span{flex:0 0 auto;color:var(--ouro)}
-.moabPublicAccessNote b{flex:0 0 auto;color:var(--ouro)}
-.moabPublicAccessNote small{line-height:1.45;color:var(--areia)}
 
 /* ---------- 10. Cartões de disco: mogno também ---------- */
 .card{background:linear-gradient(180deg,var(--madeira-topo),var(--madeira-elevado) 55%,#241610);border:1px solid var(--ouro-filete);border-left:3px solid var(--ouro-filete);border-radius:var(--raio);box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25);overflow:hidden;color:var(--creme)}
@@ -2973,7 +2975,7 @@ body::-webkit-scrollbar-thumb{background:var(--ouro-filete);border-radius:5px}
 #catalogo.moab-not-requested{display:none}
 body.moabHomeState #catalogo,body.moabHomeState #ouvir{display:none}
 body.moabHomeState #cards,body.moabHomeState #listeningList{display:none}
-#moabHomeSearch.moabHomeHidden,#moabHomeResults.moabHomeHidden,#moabHomeDashboard.moabHomeHidden,#moabHomeHighlights.moabHomeHidden,#moabPrimaryNav.moabHomeHidden,#moabPublicAccessNote.moabHomeHidden,#appCreditsFooter.moabHomeHidden{display:none}
+#moabHomeSearch.moabHomeHidden,#moabHomeResults.moabHomeHidden,#moabHomeDashboard.moabHomeHidden,#moabHomeHighlights.moabHomeHidden,#moabPrimaryNav.moabHomeHidden,#appCreditsFooter.moabHomeHidden{display:none}
 .printArea{display:none}
 
 /* ---------- 17. Responsivo (só layout) ---------- */
@@ -3044,7 +3046,6 @@ body.moabHomeState #cards,body.moabHomeState #listeningList{display:none}
    Regras de contenção da V16.4 (modais no celular, nota pública,
    respiro inferior) — preservadas ao apagar o bloco v16-4-mobile-fixes. */
 body{overflow-x:hidden}
-.moabPublicAccessNote span,.moabPublicAccessNote b{flex:0 0 auto}
 .modal .sheet{min-width:0;overflow-x:hidden}
 .modal .sheet>div:first-child{flex-wrap:wrap}
 #modalTitle{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
