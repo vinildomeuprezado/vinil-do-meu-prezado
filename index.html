@@ -1360,7 +1360,7 @@ body{background:radial-gradient(circle at 76% 10%,#3b2417 0,transparent 28%),lin
     if(!$x('moabHomeDashboard')){
       const search=$x('moabHomeSearch');
       if(search) search.insertAdjacentHTML('afterend',`<section id="moabHomeDashboard" aria-label="Atalhos do acervo">
-        <button class="moabDashCard blue" onclick="moabShowAll()"><span class="ico">▤</span><b>Todos os discos</b><small>Veja todo o acervo na ordem da prateleira · #001–#685</small></button>
+        <button class="moabDashCard blue" onclick="moabShowAll()"><span class="ico">▤</span><b>Todos os discos</b><small id="moabAllRange">Veja todo o acervo na ordem da prateleira · #001–#685</small></button>
         <button class="moabDashCard green" onclick="document.getElementById('moabHomeQuery')?.focus();document.getElementById('moabHomeQuery')?.scrollIntoView({behavior:'smooth',block:'center'})"><span class="ico">⌕</span><b>Buscar</b><small>Artista, título, ano, gênero, gravadora ou catálogo</small></button>
         <button class="moabDashCard red" onclick="moabSwitch('ouvir')"><span class="ico">♫</span><b>Ouvir e descobrir</b><small>Sugestões, datas especiais e histórico de audição</small></button>
         <button class="moabDashCard brown" onclick="moabSwitch('prateleiras')"><span class="ico">▥</span><b>Minha prateleira</b><small>Visualize e organize fisicamente a coleção</small></button>
@@ -2840,6 +2840,67 @@ body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn{color:#0
   }
   function ready(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn);}
   ready(function(){charmeHome();setTimeout(charmeHome,400);setTimeout(charmeHome,900);});
+})();
+</script>
+<script id="moab-contagem-v1-js">
+/* V16.17 — Contagem dinâmica do acervo.
+   O herói "NNN discos" e o intervalo do cartão "Todos os discos" passam a ser
+   calculados a partir dos registros carregados (records.length e maior id),
+   para que um #686 (foto-ID) ou um formato menor novo atualize a tela inicial
+   sozinho, sem edição de texto. Nenhum dado é alterado; só a origem do número
+   exibido (de texto fixo para cálculo). A ordem #001–#685 e a sequência física
+   continuam intactas. */
+(function(){
+  function pad3(n){return String(n).padStart(3,'0');}
+  function counts(){
+    var a=null;
+    try{ if(typeof records!=='undefined'&&Array.isArray(records)) a=records; }catch(e){}
+    if(!a||!a.length){
+      try{ if(Array.isArray(window.moabRecords)) a=window.moabRecords; }catch(e){}
+    }
+    if(!a||!a.length) return null;
+    var max=0;
+    for(var i=0;i<a.length;i++){var id=Number(a[i]&&a[i].id)||0; if(id>max) max=id;}
+    return {total:a.length, last:max};
+  }
+  window.moabRefreshCounts=function(){
+    var c=counts(); if(!c) return false;
+    try{
+      var p=document.querySelector('.heroCopy p');
+      if(p) p.innerHTML='<span class="heroCount"><span class="heroNum">'+c.total+'</span> discos</span><span class="heroTagline">Escolha o vinil certo para o momento.</span>';
+      var ht=document.getElementById('heroTotal'); if(ht) ht.textContent=c.total;
+      var t=document.getElementById('total'); if(t) t.textContent=c.total;
+      var range=document.getElementById('moabAllRange');
+      if(range) range.textContent='Veja todo o acervo na ordem da prateleira · #001–#'+pad3(c.last);
+      var eb=document.querySelector('.moabSearchEyebrow'); if(eb) eb.textContent='Seu acervo · '+c.total+' posições';
+      var hm=document.querySelectorAll('.heroMetrics span b');
+      if(hm.length>0) hm[0].textContent=c.total;
+      if(hm.length>1) hm[1].textContent='001–'+pad3(c.last);
+      var sub=document.querySelector('.mainHeader .brandCopy .sub'); if(sub) sub.textContent='Acervo pessoal';
+    }catch(e){}
+    return true;
+  };
+  /* Reaplica depois que o cartão "Todos os discos" é inserido (DOMContentLoaded)
+     e depois dos rewrites do herói da V16.14 (250ms) e da V16.15 (400/900ms),
+     sem tocar em nenhum deles — a saída é a mesma, só a origem do número muda. */
+  function ready(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn);}
+  ready(function(){
+    window.moabRefreshCounts();
+    setTimeout(window.moabRefreshCounts,250);
+    setTimeout(window.moabRefreshCounts,400);
+    setTimeout(window.moabRefreshCounts,900);
+    setTimeout(window.moabRefreshCounts,1500);
+  });
+  /* Quando um disco é adicionado (foto-ID, formato menor, importação ou
+     sincronização), o app chama updateStats(); o embrulho abaixo propaga a
+     contagem nova para o herói e para o cartão sem recarregar a página. */
+  try{
+    if(typeof window.updateStats==='function' && !window.updateStats.__moabContagemV1){
+      var _up=window.updateStats;
+      var w=function(){var r=_up.apply(this,arguments); try{window.moabRefreshCounts();}catch(e){} return r;};
+      w.__moabContagemV1=true; window.updateStats=w;
+    }
+  }catch(e){}
 })();
 </script>
 <script id="moab-imersao-v1-js">
