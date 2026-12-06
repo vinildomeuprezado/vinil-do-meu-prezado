@@ -1,86 +1,61 @@
 <!doctype html>
 <html lang="pt-BR" class="moab-loading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b0d0f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Vinil do Meu Prezado"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/logo-gramofone.png" type="image/png"><link rel="apple-touch-icon" href="./icons/icon-192.png"><title>Vinil do Meu Prezado</title>
 <style id="moab-boot-gate">
-html.moab-loading body{visibility:visible!important}html.moab-loading{background:#061018}:root{--bg:#071018;--panel:#0e1a24;--panel2:#132331;--line:#284050;--text:#f4f7f9;--muted:#9db0bc;--accent:#d7b56d;--ok:#69c89b;--warn:#e0b66a;--danger:#e87983}*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#061018,#0a151e 55%,#061018);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1450px;margin:auto;padding:16px 14px 70px}header{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-bottom:14px}.brand{display:flex;align-items:center;gap:12px}.logo{width:58px;height:48px;position:relative;flex:0 0 58px;border:1px solid #4b3b27;border-radius:11px 11px 8px 8px;background:linear-gradient(145deg,#6d4b2b,#3b2818 45%,#1a130d);box-shadow:inset 0 2px 2px #c59a5a66,inset 0 -5px 8px #0009,0 4px 9px #0008;overflow:hidden}.logo span{position:absolute;left:8px;bottom:7px;width:27px;height:27px;border-radius:50%;background:repeating-radial-gradient(circle,#090909 0 2px,#242424 2.4px 3.2px,#080808 3.6px 5px);border:2px solid #8b6a3d;box-shadow:inset 0 2px 4px #fff2,0 2px 3px #0009}.logo span:after{content:'';position:absolute;inset:9px;border-radius:50%;background:radial-gradient(circle,#d6a85a 0 28%,#8b5a2d 30% 65%,#3a2415 67%);box-shadow:0 0 0 1px #1a1008}.logo:before{content:'';position:absolute;left:31px;bottom:17px;width:20px;height:4px;border-radius:4px;background:linear-gradient(90deg,#b98b4d,#e0bd7b,#6b4928);transform:rotate(-28deg);transform-origin:left center;box-shadow:0 2px 2px #0009}.logo:after{content:'';position:absolute;right:5px;top:5px;width:15px;height:20px;border-radius:9px 9px 3px 3px;background:linear-gradient(135deg,#d9b06b,#754d28 58%,#26170d);box-shadow:inset 2px 2px 3px #fff3,0 2px 3px #0008}h1{font-size:20px;margin:0}.sub{color:var(--muted);font-size:12px;margin-top:3px}.actions{display:flex;gap:7px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 11px;border-radius:9px}.btn.primary{background:var(--accent);color:#17130a;border-color:var(--accent);font-weight:800}.tabs{display:none !important;gap:6px;overflow:auto;margin-bottom:12px}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:9px;white-space:nowrap}.tab.active{color:var(--text);background:#1b2b39;border-color:#496176}.panel{background:rgba(14,26,36,.96);border:1px solid var(--line);border-radius:15px;padding:13px;margin-bottom:12px}.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-bottom:12px}.stat{padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:11px}.stat b{font-size:21px;display:block}.stat span{color:var(--muted);font-size:11px}.filters{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr 1fr;gap:7px}.field label{display:block;color:var(--muted);font-size:10px;margin:0 0 4px 2px}.field input,.field select,.field textarea{width:100%;background:#08121a;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px;outline:none}.field textarea{min-height:120px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#668098}.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}.chip{border:1px solid var(--line);background:#0a151e;color:var(--muted);padding:5px 8px;border-radius:999px;font-size:10px}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;display:flex;flex-direction:column;min-width:0}.cover{height:230px;background:#071017;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover;display:block}.cover[tabindex]{cursor:pointer}.cover[tabindex]:focus{outline:3px solid var(--accent);outline-offset:-3px}.disc{width:145px;height:145px;border-radius:50%;background:radial-gradient(circle,#161616 0 8%,#454545 8.5% 9%,#090909 9.5% 18%,#292929 18.5% 19%,#080808 19.5% 35%,#292929 35.5% 36%,#080808 36.5% 100%);border:1px solid #3a3a3a}.num{position:absolute;top:7px;left:7px;background:#05090dcc;border:1px solid #40505e;padding:4px 7px;border-radius:7px;font-size:10px}.status{position:absolute;top:7px;right:7px;padding:4px 6px;border-radius:7px;font-size:9px;background:#163025;color:#a9ebc8;border:1px solid #295b45}.status.pending{background:#332816;color:#eacb87;border-color:#625026}.coverState{position:absolute;bottom:6px;left:6px;right:6px;background:#05090dcc;border:1px solid #324452;padding:4px 6px;border-radius:6px;font-size:9px;color:#b8c6cf;text-align:center}.body{padding:10px}.artist{font-weight:800;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.title{margin-top:3px;line-height:1.25;font-size:12px}.meta{display:flex;gap:4px;flex-wrap:wrap;margin-top:7px}.meta span{font-size:9px;color:var(--muted);border:1px solid var(--line);padding:3px 5px;border-radius:5px}.notes{font-size:10px;color:var(--muted);margin-top:7px;line-height:1.3}.repeat{font-size:9px;color:#d8b36a;background:#19150d;border:1px solid #4f4224;border-radius:7px;padding:5px;margin-top:7px;line-height:1.3}.shelf{font-size:9px;color:#a8d8ff;background:#0d1d2a;border:1px solid #29485e;border-radius:7px;padding:5px;margin-top:6px}.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:8px}.small{padding:6px 7px;border-radius:7px;border:1px solid var(--line);background:#0a151e;color:var(--text);font-size:10px}.empty{padding:30px;text-align:center;color:var(--muted);grid-column:1/-1}.two{display:grid;grid-template-columns:1.15fr .85fr;gap:10px}.rec{padding:10px;background:#0b1620;border:1px solid var(--line);border-radius:10px;margin-top:7px}.rec b{font-size:12px}.rec small{display:block;color:var(--muted);margin-top:3px}.modal{position:fixed;inset:0;background:#000c;display:none;align-items:flex-end;justify-content:center;z-index:1000;padding:10px}.modal.show{display:flex}.sheet{width:min(1000px,100%);max-height:92vh;overflow:auto;background:#0d1822;border:1px solid var(--line);border-radius:18px 18px 0 0;padding:15px}.sheet h2{margin:0 0 10px;font-size:18px}.coverModal{display:grid;grid-template-columns:240px 1fr;gap:14px}.coverModal img{width:240px;height:240px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#071017}.table{width:100%;border-collapse:collapse;font-size:11px}.table th,.table td{border-bottom:1px solid var(--line);padding:7px;text-align:left;vertical-align:top}.table th{color:var(--muted);font-weight:600}.footer{color:var(--muted);font-size:10px;text-align:center;margin-top:15px;line-height:1.5}.searchInfo{padding:8px;background:#0a151e;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:11px}.candidate{display:grid;grid-template-columns:80px 1fr auto;gap:8px;align-items:center;padding:7px;border:1px solid var(--line);border-radius:8px;margin-top:6px;background:#0a151e}.candidate img{width:80px;height:80px;object-fit:cover;border-radius:5px}.candidate b{font-size:11px}.candidate small{display:block;color:var(--muted);font-size:9px;margin-top:2px}.shelfGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.shelfBox{border:1px solid var(--line);background:#0b1620;border-radius:10px;padding:10px}.shelfBox h3{margin:0 0 7px;font-size:13px}.shelfItem{font-size:10px;padding:5px 0;border-top:1px solid #1d303c}@media(max-width:1150px){.grid{grid-template-columns:repeat(4,1fr)}.filters{grid-template-columns:2fr 1fr 1fr 1fr}.stats{grid-template-columns:repeat(3,1fr)}}@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}.shelfGrid{grid-template-columns:1fr 1fr}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.app{padding:10px 8px 60px}header{align-items:flex-start}.grid{grid-template-columns:repeat(2,1fr)}.cover{height:185px}.stats{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr}.filters .wide{grid-column:span 2}.coverModal{grid-template-columns:1fr}.coverModal img{width:190px;height:190px}.shelfGrid{grid-template-columns:1fr}}
+html.moab-loading body{visibility:visible!important}html.moab-loading{background:#061018}:root{--bg:#071018;--panel:#0e1a24;--panel2:#132331;--line:#284050;--text:#f4f7f9;--muted:#9db0bc;--accent:#d7b56d;--ok:#69c89b;--warn:#e0b66a;--danger:#e87983}*{box-sizing:border-box}body{margin:0; color:var(--text); font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1450px;margin:auto;padding:16px 14px 70px}header{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-bottom:14px}h1{font-size:20px;margin:0}.actions{display:flex;gap:7px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 11px;border-radius:9px}.btn.primary{background:var(--accent);color:#17130a;border-color:var(--accent);font-weight:800}.tabs{display:none !important;gap:6px;overflow:auto;margin-bottom:12px}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:9px;white-space:nowrap}.tab.active{color:var(--text);background:#1b2b39;border-color:#496176}.panel{background:rgba(14,26,36,.96);border:1px solid var(--line);border-radius:15px;padding:13px;margin-bottom:12px}.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-bottom:12px}.stat{padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:11px}.stat b{font-size:21px;display:block}.stat span{color:var(--muted);font-size:11px}.filters{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr 1fr;gap:7px}.field label{display:block;color:var(--muted);font-size:10px;margin:0 0 4px 2px}.field input,.field select,.field textarea{width:100%;background:#08121a;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px;outline:none}.field textarea{min-height:120px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#668098}.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}.chip{border:1px solid var(--line);background:#0a151e;color:var(--muted);padding:5px 8px;border-radius:999px;font-size:10px}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;display:flex;flex-direction:column;min-width:0}.cover{height:230px;background:#071017;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover;display:block}.cover[tabindex]{cursor:pointer}.cover[tabindex]:focus{outline:3px solid var(--accent);outline-offset:-3px}.disc{width:145px;height:145px;border-radius:50%;background:radial-gradient(circle,#161616 0 8%,#454545 8.5% 9%,#090909 9.5% 18%,#292929 18.5% 19%,#080808 19.5% 35%,#292929 35.5% 36%,#080808 36.5% 100%);border:1px solid #3a3a3a}.num{position:absolute;top:7px;left:7px;background:#05090dcc;border:1px solid #40505e;padding:4px 7px;border-radius:7px;font-size:10px}.status{position:absolute;top:7px;right:7px;padding:4px 6px;border-radius:7px;font-size:9px;background:#163025;color:#a9ebc8;border:1px solid #295b45}.status.pending{background:#332816;color:#eacb87;border-color:#625026}.coverState{position:absolute;bottom:6px;left:6px;right:6px;background:#05090dcc;border:1px solid #324452;padding:4px 6px;border-radius:6px;font-size:9px;color:#b8c6cf;text-align:center}.body{padding:10px}.artist{font-weight:800;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.title{margin-top:3px;line-height:1.25;font-size:12px}.meta{display:flex;gap:4px;flex-wrap:wrap;margin-top:7px}.meta span{font-size:9px;color:var(--muted);border:1px solid var(--line);padding:3px 5px;border-radius:5px}.notes{font-size:10px;color:var(--muted);margin-top:7px;line-height:1.3}.repeat{font-size:9px;color:#d8b36a;background:#19150d;border:1px solid #4f4224;border-radius:7px;padding:5px;margin-top:7px;line-height:1.3}.shelf{font-size:9px;color:#a8d8ff;background:#0d1d2a;border:1px solid #29485e;border-radius:7px;padding:5px;margin-top:6px}.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:8px}.small{padding:6px 7px;border-radius:7px;border:1px solid var(--line);background:#0a151e;color:var(--text);font-size:10px}.empty{padding:30px;text-align:center;color:var(--muted);grid-column:1/-1}.two{display:grid;grid-template-columns:1.15fr .85fr;gap:10px}.rec{padding:10px;background:#0b1620;border:1px solid var(--line);border-radius:10px;margin-top:7px}.rec b{font-size:12px}.rec small{display:block;color:var(--muted);margin-top:3px}.modal{position:fixed;inset:0;background:#000c;display:none;align-items:flex-end;justify-content:center;z-index:1000;padding:10px}.modal.show{display:flex}.sheet{width:min(1000px,100%);max-height:92vh;overflow:auto;background:#0d1822;border:1px solid var(--line);border-radius:18px 18px 0 0;padding:15px}.sheet h2{margin:0 0 10px;font-size:18px}.coverModal{display:grid;grid-template-columns:240px 1fr;gap:14px}.coverModal img{width:240px;height:240px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#071017}.table{width:100%;border-collapse:collapse;font-size:11px}.table th,.table td{border-bottom:1px solid var(--line);padding:7px;text-align:left;vertical-align:top}.table th{color:var(--muted);font-weight:600}.footer{color:var(--muted);font-size:10px;text-align:center;margin-top:15px;line-height:1.5}.searchInfo{padding:8px;background:#0a151e;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:11px}.candidate{display:grid;grid-template-columns:80px 1fr auto;gap:8px;align-items:center;padding:7px;border:1px solid var(--line);border-radius:8px;margin-top:6px;background:#0a151e}.candidate img{width:80px;height:80px;object-fit:cover;border-radius:5px}.candidate b{font-size:11px}.candidate small{display:block;color:var(--muted);font-size:9px;margin-top:2px}.shelfGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.shelfBox{border:1px solid var(--line);background:#0b1620;border-radius:10px;padding:10px}.shelfBox h3{margin:0 0 7px;font-size:13px}.shelfItem{font-size:10px;padding:5px 0;border-top:1px solid #1d303c}@media(max-width:1150px){.grid{grid-template-columns:repeat(4,1fr)}.filters{grid-template-columns:2fr 1fr 1fr 1fr}.stats{grid-template-columns:repeat(3,1fr)}}@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}.shelfGrid{grid-template-columns:1fr 1fr}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.app{padding:10px 8px 60px}header{align-items:flex-start}.grid{grid-template-columns:repeat(2,1fr)}.cover{height:185px}.stats{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr}.filters .wide{grid-column:span 2}.coverModal{grid-template-columns:1fr}.coverModal img{width:190px;height:190px}.shelfGrid{grid-template-columns:1fr}}
 <style>.titleLink{cursor:pointer;text-decoration:underline;text-decoration-color:#516779;text-underline-offset:3px}.titleLink:hover{color:var(--accent)}.moodGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.moodBtn{border:1px solid var(--line);background:#0b1620;color:var(--text);padding:12px;border-radius:10px;font-weight:700}.moodBtn:hover{border-color:#668098}.listenFilters{grid-template-columns:repeat(4,1fr)}.listenCard{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden}.listenCard .miniCover{height:180px;background:#071017}.listenCard img{width:100%;height:100%;object-fit:cover}.listenBody{padding:10px}.listenState{font-size:10px;padding:4px 6px;border-radius:6px;border:1px solid var(--line);display:inline-block;margin-top:6px}.stateYes{color:#a9ebc8;background:#163025}.stateNo{color:#eacb87;background:#332816}.detailGrid{display:grid;grid-template-columns:260px 1fr;gap:16px}.detailCover{width:260px;height:260px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#071017}.infoTable{display:grid;grid-template-columns:150px 1fr;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}.infoTable div{padding:8px;border-bottom:1px solid var(--line);font-size:11px}.infoTable div:nth-child(odd){color:var(--muted);background:#0a151e}.infoTable div:nth-child(even){background:#0b1620}.aiBox{white-space:pre-wrap;max-height:330px;overflow:auto}@media(max-width:700px){.moodGrid{grid-template-columns:repeat(2,1fr)}.listenFilters{grid-template-columns:1fr 1fr}.detailGrid{grid-template-columns:1fr}.detailCover{width:200px;height:200px}}
 
 <style id="access-print-css">
 :root{--fontScale:1}body{font-size:calc(16px * var(--fontScale))}.accessBar{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}.accessBar .btn{min-height:42px}.accessBtn{font-weight:800}.accessNote{font-size:12px;color:var(--muted);align-self:center}.titleLink{font-size:calc(12px * var(--fontScale));font-weight:800}.artist{font-size:calc(13px * var(--fontScale))}.meta span,.notes,.repeat,.shelf,.small{font-size:calc(10px * var(--fontScale))}.btn,.tab,.field input,.field select,.field textarea{font-size:calc(14px * var(--fontScale));min-height:42px}.stat b{font-size:calc(21px * var(--fontScale))}.stat span,.field label{font-size:calc(11px * var(--fontScale))}.cover{height:240px}.printArea{display:none}
-@page{size:A4 portrait;margin:5mm}@media print{html,body{width:210mm;background:#fff!important;color:#111!important;font-family:Arial,sans-serif}body{margin:0!important}.app>header,.app>.tabs,.app>.view,.footer,.modal,.noPrint{display:none!important}.printArea{display:block!important;color:#111;padding:0!important;margin:0!important;width:100%!important}.printPage{width:200mm;height:287mm;box-sizing:border-box;break-after:page;page-break-after:always;overflow:hidden}.printPage:last-child{break-after:auto;page-break-after:auto}.printHeader{display:flex;justify-content:space-between;align-items:end;border-bottom:.35mm solid #222;padding:0 0 2mm;margin:0 0 3mm}.printHeader h1{font-size:14pt;margin:0;line-height:1.1}.printHeader p{font-size:7.5pt;margin:1mm 0 0}.printGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4mm;height:270mm}.printCard{border:.35mm solid #888;border-radius:1mm;padding:2.8mm;box-sizing:border-box;break-inside:avoid-page;page-break-inside:avoid;min-height:0;overflow:hidden;display:flex;flex-direction:column;background:#fff}.printCard img{width:100%;height:62mm;object-fit:contain;background:#f5f5f5;display:block;margin-bottom:2mm}.printCard .pcNum{font-weight:800;font-size:10.5pt;line-height:1.15}.printCard .pcArtist{font-weight:800;font-size:11pt;line-height:1.15;margin-top:.8mm}.printCard .pcTitle{font-size:10.5pt;line-height:1.18;margin:1.2mm 0}.printCard .pcMeta{font-size:9pt;line-height:1.28}.printCard .pcExtra{font-size:8.6pt;line-height:1.25;margin-top:1.2mm}.printCard .pcShelf{font-size:9pt;font-weight:700;margin-top:auto;padding-top:1.2mm;border-top:.25mm solid #bbb}.printCard .pcNotes{font-size:8.5pt;line-height:1.25;margin-top:1.2mm;max-height:14mm;overflow:hidden}.printSingle{max-width:180mm;margin:auto}.printSingle .singleCover{width:100%;max-height:140mm;object-fit:contain;display:block;margin:0 auto 6mm}.printSingle .singleTitle{font-size:20pt;font-weight:800}.printSingle .singleArtist{font-size:14pt;font-weight:700;margin:2mm 0 5mm}.printInfo{display:grid;grid-template-columns:42mm 1fr;border:1px solid #999}.printInfo div{padding:2.5mm;border-bottom:1px solid #ccc;font-size:10pt}.printInfo div:nth-child(odd){font-weight:700;background:#eee}.printInfo div:nth-child(even){background:#fff}.printA4{width:100%}}
+@page{size:A4 portrait;margin:5mm}@media print{html,body{width:210mm; color:#111!important; font-family:Arial,sans-serif;}body{margin:0!important}.app>header,.app>.tabs,.app>.view,.footer,.modal,.noPrint{display:none!important}.printArea{display:block!important;color:#111;padding:0!important;margin:0!important;width:100%!important}.printPage{width:200mm;height:287mm;box-sizing:border-box;break-after:page;page-break-after:always;overflow:hidden}.printPage:last-child{break-after:auto;page-break-after:auto}.printHeader{display:flex;justify-content:space-between;align-items:end;border-bottom:.35mm solid #222;padding:0 0 2mm;margin:0 0 3mm}.printHeader h1{font-size:14pt;margin:0;line-height:1.1}.printHeader p{font-size:7.5pt;margin:1mm 0 0}.printGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4mm;height:270mm}.printCard{border:.35mm solid #888;border-radius:1mm;padding:2.8mm;box-sizing:border-box;break-inside:avoid-page;page-break-inside:avoid;min-height:0;overflow:hidden;display:flex;flex-direction:column;background:#fff}.printCard img{width:100%;height:62mm;object-fit:contain;background:#f5f5f5;display:block;margin-bottom:2mm}.printCard .pcNum{font-weight:800;font-size:10.5pt;line-height:1.15}.printCard .pcArtist{font-weight:800;font-size:11pt;line-height:1.15;margin-top:.8mm}.printCard .pcTitle{font-size:10.5pt;line-height:1.18;margin:1.2mm 0}.printCard .pcMeta{font-size:9pt;line-height:1.28}.printCard .pcExtra{font-size:8.6pt;line-height:1.25;margin-top:1.2mm}.printCard .pcShelf{font-size:9pt;font-weight:700;margin-top:auto;padding-top:1.2mm;border-top:.25mm solid #bbb}.printCard .pcNotes{font-size:8.5pt;line-height:1.25;margin-top:1.2mm;max-height:14mm;overflow:hidden}.printSingle{max-width:180mm;margin:auto}.printSingle .singleCover{width:100%;max-height:140mm;object-fit:contain;display:block;margin:0 auto 6mm}.printSingle .singleTitle{font-size:20pt;font-weight:800}.printSingle .singleArtist{font-size:14pt;font-weight:700;margin:2mm 0 5mm}.printInfo{display:grid;grid-template-columns:42mm 1fr;border:1px solid #999}.printInfo div{padding:2.5mm;border-bottom:1px solid #ccc;font-size:10pt}.printInfo div:nth-child(odd){font-weight:700;background:#eee}.printInfo div:nth-child(even){background:#fff}.printA4{width:100%}}
 @media(max-width:700px){.accessBar{position:sticky;top:0;z-index:20;background:#071018;padding:6px 0}.accessNote{width:100%}}
 <style>.cover[tabindex],.miniCover[tabindex]{cursor:pointer}.cover[tabindex]:focus,.miniCover[tabindex]:focus{outline:3px solid var(--accent);outline-offset:-3px}.offlineBadge{display:inline-block;margin-left:6px;padding:3px 6px;border-radius:6px;border:1px solid var(--line);font-size:9px}.photoTools{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.photoBtn{cursor:pointer}.photoBtn input{display:none}
-</style></style><style>.highContrast{--bg:#000;--panel:#000;--panel2:#111;--line:#fff;--text:#fff;--muted:#eee;--accent:#ffeb3b}.highContrast .btn.primary{color:#000}.highContrast .tab,.highContrast .panel,.highContrast .card{border-width:2px}.statusDot{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid rgba(255,255,255,.7);box-shadow:0 0 0 2px rgba(0,0,0,.25);vertical-align:-2px;margin-right:4px}.statusDot.green{background:#31d17b}.statusDot.yellow{background:#ffd34d}.statusDot.red{background:#ef4b55}.statusDot.black{background:#050505}.statusLegend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:11px;color:var(--muted)}.statusLegend span{white-space:nowrap}.pendingGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.pendingCard{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:9px;display:flex;gap:9px;align-items:center}.pendingThumb{width:74px;height:74px;flex:0 0 74px;border-radius:8px;overflow:hidden;background:#071017;display:flex;align-items:center;justify-content:center}.pendingThumb img{width:100%;height:100%;object-fit:cover}.pendingThumb .disc{width:54px;height:54px}.pendingInfo{min-width:0}.pendingInfo b{font-size:11px}.pendingInfo .pTitle{font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pendingWhy{font-size:9px;color:var(--muted);line-height:1.35;margin-top:4px}.pendingActions{display:flex;gap:5px;margin-top:6px}.pendingActions .small{padding:5px 6px}@media(max-width:900px){.pendingGrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.pendingGrid{grid-template-columns:1fr}}
+</style></style><style>
+.highContrast{--bg:#000;--panel:#000;--panel2:#111;--line:#fff;--text:#fff;--muted:#eee;--accent:#ffeb3b}.highContrast .btn.primary{color:#000}.highContrast .tab,.highContrast .panel,.highContrast .card{border-width:2px}.statusDot{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid rgba(255,255,255,.7);box-shadow:0 0 0 2px rgba(0,0,0,.25);vertical-align:-2px;margin-right:4px}.statusDot.green{background:#31d17b}.statusDot.yellow{background:#ffd34d}.statusDot.red{background:#ef4b55}.statusDot.black{background:#050505}.statusLegend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:11px;color:var(--muted)}.statusLegend span{white-space:nowrap}.pendingGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.pendingCard{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:9px;display:flex;gap:9px;align-items:center}.pendingThumb{width:74px;height:74px;flex:0 0 74px;border-radius:8px;overflow:hidden;background:#071017;display:flex;align-items:center;justify-content:center}.pendingThumb img{width:100%;height:100%;object-fit:cover}.pendingThumb .disc{width:54px;height:54px}.pendingInfo{min-width:0}.pendingInfo b{font-size:11px}.pendingInfo .pTitle{font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pendingWhy{font-size:9px;color:var(--muted);line-height:1.35;margin-top:4px}.pendingActions{display:flex;gap:5px;margin-top:6px}.pendingActions .small{padding:5px 6px}@media(max-width:900px){.pendingGrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.pendingGrid{grid-template-columns:1fr}}
 </style><style id="moab-critico-v1">
-/* V16.24 — estilo crítico anti-flash: pinta a primeira tela escura (mogno) e
-   o pergaminho quente já na primeira pintura, antes dos blocos tardios
-   carregarem. Mesmos valores dos blocos finais; só antecipa a pintura. */
-@media screen{
-html{background:#2B1B12!important}
-body{background:linear-gradient(180deg,#E7D2A4,#DCC491 55%,#E7D2A4)!important}
-.moabInstallHint,#moabHomeSearch .moabSearchCard,#moabHomeDashboard .moabDashCard,.moabDashCard,#moabHomeRail{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;color:#F4EFE6!important}
-.mainHeader,.heroVinyl{background:linear-gradient(180deg,#E2C896,#D3B87E)!important}
-}
-</style><style id="photo-assistant-css">.photoAssistantGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.photoAssistantCard{background:#0b1620;border:1px solid var(--line);border-radius:12px;padding:10px}.photoAssistantCard.priority{border-color:#8b4b54}.photoAssistantTop{display:flex;justify-content:space-between;gap:8px;align-items:center}.photoAssistantTop b{font-size:12px}.photoNeed{display:flex;align-items:center;gap:7px;margin-top:8px;padding:7px;border:1px solid var(--line);border-radius:8px;background:#08131c}.photoNeed.done{border-color:#295b45;background:#10271d}.photoNeed .thumb{width:48px;height:48px;border-radius:6px;background:#071017;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none}.photoNeed img{width:100%;height:100%;object-fit:cover}.photoNeed small{display:block;color:var(--muted);font-size:9px}.photoNeed strong{font-size:10px}.photoProgress{height:8px;background:#071017;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:7px}.photoProgress>i{display:block;height:100%;background:var(--ok)}.photoQueueBar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.photoBig{font-size:16px;font-weight:900}.photoAssistantActions{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}@media(max-width:900px){.photoAssistantGrid{grid-template-columns:1fr 1fr}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.photoAssistantGrid{grid-template-columns:1fr}} </style><style id="moab-brand-design-v1">
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
+</style><style id="photo-assistant-css">
+.photoAssistantGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.photoAssistantCard{background:#0b1620;border:1px solid var(--line);border-radius:12px;padding:10px}.photoAssistantCard.priority{border-color:#8b4b54}.photoAssistantTop{display:flex;justify-content:space-between;gap:8px;align-items:center}.photoAssistantTop b{font-size:12px}.photoNeed{display:flex;align-items:center;gap:7px;margin-top:8px;padding:7px;border:1px solid var(--line);border-radius:8px;background:#08131c}.photoNeed.done{border-color:#295b45;background:#10271d}.photoNeed .thumb{width:48px;height:48px;border-radius:6px;background:#071017;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none}.photoNeed img{width:100%;height:100%;object-fit:cover}.photoNeed small{display:block;color:var(--muted);font-size:9px}.photoNeed strong{font-size:10px}.photoProgress{height:8px;background:#071017;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:7px}.photoProgress>i{display:block;height:100%;background:var(--ok)}.photoQueueBar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.photoBig{font-size:16px;font-weight:900}.photoAssistantActions{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}@media(max-width:900px){.photoAssistantGrid{grid-template-columns:1fr 1fr}}@media(max-width:620px){.modal{padding:0}.modal .sheet{width:100%;max-height:88vh;border-radius:18px 18px 0 0;padding:13px 12px calc(16px + env(safe-area-inset-bottom))}.modal .actions{padding-bottom:6px}.photoAssistantGrid{grid-template-columns:1fr}}
+</style><style id="moab-brand-design-v1">
 :root{
  --bg:#0b0d0f;--panel:#121518;--panel2:#191d20;--line:#30363a;--text:#f4f0e8;--muted:#a9aaa6;
  --accent:#d6a85a;--accent2:#b86b45;--vinyl:#111315;--paper:#eee7d8;--green:#6f927d;
 }
-body{background:radial-gradient(circle at 18% -10%,rgba(184,107,69,.16),transparent 28%),radial-gradient(circle at 88% 0%,rgba(214,168,90,.11),transparent 25%),linear-gradient(180deg,#090b0c 0%,#101315 55%,#0a0c0d 100%);font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.005em}
+body{font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif; letter-spacing:.005em;}
 .app{max-width:1480px;padding:20px 18px 80px}
-.mainHeader{position:relative;overflow:hidden;min-height:92px;padding:18px 20px;border:1px solid #34393b;border-radius:20px;background:linear-gradient(115deg,rgba(22,25,27,.98),rgba(14,16,18,.94));box-shadow:0 14px 45px rgba(0,0,0,.28);margin-bottom:16px}
-.mainHeader:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;right:-75px;top:-120px;border:1px solid rgba(214,168,90,.18);box-shadow:0 0 0 18px rgba(214,168,90,.025),0 0 0 38px rgba(214,168,90,.018);pointer-events:none}
-.brand{gap:15px;position:relative;z-index:1}.brandCopy{min-width:0}.eyebrow{font-size:9px;letter-spacing:.18em;color:#c49b5d;font-weight:800;margin-bottom:3px}.mainHeader h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.05;letter-spacing:-.025em;color:#f7f1e6}.mainHeader .sub{font-size:11px;color:#aeb1ae;margin-top:6px;max-width:650px}
-.logo{width:58px;height:58px;min-width:58px;border-radius:50%;position:relative;border:1px solid #555a5c;background:repeating-radial-gradient(circle at center,#111315 0 4px,#25282a 4.6px 5.2px,#0c0e0f 5.8px 8px),#111315;box-shadow:0 7px 18px rgba(0,0,0,.38),inset 0 0 0 3px #0a0b0c}
-.logo:before{content:"";position:absolute;inset:18px;border-radius:50%;background:radial-gradient(circle,#d6a85a 0 18%,#b86b45 19% 37%,#151719 38% 100%);border:1px solid #6f604a}.logo span{position:absolute;width:6px;height:6px;border-radius:50%;background:#08090a;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2}
+
 .actions{position:relative;z-index:2}.btn{border-color:#3b4144;background:#1b2023;color:#eee8dc;border-radius:10px}.btn:hover{border-color:#8c7045;background:#22282b}.btn.primary{background:linear-gradient(135deg,#d9ad62,#bd7e4e);border-color:#d9ad62;color:#17120b}
 .tabs{gap:7px;margin-bottom:14px;padding:5px;border-radius:13px;background:rgba(14,16,18,.72);border:1px solid #282d30}.tab{border:0;background:transparent;color:#929793;border-radius:9px;padding:10px 14px;font-weight:700}.tab:hover{background:#1b2023;color:#eee8dc}.tab.active{background:linear-gradient(135deg,#2b2a26,#202326);color:#f5ead6;border:1px solid #6e5938;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
 .panel{background:rgba(18,21,24,.94);border-color:#303538;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12)}.stat{background:linear-gradient(145deg,#191d20,#131719);border-color:#30363a}.stat b{font-family:Georgia,"Times New Roman",serif;color:#f1d39a}.field input,.field select,.field textarea{background:#0d1012;border-color:#30363a}.field input:focus,.field select:focus,.field textarea:focus{border-color:#9a7846;box-shadow:0 0 0 2px rgba(214,168,90,.08)}
 .card,.listenCard{background:#15191b;border-color:#303538;border-radius:15px;box-shadow:0 8px 24px rgba(0,0,0,.16)}.card:hover,.listenCard:hover{transform:translateY(-2px);transition:.18s ease;border-color:#5d5344}.cover,.listenCard .miniCover{background:#090b0c}.num{background:#080a0bcc;border-color:#555b5e}.status{background:#173127;border-color:#3b6652}.status.pending{background:#342916;border-color:#67532c}.meta span{border-color:#343a3d}.titleLink:hover{color:#e0b76f}.chip{background:#111416;border-color:#30363a}.footer{color:#858b88}
-@media(max-width:700px){.mainHeader{padding:15px}.mainHeader h1{font-size:22px}.logo{width:50px;height:50px;min-width:50px}.eyebrow{font-size:8px}.mainHeader .sub{font-size:10px}.actions{width:100%;margin-top:9px}.actions .btn{flex:1}}
+@media(max-width:700px){.actions{width:100%;margin-top:9px}.actions .btn{flex:1}}
 </style>
 <style id="moab-premium-design">
 :root{--bg:#08090a;--panel:#111315;--panel2:#191b1d;--line:#35312a;--text:#f5f0e8;--muted:#aaa49a;--accent:#d7b56d;--accent2:#a85d3d;--paper:#eee5d5}
-body{background:radial-gradient(circle at 78% 4%,rgba(215,181,109,.09),transparent 24%),radial-gradient(circle at 12% 30%,rgba(168,93,61,.06),transparent 28%),linear-gradient(180deg,#070808,#0b0d0e 52%,#070808);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
 .app{max-width:1500px;padding:18px 18px 80px}
-.mainHeader{padding:8px 4px 16px;border-bottom:1px solid rgba(215,181,109,.16)}
-.logo{position:relative;width:58px;height:58px;flex:0 0 58px;background:repeating-radial-gradient(circle at center,#090a0a 0 3px,#202122 3.5px 4.2px,#090a0a 4.8px 8px);border:1px solid #5b554a;box-shadow:0 6px 20px #0008,inset 0 0 0 7px #0d0e0f,inset 0 0 0 8px #49443a}
-.logo:after{content:"";position:absolute;width:15px;height:15px;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,#f0d28b 0 28%,#a85d3d 30% 100%);box-shadow:0 0 0 2px #171717}
-.brandCopy .eyebrow{font-size:10px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:3px}
+
 h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,3vw,34px);letter-spacing:-.025em;color:#f7f1e8}
-.sub{font-size:13px;color:#aaa49a;max-width:680px;line-height:1.45}
-.heroVinyl{position:relative;overflow:hidden;display:grid;grid-template-columns:190px 1fr auto;gap:30px;align-items:center;margin:22px 0 18px;padding:30px 34px;border:1px solid rgba(215,181,109,.2);border-radius:24px;background:linear-gradient(115deg,#111315 0%,#17191a 52%,#0e1011 100%);box-shadow:0 20px 55px #0008,inset 0 1px #ffffff0b}
-.heroVinyl:before{content:"";position:absolute;inset:auto -80px -130px auto;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(215,181,109,.13),transparent 68%);pointer-events:none}
-.heroDisc{width:178px;height:178px;border-radius:50%;position:relative;background:repeating-radial-gradient(circle at 50% 50%,#080909 0 4px,#1b1c1d 4.6px 5.5px,#070808 6px 10px);box-shadow:0 18px 30px #000b,0 0 0 1px #38352f;animation:moabSpin 24s linear infinite}
-.heroLabel{position:absolute;width:74px;height:74px;left:52px;top:52px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#e1bc76,#9b603e 65%,#603a2b);color:#160f0a;box-shadow:0 0 0 3px #191919}
-.heroLabel span{font:800 12px Georgia,serif;letter-spacing:.12em}.heroLabel small{font-size:7px;letter-spacing:.2em;margin-top:2px}.heroHole{position:absolute;width:7px;height:7px;border-radius:50%;background:#111;left:85.5px;top:85.5px;box-shadow:0 0 0 1px #4c4437}
-.heroCopy{position:relative;z-index:1}.heroKicker{font-size:10px;letter-spacing:.2em;color:var(--accent);font-weight:800;margin-bottom:7px}.heroCopy h2{font:500 clamp(27px,4vw,46px)/1.05 Georgia,"Times New Roman",serif;margin:0 0 12px;color:#f5efe6}.heroCopy h2 em{color:#d7b56d;font-style:italic}.heroCopy p{max-width:720px;margin:0;color:#b5aea4;font-size:14px;line-height:1.6}.heroMetrics{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px;color:#88847c;font-size:11px;text-transform:uppercase;letter-spacing:.07em}.heroMetrics b{color:#eee5d5;font-size:12px;margin-right:4px}.heroBadge{position:relative;z-index:1;min-width:120px;text-align:center;padding:18px 14px;border:1px solid #65563d;border-radius:12px;background:#0b0c0d;box-shadow:inset 0 0 0 1px #ffffff06}.heroBadge span{display:block;color:#91856d;font-size:8px;letter-spacing:.2em}.heroBadge strong{display:block;font:700 24px Georgia,serif;color:#d7b56d;margin:5px 0}.heroBadge small{color:#77736b;font-size:8px;letter-spacing:.15em}
+
 .tabs{background:#0d0f10;border:1px solid #272522;box-shadow:0 8px 25px #0006}.tab{transition:.2s ease}.tab.active{color:#15110c;background:linear-gradient(135deg,#e0bf7a,#b88c51);box-shadow:0 3px 14px #0007}.panel,.stat{border-color:#302d28}.stat{background:linear-gradient(145deg,#141617,#0e1011);box-shadow:0 8px 25px #0004}.stat b{color:#e1bf79}.btn.primary{background:linear-gradient(135deg,#d9b76e,#a96b45);color:#17120d;border:0}.chip{border-color:#3b362d;background:#151515}.card{border-color:#332f29;background:linear-gradient(145deg,#151718,#101213)}
 @keyframes moabSpin{to{transform:rotate(360deg)}}
-@media(max-width:760px){.heroVinyl{grid-template-columns:100px 1fr;gap:18px;padding:22px}.heroDisc{width:96px;height:96px}.heroLabel{width:40px;height:40px;left:28px;top:28px}.heroLabel span{font-size:7px}.heroLabel small{font-size:5px}.heroHole{width:4px;height:4px;left:46px;top:46px}.heroBadge{display:none}.heroCopy h2{font-size:28px}.heroCopy p{font-size:12px}.heroMetrics{gap:10px;font-size:9px}.mainHeader{align-items:flex-start}.logo{width:50px;height:50px;flex-basis:50px}}
-@media(prefers-reduced-motion:reduce){.heroDisc{animation:none}}
 </style>
 
 <style id="moab-home-search-css">
 /* Home limpa: busca como porta de entrada do acervo */
 .tabs{display:none!important}
 #catalogo{display:none}
-.moabHomeSearch{max-width:980px;margin:28px auto 18px;padding:0 14px}
-.moabSearchCard{position:relative;overflow:hidden;border:1px solid rgba(205,171,99,.22);border-radius:24px;padding:28px;background:linear-gradient(135deg,rgba(20,22,21,.98),rgba(12,14,13,.98));box-shadow:0 18px 50px rgba(0,0,0,.24)}
-.moabSearchCard:before{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(205,171,99,.12);border-radius:50%;right:-70px;top:-90px;box-shadow:0 0 0 18px rgba(205,171,99,.025),0 0 0 38px rgba(205,171,99,.018)}
+
 .moabSearchEyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:11px;color:#d2b36d;font-weight:700;text-align:center}
-.moabSearchTitle{text-align:center;font-family:Georgia,serif;font-size:30px;line-height:1.1;margin:8px 0 6px;color:#f4efe5}
-.moabSearchSub{text-align:center;color:#aeb0aa;font-size:13px;margin:0 auto 18px;max-width:600px}
+
 .moabSearchRow{display:flex;gap:10px;align-items:center;max-width:760px;margin:0 auto}
 .moabSearchInput{flex:1;min-width:0;border:1px solid #3b3e3b;background:#111513;color:#f4efe5;border-radius:14px;padding:15px 17px;font-size:16px;outline:none}
 .moabSearchInput:focus{border-color:#cda763;box-shadow:0 0 0 3px rgba(205,167,99,.12)}
-.moabSearchBtn{border:1px solid rgba(205,167,99,.55);background:#cda763;color:#17130d;border-radius:14px;padding:14px 20px;font-weight:800;cursor:pointer;white-space:nowrap}
-.moabAllBtn{display:block;margin:13px auto 0;border:1px solid #3b3e3b;background:#1a1e1c;color:#eee8dc;border-radius:12px;padding:10px 24px;font-weight:700;cursor:pointer}
+
 .moabHomeResults{max-width:980px;margin:0 auto 30px;padding:0 14px}
-.moabResultsHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 0 10px}
-.moabResultsHead h3{margin:0;color:#f1ece2;font-size:18px}
+
 .moabResultHint{color:#9ea19b;font-size:12px}
 .moabSearchEmpty{border:1px dashed #3a3e3b;border-radius:16px;padding:24px;text-align:center;color:#9ea19b}
-@media(max-width:650px){.moabSearchRow{flex-direction:column}.moabSearchInput,.moabSearchBtn{width:100%;box-sizing:border-box}.moabSearchTitle{font-size:27px}.moabSearchCard{padding:22px 16px}}
+@media(max-width:650px){.moabSearchRow{flex-direction:column}.moabSearchInput{width:100%;box-sizing:border-box}}
 </style>
 <style id="moab-enter-last-css">
 #moabEnterBtn{
@@ -103,7 +78,6 @@ h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,3vw,34px);le
 </style>
 
 <style id="acervo-ficha-home-css">
-.moabDashCard.purple{background:linear-gradient(135deg,rgba(86,62,125,.72),rgba(34,24,56,.88));}
 .acervoInfoGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
 .acervoInfoBtn{min-height:78px;text-align:left;padding:14px!important;display:flex;flex-direction:column;gap:5px;font-size:16px!important}
 .acervoInfoBtn b{font-size:18px}.acervoInfoBtn small{font-size:14px;color:var(--muted);line-height:1.3}
@@ -118,105 +92,12 @@ h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,3vw,34px);le
 
 
 <style id="moab-final-layout-fix">
-/* V5 final: logo centralizado */
-.mainHeader .brand{
-  display:flex!important;
-  flex-direction:column!important;
-  align-items:center!important;
-  justify-content:center!important;
-  text-align:center!important;
-  width:100%!important;
-  gap:8px!important;
-}
-.mainHeader .logo.gramophoneLogo{
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  margin:0 auto!important;
-  width:88px!important;
-  height:72px!important;
-  flex:0 0 88px!important;
-}
-.mainHeader .logo.gramophoneLogo .gpLogoImage{
-  display:block!important;
-  width:100%!important;
-  height:100%!important;
-  object-fit:cover!important;
-  object-position:center!important;
-  margin:0!important;
-}
-.mainHeader .brandCopy{
-  width:100%!important;
-  max-width:760px!important;
-  text-align:center!important;
-}
-.moabSearchCard .moab-login-tab{
-  display:block!important;
-  width:100%!important;
-  margin:14px auto 0!important;
-  background:linear-gradient(135deg,#254b5b,#326b78)!important;
-  border:1px solid #6e9eaa!important;
-  color:#f5ead8!important;
-  border-radius:16px!important;
-  padding:15px 16px!important;
-  font-size:17px!important;
-  font-weight:800!important;
-  box-shadow:0 8px 22px #0005!important;
-}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 
 
 <style id="moab-v5-final-ui">
-/* Logo: centralização geométrica garantida */
-.mainHeader{
-  position:relative!important;
-  display:block!important;
-  text-align:center!important;
-}
-.mainHeader .brand{
-  position:relative!important;
-  display:block!important;
-  width:100%!important;
-  max-width:none!important;
-  min-height:110px!important;
-  padding-top:80px!important;
-  box-sizing:border-box!important;
-  text-align:center!important;
-}
-.mainHeader .logo.gramophoneLogo{
-  position:absolute!important;
-  top:0!important;
-  left:50%!important;
-  transform:translateX(-50%)!important;
-  width:88px!important;
-  height:72px!important;
-  margin:0!important;
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-}
-.mainHeader .logo.gramophoneLogo .gpLogoImage{
-  display:block!important;
-  width:88px!important;
-  height:72px!important;
-  margin:0!important;
-  object-fit:contain!important;
-  object-position:center!important;
-}
-.mainHeader .brandCopy{
-  width:100%!important;
-  max-width:none!important;
-  margin:0 auto!important;
-  text-align:center!important;
-}
-#moabHomeDashboard .moabDashCard.loginGold{
-  background:linear-gradient(135deg,#6d4a18 0%,#a86f2d 52%,#c39145 100%)!important;
-  border:1px solid rgba(238,205,137,.75)!important;
-  box-shadow:0 12px 30px rgba(104,65,20,.28)!important;
-}
-#moabHomeDashboard .moabDashCard.loginGold:hover{
-  filter:brightness(1.06);
-}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 
 
@@ -814,7 +695,9 @@ window.moabSuggestionEligible=function(r){
 
 })();
 </script>
-<style id="moab-identification-v3">.identifyHero{background:linear-gradient(135deg,#111820,#1b1712);border:1px solid #5c4a2d;border-radius:16px;padding:16px;margin-bottom:10px}.identifyHero h2{margin:0;color:#e8c47a}.identifyHero p{margin:5px 0 0;color:#b9b1a5;font-size:12px}.backupBar{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.researchBadge,.mediaBadge{display:inline-block;padding:3px 7px;border-radius:999px;font-size:9px}.researchBadge{background:#273a48;color:#dce7ee}.mediaBadge{background:#4a3620;color:#f1d19a}</style>
+<style id="moab-identification-v3">
+.identifyHero{background:linear-gradient(135deg,#111820,#1b1712);border:1px solid #5c4a2d;border-radius:16px;padding:16px;margin-bottom:10px}.identifyHero h2{margin:0;color:#e8c47a}.identifyHero p{margin:5px 0 0;color:#b9b1a5;font-size:12px}.backupBar{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.researchBadge,.mediaBadge{display:inline-block;padding:3px 7px;border-radius:999px;font-size:9px}.researchBadge{background:#273a48;color:#dce7ee}.mediaBadge{background:#4a3620;color:#f1d19a}
+</style>
 <script id="moab-identification-v3-script">
 (function(){
 function mediaCount(r){var x=norm([r.edition,r.notes,r.title,r.genre].join(' '));return (r.tracksC&&r.tracksC.length)||(r.tracksD&&r.tracksD.length)||/\b(2|dois|duplo|double)\s*(lp|discos|vinyl|records)?\b/.test(x)?2:1}
@@ -903,27 +786,9 @@ document.addEventListener('DOMContentLoaded',injectBackupUI);setTimeout(injectBa
 
 <style id="moab-ui-v4">
 /* === MOAB UI V4: experiência primeiro, gerenciamento na engrenagem === */
-.mainHeader{display:flex;justify-content:center;position:relative;padding:8px 0 2px}
-.mainHeader .brand{justify-content:center;text-align:center;flex-direction:column;gap:8px}
-.mainHeader .logo{width:62px;height:62px;margin:auto;box-shadow:0 8px 28px #0008}
-.mainHeader .brandCopy{max-width:760px}
-.mainHeader .eyebrow{letter-spacing:.24em;color:#d7b56d;font-size:11px;font-weight:800}
-.mainHeader h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(34px,6vw,58px);line-height:.98;margin:5px 0 8px;letter-spacing:-.025em}
-.mainHeader .sub{font-size:14px;line-height:1.5;max-width:600px;margin:auto;color:#aebdc6}
-.mainHeader>.actions{position:absolute;right:0;top:8px;display:none}
 .accessBar{display:none!important}
 .tabs{display:none!important}
-.heroVinyl{margin:10px auto 18px;max-width:1080px;grid-template-columns:260px minmax(0,1fr) 150px;align-items:center;padding:28px 34px;border-radius:24px;background:radial-gradient(circle at 22% 50%,#3b2d1c33,transparent 30%),linear-gradient(135deg,#10161b,#0b1116 55%,#15120d);border:1px solid #51472f;box-shadow:0 22px 60px #0007}
-.heroVinyl .heroDisc{width:205px;height:205px;margin:auto;box-shadow:0 15px 35px #0009}
-.heroVinyl .heroCopy{text-align:left;padding:0 14px}
-.heroVinyl .heroCopy h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(29px,4vw,48px);line-height:1.02;margin:8px 0 12px}
-.heroVinyl .heroCopy p{font-size:14px;line-height:1.65;max-width:650px;color:#b7c1c7}
-.heroMetrics{justify-content:flex-start}
-.heroBadge{justify-self:end}
-.moabPrimaryNav{display:flex;justify-content:center;gap:10px;margin:0 auto 16px;position:sticky;top:8px;z-index:20}
-.moabNavBtn{min-width:150px;border:1px solid #3b4a56;background:#101a23;color:#dfe6ea;border-radius:13px;padding:12px 18px;font-weight:800;box-shadow:0 8px 20px #0005}
-.moabNavBtn.primary{background:linear-gradient(135deg,#d7b56d,#b98550);color:#17120b;border-color:#d7b56d}
-.moabNavBtn.gear{min-width:auto;width:50px;padding:12px;font-size:20px}
+
 .moabManagerModal{position:fixed;inset:0;background:#000b;z-index:80;display:none;align-items:flex-end;justify-content:center;padding:0}
 .moabManagerModal.show{display:flex}
 .moabManagerSheet{width:min(900px,100%);max-height:90vh;overflow:auto;background:linear-gradient(180deg,#101a23,#0a1219);border:1px solid #3d4d58;border-bottom:0;border-radius:24px 24px 0 0;padding:20px;box-shadow:0 -20px 70px #000b}
@@ -939,7 +804,7 @@ document.addEventListener('DOMContentLoaded',injectBackupUI);setTimeout(injectBa
 .moabManagerSection{grid-column:1/-1;color:#d7b56d;letter-spacing:.14em;text-transform:uppercase;font-size:10px;font-weight:900;margin-top:5px}
 .moabUtility{display:flex;gap:8px;flex-wrap:wrap;padding-top:4px}
 .moabUtility .btn{min-height:42px}
-@media(max-width:700px){.mainHeader h1{font-size:38px}.heroVinyl{grid-template-columns:1fr;text-align:center;padding:24px 18px}.heroVinyl .heroCopy{text-align:center;padding:0}.heroMetrics{justify-content:center}.heroBadge{justify-self:center;margin-top:4px}.moabPrimaryNav{top:4px}.moabNavBtn{min-width:0;flex:1}.moabManagerGrid{grid-template-columns:1fr}.moabManagerSheet{padding:15px}.heroVinyl .heroDisc{width:175px;height:175px}}
+@media(max-width:700px){.moabManagerGrid{grid-template-columns:1fr}.moabManagerSheet{padding:15px}}
 </style>
 <script>
 (function(){
@@ -1108,7 +973,9 @@ document.addEventListener('DOMContentLoaded',injectBackupUI);setTimeout(injectBa
   });
 })();
 </script>
-<style id="moab-public-access-invariant">/* Basic public consultation is intentionally login-free. */</style>
+<style id="moab-public-access-invariant">
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
+</style>
 <script id="moab-public-access-invariant">
 (function(){
   window.moabPublicAccess=true;
@@ -1146,7 +1013,7 @@ document.addEventListener('DOMContentLoaded',injectBackupUI);setTimeout(injectBa
 
 
 <style id="moab-manager-navigation-fix">
-/* Correção: telas abertas pelo Gerenciamento não podem ficar atrás do modal. */
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 <script id="moab-manager-navigation-fix-js">
 (function(){
@@ -1254,100 +1121,26 @@ body.moabCatalogState #catalogo{display:block!important}
   hideCatalog();
 })();
 </script>
-<style id="moab-extreme-home-audit">body.moabHomeState #catalogo,body.moabHomeState #ouvir{display:none!important}body.moabHomeState #cards,body.moabHomeState #listeningList{display:none!important}</style><script id="moab-extreme-home-audit-js">(function(){function forceHome(){document.body.classList.add('moabHomeState');document.body.classList.remove('moabCatalogState');var c=document.getElementById('catalogo'),o=document.getElementById('ouvir');if(c)c.style.setProperty('display','none','important');if(o)o.style.setProperty('display','none','important')}document.addEventListener('DOMContentLoaded',function(){forceHome();setTimeout(forceHome,100);setTimeout(forceHome,500)});var old=window.moabGoHome;window.moabGoHome=function(){forceHome();var r=typeof old==='function'?old.apply(this,arguments):undefined;forceHome();return r}})();</script>
+<style id="moab-extreme-home-audit">
+body.moabHomeState #catalogo,body.moabHomeState #ouvir{display:none!important}body.moabHomeState #cards,body.moabHomeState #listeningList{display:none!important}
+</style><script id="moab-extreme-home-audit-js">(function(){function forceHome(){document.body.classList.add('moabHomeState');document.body.classList.remove('moabCatalogState');var c=document.getElementById('catalogo'),o=document.getElementById('ouvir');if(c)c.style.setProperty('display','none','important');if(o)o.style.setProperty('display','none','important')}document.addEventListener('DOMContentLoaded',function(){forceHome();setTimeout(forceHome,100);setTimeout(forceHome,500)});var old=window.moabGoHome;window.moabGoHome=function(){forceHome();var r=typeof old==='function'?old.apply(this,arguments):undefined;forceHome();return r}})();</script>
 <style id="moab-gramophone-logo-v2">
-/* Gramofone vintage 3D — identidade principal do aplicativo */
-.mainHeader .logo.gramophoneLogo{
-  width:86px;height:70px;flex:0 0 86px;position:relative;overflow:visible;border:0;border-radius:14px;
-  background:transparent;box-shadow:none;perspective:500px;
-}
-.gramophoneLogo .gpCabinet{position:absolute;left:3px;bottom:2px;width:80px;height:56px;border-radius:10px 10px 7px 7px;
-  background:linear-gradient(145deg,#8b6035 0%,#56371f 34%,#2b1a10 70%,#160d08 100%);
-  border:1px solid #b2844d;box-shadow:inset 0 2px 3px #f3d08a55,inset 0 -8px 13px #000b,0 10px 17px #000b;
-  transform:rotateX(4deg);
-}
-.gramophoneLogo .gpCabinet:before{content:"";position:absolute;left:8px;right:8px;bottom:7px;height:5px;border-radius:50%;background:#c79a5a33;box-shadow:0 1px 0 #e1bd7b55}
-.gramophoneLogo .gpPlatter{position:absolute;left:8px;bottom:12px;width:39px;height:39px;border-radius:50%;
-  background:repeating-radial-gradient(circle,#090909 0 1.7px,#252525 2px 2.8px,#080808 3.1px 4.5px);
-  border:2px solid #b8894e;box-shadow:inset 0 2px 5px #fff2,0 4px 6px #000b;transform:translateZ(8px);
-}
-.gramophoneLogo .gpPlatter i{position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px;border-radius:50%;background:radial-gradient(circle,#f0cc79 0 28%,#9a642e 30% 70%,#2b180b 72%);box-shadow:0 0 0 1px #0d0804}
-.gramophoneLogo .gpArm{position:absolute;left:42px;bottom:38px;width:29px;height:4px;border-radius:4px;background:linear-gradient(90deg,#d2aa68,#74502c);transform:rotate(-30deg);transform-origin:left center;box-shadow:0 2px 3px #000b}
-.gramophoneLogo .gpArm:before{content:"";position:absolute;left:-3px;top:-4px;width:9px;height:9px;border-radius:50%;background:#d1a563;border:1px solid #5c3d20;box-shadow:0 1px 2px #000}
-.gramophoneLogo .gpSoundbox{position:absolute;left:66px;bottom:47px;width:10px;height:14px;border-radius:4px 4px 2px 2px;background:linear-gradient(135deg,#e1b96f,#704824 65%,#28170b);transform:rotate(-30deg);box-shadow:inset 1px 1px 2px #fff3,0 2px 3px #000a}
-.gramophoneLogo .gpHorn{position:absolute;right:5px;top:4px;width:28px;height:31px;border-radius:50% 48% 45% 50%;
-  background:radial-gradient(ellipse at 34% 44%,#edc477 0 10%,#ad7337 25%,#61391c 53%,#29150b 78%);
-  border:1px solid #c39351;transform:rotate(-7deg) skewY(-4deg);box-shadow:inset 4px 3px 5px #ffe1a033,0 4px 6px #000a;
-}
-.gramophoneLogo .gpHorn:after{content:"";position:absolute;left:8px;top:8px;width:12px;height:15px;border-radius:50%;background:#0b0704;box-shadow:inset 2px 2px 4px #000,0 0 0 2px #7a4b24}
-.gramophoneLogo .gpHorn b{position:absolute;left:-17px;top:16px;width:19px;height:4px;border-radius:4px;background:#b78243;transform:rotate(10deg);box-shadow:0 2px 2px #0008}
-@media(max-width:700px){.mainHeader .logo.gramophoneLogo{width:78px;height:64px;flex-basis:78px}.gramophoneLogo .gpCabinet{transform:scale(.92) rotateX(4deg);transform-origin:left bottom}}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 <style id="moab-visual-design-v1">
 :root{--moab-bg:#070d12;--moab-panel:#101820;--moab-panel2:#151f28;--moab-gold:#d5b06b;--moab-gold2:#a8783f;--moab-cream:#f3eadb;--moab-muted:#9eaaa9;--moab-line:#31404a}
-html,body{background:#050a0e!important;color:var(--moab-cream)!important}
-body{background:radial-gradient(circle at 76% 10%,#3b2417 0,transparent 28%),linear-gradient(135deg,#060b10 0%,#0b131a 48%,#100d0b 100%)!important;min-height:100vh}
+html,body{color:var(--moab-cream)!important;}
+body{min-height:100vh;}
 .app{max-width:1540px!important;padding:18px 22px 70px 112px!important;position:relative}
-#moabHomeRail{position:fixed;z-index:65;left:14px;top:14px;bottom:14px;width:76px;border:1px solid #33414b;border-radius:22px;background:linear-gradient(180deg,rgba(10,17,23,.98),rgba(5,10,14,.98));box-shadow:12px 20px 50px #0009;display:flex;flex-direction:column;align-items:center;padding:12px 8px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-#moabHomeRail .railLogo{width:58px;height:78px;border-radius:16px;overflow:hidden;border:1px solid #73552e;background:#17110d;box-shadow:0 8px 22px #0008;margin-bottom:12px;position:relative}
-#moabHomeRail .railLogo img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transform:scale(1.5)}
-#moabHomeRail .railBrand{font:700 8px/1.15 Georgia,serif;color:#d7b56d;text-align:center;letter-spacing:.04em;margin-bottom:14px}
-#moabHomeRail .railBtn{width:54px;height:48px;border:1px solid transparent;border-radius:13px;background:transparent;color:#aeb9bd;display:grid;place-items:center;gap:1px;padding:4px 2px;margin:2px 0;cursor:pointer;transition:.2s;box-shadow:none}
-#moabHomeRail .railBtn span{font-size:20px;line-height:20px}
-#moabHomeRail .railBtn small{font:700 7px/1 Arial,sans-serif;letter-spacing:.02em;color:inherit}
-#moabHomeRail .railBtn:hover{background:#182631;border-color:#4d5b62;color:#f1d08c;transform:translateY(-1px)}
-#moabHomeRail .railBtn.primary{background:linear-gradient(145deg,#4e3820,#2a2118);border-color:#7d6037;color:#f4d18b}
-#moabHomeRail .railSpacer{flex:1}
-#moabHomeRail .railGear{font-size:21px!important}
-.mainHeader{margin-bottom:14px!important;min-height:70px}
-.brand{gap:15px!important}
-.logo.gramophoneLogo{width:86px!important;height:66px!important;flex-basis:86px!important;border-radius:17px!important;background:#100d0a!important;border:1px solid #73552e!important;box-shadow:0 8px 25px #0009!important;overflow:hidden!important}
-.logo.gramophoneLogo .gpCabinet{display:none!important}
-.logo.gramophoneLogo::before{content:""!important;position:absolute!important;inset:0!important;left:0!important;bottom:auto!important;width:auto!important;height:auto!important;border-radius:0!important;background:none!important;transform:none!important;box-shadow:none!important}
-.logo.gramophoneLogo::after{content:""!important;position:absolute!important;inset:0!important;border-radius:inherit!important;background:linear-gradient(180deg,transparent 55%,rgba(5,7,9,.38))!important;box-shadow:inset 0 0 0 1px #d7b56d22!important}
-.brandCopy .eyebrow{color:#cba35c!important;letter-spacing:.2em!important}
-.brandCopy h1{font-family:Georgia,serif!important;font-size:26px!important;letter-spacing:.01em!important;color:#f4ecde!important}
-.brandCopy .sub{color:#aeb6b7!important}
-.heroVinyl{position:relative!important;overflow:hidden!important;min-height:330px!important;grid-template-columns:minmax(150px,.7fr) minmax(0,1.8fr) auto!important;padding:42px 48px!important;border:1px solid #5a4630!important;border-radius:30px!important;background:linear-gradient(90deg,rgba(8,13,17,.98) 0%,rgba(10,15,19,.94) 46%,rgba(8,10,11,.45) 100%)!important;box-shadow:0 28px 70px #0009,inset 0 1px #f0d29b18!important}
-.heroVinyl::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 42%,transparent 0,transparent 20%,rgba(4,7,9,.18) 60%,rgba(4,7,9,.65) 100%);pointer-events:none}
-.heroDisc{width:210px!important;height:210px!important;align-self:center!important;z-index:1!important;box-shadow:0 25px 55px #000c!important}
-.heroCopy{z-index:2!important;align-self:center!important;max-width:720px!important}
-.heroKicker{color:#d7b56d!important;letter-spacing:.24em!important;font-size:11px!important}
-.heroCopy h2{font-family:Georgia,serif!important;font-size:50px!important;line-height:1.02!important;margin:8px 0 12px!important;color:#f4ebdd!important;text-shadow:0 4px 22px #000b!important}
-.heroCopy h2 em{color:#d8b56e!important}
-.heroCopy p{font-size:15px!important;line-height:1.6!important;color:#c1c5c1!important;max-width:650px!important}
-.heroMetrics span{background:#0b1217aa!important;border:1px solid #d0aa6025!important;border-radius:999px!important;padding:7px 11px!important;color:#c7cecd!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.heroBadge{z-index:2!important;background:#0b1117c9!important;border:1px solid #d7b56d55!important;border-radius:20px!important;padding:18px!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 16px 30px #0008!important}
-#moabHomeSearch{max-width:none!important;margin:18px 0 14px!important;padding:0!important}
-#moabHomeSearch .moabSearchCard{border-radius:18px!important;padding:12px 16px!important;background:linear-gradient(90deg,#111a22eF,#0c141beF)!important;border-color:#354650!important;box-shadow:0 10px 30px #0005!important;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-#moabHomeSearch .moabSearchEyebrow,#moabHomeSearch .moabSearchTitle,#moabHomeSearch .moabSearchSub{display:none!important}
-#moabHomeSearch .moabSearchRow{flex:1;max-width:none!important;margin:0!important}
-#moabHomeSearch .moabSearchInput{background:#070d12!important;border-color:#3c4a52!important;border-radius:14px!important;padding:13px 16px!important}
-#moabHomeSearch .moabSearchBtn{background:linear-gradient(135deg,#d8b56d,#a8733f)!important;border:0!important;color:#17120d!important;border-radius:14px!important;padding:13px 20px!important}
-#moabHomeSearch .moabAllBtn{margin:0!important;background:#1a2730!important;border-color:#44545d!important;color:#e8ddca!important}
-#moabHomeDashboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 18px}
-.moabDashCard{position:relative;min-height:112px;border:1px solid #34444e;border-radius:20px;padding:20px 48px 18px 20px;text-align:left;color:#f2eee6;overflow:hidden;cursor:pointer;box-shadow:0 14px 32px #0005;transition:transform .18s,border-color .18s,box-shadow .18s}
-.moabDashCard::after{content:"›";position:absolute;right:17px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:25px;background:#ffffff12;color:#e6d09e}
-.moabDashCard:hover{transform:translateY(-3px);border-color:#b08b52;box-shadow:0 20px 42px #0008}
-.moabDashCard .ico{font-size:27px;display:block;margin-bottom:10px}
-.moabDashCard b{font:700 20px Georgia,serif;display:block;margin-bottom:5px}
-.moabDashCard small{font-size:11px;color:#bac2c2;line-height:1.4}
-.moabDashCard.blue{background:linear-gradient(135deg,#0d355c,#102236)}
-.moabDashCard.green{background:linear-gradient(135deg,#0d493d,#102a28)}
-.moabDashCard.red{background:linear-gradient(135deg,#5a1822,#2a1720)}
-.moabDashCard.brown{background:linear-gradient(135deg,#55321e,#251b16)}
-.moabDashCard.purple{background:linear-gradient(135deg,#3a255a,#211a31)}
-.moabDashCard.teal{background:linear-gradient(135deg,#0b4852,#102b31)}
-#moabHomeHighlights{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:14px;margin:8px 0 20px}
+
 .moabHighlight{border:1px solid #34414a;border-radius:18px;background:linear-gradient(145deg,#111920,#0b1116);padding:18px;min-height:120px;box-shadow:0 12px 28px #0004}
 .moabHighlight h3{font:700 17px Georgia,serif;margin:0 0 9px;color:#f0e8da}
 .moabHighlight p{margin:0;color:#9ea9aa;font-size:11px;line-height:1.55}
 .moabHighlight .gold{color:#d7b56d}
-.moabPrimaryNav{display:none!important}
+
 .moabManagerSheet{background:linear-gradient(145deg,#0d161d,#080e13)!important;border-color:#46545d!important}
 .moabManageItem{background:linear-gradient(145deg,#101b23,#0b1319)!important;border-color:#2e404b!important}
-@media(max-width:900px){.app{padding-left:18px!important}#moabHomeRail{position:fixed;left:8px;right:8px;top:auto;bottom:8px;width:auto;height:66px;flex-direction:row;padding:6px 8px;border-radius:18px}#moabHomeRail .railLogo,#moabHomeRail .railBrand,#moabHomeRail .railSpacer{display:none}#moabHomeRail .railBtn{width:auto;flex:1;height:54px;margin:0}.heroVinyl{grid-template-columns:100px 1fr!important;padding:25px 22px!important;min-height:260px!important}.heroDisc{width:92px!important;height:92px!important}.heroCopy h2{font-size:30px!important}.heroBadge{display:none!important}#moabHomeDashboard{grid-template-columns:1fr 1fr}#moabHomeHighlights{grid-template-columns:1fr}.brandCopy h1{font-size:20px!important}.logo.gramophoneLogo{width:62px!important;flex-basis:62px!important;height:58px!important}}
-@media(max-width:560px){#moabHomeDashboard{grid-template-columns:1fr}.heroVinyl{grid-template-columns:1fr!important}.heroDisc{display:none!important}#moabHomeSearch .moabSearchCard{padding:10px}#moabHomeSearch .moabSearchRow{flex-direction:row}#moabHomeSearch .moabSearchBtn{font-size:0;padding:13px;width:48px}#moabHomeSearch .moabSearchBtn::after{content:'⌕';font-size:20px}#moabHomeSearch .moabAllBtn{width:100%}}
+@media(max-width:900px){.app{padding-left:18px!important}}
 </style>
 <script id="moab-visual-design-v1-js">
 (function(){
@@ -1415,12 +1208,7 @@ body{background:radial-gradient(circle at 76% 10%,#3b2417 0,transparent 28%),lin
 </script>
 
 <style id="moab-refined-logo-final">
-.mainHeader .logo.gramophoneLogo{position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;width:88px!important;height:72px!important;flex:0 0 88px!important;padding:0!important;overflow:hidden!important;border-radius:16px!important;background:#160d08!important;border:1px solid #8b6738!important;box-shadow:0 10px 28px #000b,inset 0 0 0 1px #d7b56d22!important}
-.mainHeader .logo.gramophoneLogo .gpLogoImage{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;margin:0!important}
-.mainHeader .logo.gramophoneLogo .gpCabinet,.mainHeader .logo.gramophoneLogo::before{display:none!important;background:none!important;content:none!important}
-#moabHomeRail .railLogo{background:#160d08!important;border-color:#8b6738!important;box-shadow:0 10px 28px #000b!important}
-#moabHomeRail .railLogo img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;transform:none!important}
-@media(max-width:700px){.mainHeader .logo.gramophoneLogo{width:72px!important;height:60px!important;flex-basis:72px!important;border-radius:14px!important}}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 <script id="moab-refined-functional-audit-final">
 (function(){
@@ -1538,28 +1326,10 @@ window.moabFinalAudit=function(){
 </script>
 <style id="moab-home-clean-v1">
 /* Home limpa: informações operacionais ficam em Créditos/Gerenciamento. */
-.heroVinyl .heroKicker,
-.heroVinyl .heroBadge,
-.heroVinyl .heroMetrics{display:none!important}
-.heroVinyl .heroCopy p{font-size:16px;line-height:1.5;color:#d0d8dd;margin:10px 0 0;max-width:680px}
-.heroVinyl .heroCopy h2{font-size:clamp(30px,4.4vw,48px);margin:0;line-height:1.08}
-.moabHomeSearch .moabSearchEyebrow{display:none!important}
-.moabHomeSearch .moabSearchTitle{font-size:clamp(26px,4vw,36px)!important;line-height:1.1!important}
-.moabHomeSearch .moabSearchSub{font-size:16px!important;line-height:1.45!important;color:#d0d8dd!important}
-.moabHomeSearch .moabSearchInput{font-size:16px!important;min-height:50px!important}
-.moabHomeSearch .moabSearchBtn,.moabHomeSearch .moabAllBtn{font-size:15px!important;min-height:48px!important}
 .creditsLarge{font-size:16px;line-height:1.6;padding:2px 2px 10px}
 .creditsLarge h3{font-size:23px;line-height:1.2;margin:0 0 14px;color:#f4f7f9}
 .creditsLarge p{margin:0 0 12px;color:#d6dfe4}
 .creditsLarge b{color:#d7b56d}
-@media(max-width:620px){
-  .heroVinyl{padding:20px 14px!important}
-  .heroVinyl .heroDisc{width:150px!important;height:150px!important}
-  .heroVinyl .heroCopy h2{font-size:30px!important}
-  .heroVinyl .heroCopy p{font-size:16px!important}
-  .moabHomeSearch .moabSearchCard{padding:20px 16px!important}
-  .moabHomeSearch .moabSearchSub{font-size:16px!important}
-}
 </style>
 <script id="moab-home-clean-v1-js">
 (function(){
@@ -1647,12 +1417,7 @@ window.moabFinalAudit=function(){
 <script id="moab-network-indicator-v2">(function(){function mark(){var b=document.getElementById('moabNetworkBadge');if(!b){var h=document.querySelector('.mainHeader .brandCopy');if(!h)return;b=document.createElement('span');b.id='moabNetworkBadge';b.className='pwaBadge';b.style.marginTop='6px';h.appendChild(b)}b.textContent=navigator.onLine?'● Internet disponível':'● Modo offline'}window.addEventListener('online',mark);window.addEventListener('offline',mark);document.addEventListener('DOMContentLoaded',()=>setTimeout(mark,400))})();</script>
 
 <style id="moab-install-ui-v4">
-.moabInstallHint{display:block;margin:12px 0 0;padding:14px;border:1px solid #6b5a2e;border-radius:14px;background:linear-gradient(180deg,#1a1408,#12100a);color:#f2e7c8}
-.moabInstallHint b{color:#d7b56d}
-.moabInstallHint small{display:block;color:#c9b98a;margin-top:4px;line-height:1.45;font-size:12px}
-.moabInstallBtn{width:100%;margin-top:10px;padding:14px 16px;font-size:16px;font-weight:800;border-radius:12px}
-.moabInstallBtn.waiting{opacity:.75}
-@media(max-width:700px){.moabInstallBtn{font-size:17px;padding:15px 16px}}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 <script id="moab-install-ui-v4-js">
 (function(){
@@ -1848,19 +1613,8 @@ window.addEventListener('online',()=>{if(cloudClient&&cloudUser)cloudSchedule()}
 
 <style id="moab-v15-final-ui">
 /* V15: single final layout/security surface. No legacy positional transforms. */
-.mainHeader{overflow:visible!important;min-height:150px!important;padding:10px 16px 18px!important;}
-.mainHeader .brand{position:relative!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;width:100%!important;max-width:none!important;text-align:center!important;gap:8px!important;padding:4px 0 0!important;box-sizing:border-box!important;}
-.mainHeader .logo.gramophoneLogo{position:relative!important;top:auto!important;left:auto!important;right:auto!important;transform:none!important;margin:0 auto!important;width:88px!important;height:72px!important;flex:0 0 88px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;}
-.mainHeader .logo.gramophoneLogo .gpLogoImage{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;margin:0!important;}
-.mainHeader .brandCopy{width:100%!important;max-width:760px!important;text-align:center!important;}
-/* Colaboradores entram no Gerenciamento; somente operações destrutivas/administrativas ficam ocultas. */
 #moabManagerModal .moabManageItem[data-owner-only="true"]{display:none!important;}
 #moabManagerModal.moab-owner .moabManageItem[data-owner-only="true"]{display:block!important;}
-@media(max-width:700px){
-  .mainHeader{min-height:132px!important;padding:8px 10px 16px!important;}
-  .mainHeader .brand{padding-top:2px!important;gap:7px!important;}
-  .mainHeader .logo.gramophoneLogo{width:72px!important;height:60px!important;flex-basis:60px!important;}
-}
 </style>
 <style id="moab-photo-id-v1-css">
 .photoIdPreview{max-width:100%;max-height:320px;border-radius:12px;object-fit:contain;display:block;margin:12px auto}
@@ -2140,7 +1894,7 @@ img{max-width:100%}
 .coverModal{min-width:0}.coverModal>*{min-width:0;max-width:100%}
 @media(max-width:700px){
   .app{width:100%;max-width:100%;padding-left:8px;padding-right:8px}
-  .mainHeader{width:100%;min-width:0}
+  
   .moabManagerSheet{width:calc(100vw - 8px);max-width:calc(100vw - 8px);padding:13px 11px calc(18px + env(safe-area-inset-bottom));max-height:92vh;border-radius:18px 18px 0 0}
   .moabManagerHead{align-items:flex-start}.moabManagerHead h2{font-size:24px;line-height:1.08}.moabManagerClose{flex:0 0 auto}
   .moabUtility .btn,.backupBar .btn{flex:1 1 145px;min-width:0}
@@ -2148,31 +1902,18 @@ img{max-width:100%}
   .modal .actions .btn{flex:1 1 145px;min-width:0}
   .infoTable{grid-template-columns:minmax(105px,35%) minmax(0,1fr)}
   .detailGrid{min-width:0}.detailGrid>*{min-width:0}
-  .mainHeader .logo.gramophoneLogo{width:90px!important;height:75px!important;flex-basis:90px!important;border-radius:15px!important}
+  
 }
 @media(max-width:390px){
-  .mainHeader .logo.gramophoneLogo{width:84px!important;height:70px!important;flex-basis:84px!important}
+  
   .moabUtility .btn,.backupBar .btn,.modal .actions .btn{flex-basis:100%}
 }
 </style>
 
 <style id="v16-2-mobile-search-fix">
 /* V16.2 — correção definitiva da busca no celular */
-.moabSearchCard:before{pointer-events:none!important}
 .moabSearchRow{position:relative;z-index:5;display:flex;gap:10px;align-items:stretch;min-width:0}
 .moabSearchInput{min-width:0;max-width:100%;box-sizing:border-box}
-.moabSearchBtn{position:relative;z-index:6;pointer-events:auto;flex:0 0 auto}
-@media(max-width:560px){
-  #moabHomeSearch .moabSearchRow{display:flex!important;flex-direction:row!important;align-items:stretch!important;gap:8px!important}
-  #moabHomeSearch .moabSearchInput{width:auto!important;flex:1 1 auto!important;min-width:0!important}
-  #moabHomeSearch .moabSearchBtn{
-    width:52px!important;min-width:52px!important;max-width:52px!important;flex:0 0 52px!important;
-    padding:0!important;font-size:0!important;line-height:1!important;white-space:nowrap!important;
-    display:flex!important;align-items:center!important;justify-content:center!important;
-    overflow:hidden!important;text-indent:0!important;
-  }
-  #moabHomeSearch .moabSearchBtn::after{content:'⌕';font-size:25px!important;line-height:1;color:#17130d!important;display:block!important}
-}
 </style>
 <script id="v16-2-public-search-fix">
 (function(){
@@ -2222,7 +1963,7 @@ html,body{overflow-x:hidden}
 .modal .sheet{width:min(900px,100%);max-width:calc(100vw - 16px);min-width:0;box-sizing:border-box;overflow-x:hidden}
 .modal .sheet>div:first-child{flex-wrap:wrap}
 #modalTitle{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
-.modal .sheet>div:first-child .btn{flex:0 0 auto;white-space:nowrap}
+
 .modal .sheet .detailGrid{min-width:0}
 .modal .sheet .infoTable>*{min-width:0;overflow-wrap:anywhere}
 .modal .sheet .detailCover{max-width:100%}
@@ -2232,10 +1973,7 @@ html,body{overflow-x:hidden}
 .moabManagerModal{padding:8px}
 .moabManagerModal .moabManagerSheet{width:min(900px,100%);max-width:calc(100vw - 16px);min-width:0;box-sizing:border-box;overflow-x:hidden}
 @media(max-width:900px){
-  #moabHomeRail{overflow:visible;justify-content:space-between;gap:2px;padding:6px 6px}
-  #moabHomeRail .railBtn{flex:1 1 0;min-width:0;width:auto;height:54px;margin:0;padding:4px 1px}
-  #moabHomeRail .railBtn span{font-size:19px;line-height:19px}
-  #moabHomeRail .railBtn small{font-size:6.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+
   .app{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
 }
 @media(max-width:700px){
@@ -2302,18 +2040,8 @@ html,body{overflow-x:hidden}
 
 <style id="moab-imersao-v1">
 /* V16.9 — Sala de Audição: imersão no acervo. Dourado e preto, sulco de vinil, rótulo de disco. */
-.heroVinyl::after{content:"";position:absolute;right:-90px;top:-140px;width:340px;height:340px;border-radius:50%;background:repeating-radial-gradient(circle at center,rgba(214,168,90,.12) 0 1px,transparent 1px 7px);pointer-events:none}
-.card .artist,.listenCard .listenBody b,.moabDashCard b{font-family:Georgia,"Times New Roman",serif}
-.moabDiscoDia{grid-column:1/-1;display:flex;gap:14px;align-items:center;text-align:left;border:1px solid #c9a227;background:linear-gradient(135deg,#1d170b,#12100a);border-radius:18px;padding:16px;box-shadow:0 12px 30px rgba(0,0,0,.3);color:#f5efe6}
-.moabDiscoDia img{width:96px;height:96px;object-fit:cover;border-radius:10px;border:1px solid #6b5a2e;flex:0 0 96px}
-.moabDiscoDia .ddDisc{width:96px;height:96px;flex:0 0 96px;border-radius:50%;background:repeating-radial-gradient(circle at 50% 50%,#080909 0 3px,#1d1e1f 3.6px 4.4px,#070808 5px 8px);box-shadow:0 0 0 1px #3a352c}
-.moabDiscoDia .ddBody{min-width:0;flex:1}
-.moabDiscoDia .ddEyebrow{font-size:10px;letter-spacing:.2em;color:#c9a227;font-weight:800}
-.moabDiscoDia h3{font:700 20px Georgia,"Times New Roman",serif;margin:4px 0 2px;color:#f7f1e6}
-.moabDiscoDia p{margin:0;color:#b9b5ad;font-size:12px;line-height:1.5}
-.moabDiscoDia .ddMotivo{color:#e1c178;font-size:12px;margin-top:6px;line-height:1.5}
-.moabDiscoDia .ddActions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-@media(max-width:560px){.moabDiscoDia{flex-direction:column;align-items:flex-start}.moabDiscoDia img,.moabDiscoDia .ddDisc{width:120px;height:120px;flex-basis:120px}}
+.card .artist, .listenCard .listenBody b{font-family:Georgia,"Times New Roman",serif}
+
 .moabShelf{margin:0 0 20px;border:1px solid #4a3a22;border-radius:14px;background:linear-gradient(180deg,#241a10,#171208);padding:14px 12px 12px}
 .moabShelf h3{font:700 16px Georgia,"Times New Roman",serif;margin:0 0 2px;color:#f1dfbf}
 .moabShelfMeta{font-size:11px;color:#9ea7a8;margin-bottom:10px}
@@ -2358,7 +2086,7 @@ html,body{overflow-x:hidden}
 .moabLogRow small{color:#9fb0ba;white-space:nowrap}
 .moabLogRow b{color:#f1dfbf}
 <style id="moab-paleta-vinho-v1">
-/* V16.11 — Paleta "Vinho Veludo": vinho escuro, dourado claro e creme. Sobrescreve só cores; não toca em estrutura, dados ou blocos anteriores. O modo Alto contraste (.highContrast) continua valendo por especificidade. */
+                                                                                                                                                                                                                              
 :root{
   --bg:#1a0e12;--panel:#2a151c;--panel2:#351a23;--line:#5a3340;
   --text:#f2e8dc;--muted:#c9a9b2;--accent:#e0c07a;--accent2:#c98a5a;
@@ -2369,7 +2097,7 @@ html,body{overflow-x:hidden}
   --moab-muted:#c9a9b2;--moab-line:#5a3340;
 }
 html.moab-loading{background:#160a0e}
-body{background:linear-gradient(180deg,#160a0e,#1a0e12 55%,#120709)}
+
 .panel{background:rgba(42,21,28,.96)}
 .field input,.field select,.field textarea{background:#200f15}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:#a87a8a}
@@ -2402,26 +2130,7 @@ body{background:linear-gradient(180deg,#160a0e,#1a0e12 55%,#120709)}
 .stateNo{color:#eacb87;background:#3d222b}
 .chip.warn{border-color:#9b7a31;background:#3a2418}
 .chip.danger{border-color:#9b4b4b;background:#3a171c}
-/* Hero: vinho no lugar do preto, dourado claro e textura de sulco em tom de vinho */
-.heroVinyl{background:linear-gradient(115deg,#221016 0%,#2e1a21 52%,#1c0d12 100%);border-color:rgba(224,192,122,.25)}
-.heroVinyl:before{background:radial-gradient(circle,rgba(224,192,122,.15),transparent 68%)}
-.heroVinyl::after{background:repeating-radial-gradient(circle at center,rgba(224,192,122,.14) 0 1px,transparent 1px 7px)}
-.heroCopy h2{color:#f7efe2}
-.heroCopy h2 em{color:#e0c07a}
-.heroCopy p{color:#cbb3ba}
-.heroMetrics{color:#a08b92}
-.heroMetrics b{color:#f2e8dc}
-.heroBadge{background:#1f0d13;border-color:#6b4a35}
-.heroBadge span{color:#b39a8f}
-.heroBadge strong{color:#e0c07a}
-.heroBadge small{color:#a08b92}
-.logo{border-color:#7a5560}
-/* V16.9 — Disco do dia, Estante, Décadas, Sala de Audição, Diário e Histórico */
-.moabDiscoDia{background:linear-gradient(135deg,#2e1a20,#1a0e12)}
-.moabDiscoDia .ddEyebrow{color:#e0c07a}
-.moabDiscoDia h3{color:#f7efe2}
-.moabDiscoDia p{color:#cbb3ba}
-.moabDiscoDia img{border-color:#6b4a35}
+
 .moabShelf{border-color:#5a3340;background:linear-gradient(180deg,#2e1a21,#1c0d12)}
 .moabShelfMeta{color:#b39aa3}
 .moabSpines{border-bottom-color:#2e1420}
@@ -2435,16 +2144,11 @@ body{background:linear-gradient(180deg,#160a0e,#1a0e12 55%,#120709)}
 .moabDiarioRow small{color:#b39aa3}
 .moabLogRow{border-color:#5a3340;background:#22101a}
 .moabLogRow small{color:#b39aa3}
-/* Navegação, Gestão e instalação */
-.moabNavBtn{border-color:#5a3340;background:#2a151c;color:#f2e8dc}
-.moabNavBtn.primary{background:linear-gradient(135deg,#e0c07a,#c08a4e);color:#17120b;border-color:#e0c07a}
+
 .moabManagerSheet{background:linear-gradient(180deg,#2a151c,#1a0e12);border-color:#5a3340}
 .moabCloudSheet{background:linear-gradient(180deg,#2a151c,#1a0e12);border-color:#5a3340;color:#f2e8dc}
-#moabHomeRail{border-color:#5a3340;background:linear-gradient(180deg,rgba(42,21,28,.98),rgba(26,14,18,.98))}
+
 .moabPublicAccessNote{background:#241019}
-.moabInstallHint{border-color:#6b4a35;background:linear-gradient(180deg,#2e1a21,#1c0d12);color:#f2e7c8}
-.moabInstallHint b{color:#e0c07a}
-.moabInstallHint small{color:#d9c3cb}
 </style>
 <style id="moab-harmonia-v1">
 /* V16.13 — Harmonia visual da tela inicial (o Moab sentiu falta de harmonia:
@@ -2462,173 +2166,9 @@ body{background:linear-gradient(180deg,#160a0e,#1a0e12 55%,#120709)}
   --moab-gap:16px;
   --moab-radius:20px;
 }
-
-/* ---------- 3. Escala tipográfica única ---------- */
-.mainHeader .brandCopy .eyebrow{font-size:11px!important;letter-spacing:.18em!important;color:#e0c07a!important}
-.mainHeader .brandCopy h1{font-size:var(--moab-f-hero)!important;line-height:1.05!important}
-.mainHeader .sub{display:none!important}
-
-/* ---------- 2. Um só herói: cabeçalho + hero fundidos ---------- */
-body.moabDashboardHome .mainHeader{margin:0!important;padding:26px 22px 0!important;background:linear-gradient(180deg,#2e1a21,#241019)!important;border:1px solid rgba(224,192,122,.25)!important;border-bottom:0!important;border-radius:22px 22px 0 0!important}
-body.moabDashboardHome .heroVinyl{margin:0 0 16px!important;border-top:0!important;border-radius:0 0 22px 22px!important;padding:16px 26px 24px!important;min-height:0!important;grid-template-columns:190px minmax(0,1fr)!important;background:linear-gradient(180deg,#241019,#1c0d12)!important}
-body.moabDashboardHome .heroVinyl .heroKicker,
-body.moabDashboardHome .heroVinyl .heroCopy h2,
-body.moabDashboardHome .heroVinyl .heroMetrics,
-body.moabDashboardHome .heroVinyl .heroBadge{display:none!important}
-body.moabDashboardHome .heroVinyl .heroDisc{width:178px!important;height:178px!important}
-body.moabDashboardHome .heroVinyl .heroCopy{padding:0 0 0 8px!important}
-body.moabDashboardHome .heroVinyl .heroCopy p{font-size:16px!important;line-height:1.55!important;color:#f2e8dc!important;max-width:none!important}
-body.moabDashboardHome .moabInstallHint{margin:16px 0!important}
-
-/* ---------- Instalação: texto à esquerda, como o resto ---------- */
-.moabInstallHint{text-align:left!important;padding:18px 20px!important;border-radius:20px!important}
-.moabInstallHint b{font-size:18px!important;line-height:1.3!important}
-.moabInstallHint small{font-size:13px!important;line-height:1.55!important;margin-top:6px!important}
-#moabInstallBtn{width:100%!important;min-height:48px!important;font-size:15px!important;border-radius:14px!important;margin-top:12px!important}
-
-/* ---------- 4. Busca: mesma altura e tipografia nos três controles ---------- */
-#moabHomeSearch{margin:0 0 16px!important}
-#moabHomeSearch .moabSearchCard{padding:16px 20px!important;border-radius:20px!important;background:linear-gradient(135deg,#2a151c,#22101a)!important;border-color:#5a3340!important}
-#moabHomeSearch .moabSearchInput{min-height:50px!important;font-size:16px!important;background:#200f15!important;border-color:#5a3340!important;border-radius:14px!important;color:#f2e8dc!important}
-#moabHomeSearch .moabSearchBtn{min-height:50px!important;font-size:15px!important;border-radius:14px!important;padding:13px 20px!important}
-#moabHomeSearch .moabAllBtn{flex:1 1 100%!important;min-height:50px!important;font-size:15px!important;border-radius:14px!important;background:#2a151c!important;border-color:#5a3340!important;color:#f2e8dc!important;margin:12px 0 0!important}
-
-/* ---------- 1. Cartões unificados: fim do arco-íris ---------- */
-#moabHomeDashboard{gap:14px!important;margin:0 0 16px!important}
-#moabHomeDashboard .moabDashCard{min-height:120px!important;border-radius:20px!important;padding:20px 48px 20px 20px!important;background:linear-gradient(135deg,#2e1820,#22101a)!important;border:1px solid #5a3340!important;border-left:3px solid rgba(224,192,122,.55)!important;box-shadow:0 10px 26px rgba(0,0,0,.35)!important}
-#moabHomeDashboard .moabDashCard.loginGold{background:linear-gradient(135deg,#3a2417,#241019)!important;border-color:#a8783f!important;border-left:3px solid #e0c07a!important}
-#moabHomeDashboard .moabDashCard:hover{transform:translateY(-3px)!important;border-color:#a8783f!important;box-shadow:0 16px 34px rgba(0,0,0,.45)!important}
-#moabHomeDashboard .moabDashCard .ico{font-size:26px!important;color:#e0c07a!important;margin-bottom:10px!important}
-#moabHomeDashboard .moabDashCard b{font-size:20px!important;line-height:1.25!important;color:#f2e8dc!important}
-#moabHomeDashboard .moabDashCard small{font-size:13px!important;line-height:1.5!important;color:#c9a9b2!important}
-#moabHomeDashboard .moabDashCard::after{background:rgba(224,192,122,.14)!important;color:#e0c07a!important}
-
-/* ---------- 5. Disco do Dia: capa maior, texto sem corte ---------- */
-.moabDiscoDia{border-radius:20px!important;padding:20px!important;gap:18px!important;align-items:center!important}
-.moabDiscoDia img,.moabDiscoDia .ddDisc{width:128px!important;height:128px!important;flex-basis:128px!important}
-.moabDiscoDia .ddEyebrow{font-size:11px!important}
-.moabDiscoDia h3{font-size:20px!important;line-height:1.3!important}
-.moabDiscoDia p{font-size:13px!important;line-height:1.55!important}
-.moabDiscoDia .ddMotivo{font-size:13px!important;line-height:1.55!important}
-.moabDiscoDia .ddActions{margin-top:12px!important}
-.moabDiscoDia .ddActions .btn{min-height:46px!important;font-size:15px!important;line-height:1.2!important;padding:11px 18px!important;border-radius:12px!important}
-
-/* ---------- 6. Menu inferior: mesmo tamanho, ativo leve ---------- */
-#moabHomeRail{width:84px!important}
-#moabHomeRail .railBtn{width:60px!important}
-#moabHomeRail .railBtn span{font-size:20px!important;line-height:1!important}
-#moabHomeRail .railBtn small{font-size:10px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:100%!important}
-#moabHomeRail .railBtn:hover{background:rgba(224,192,122,.10)!important;border-color:#5a3340!important;color:#e0c07a!important;transform:none!important}
-#moabHomeRail .railBtn.primary{background:rgba(224,192,122,.14)!important;border-color:rgba(224,192,122,.45)!important;color:#e0c07a!important;box-shadow:none!important}
-
-/* ---------- Alto contraste: restaura o modo de acessibilidade ---------- */
-body.highContrast.moabDashboardHome .mainHeader,
-body.highContrast.moabDashboardHome .heroVinyl{background:#000!important;border-color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard,
-body.highContrast .moabDiscoDia,
-body.highContrast .moabInstallHint,
-body.highContrast #moabHomeSearch .moabSearchCard{background:#000!important;border-color:#fff!important;color:#fff!important}
-body.highContrast .moabDashCard b,
-body.highContrast .moabDiscoDia h3,
-body.highContrast .moabInstallHint b,
-body.highContrast .mainHeader .brandCopy h1,
-body.highContrast .heroCopy p,
-body.highContrast #moabHomeSearch .moabSearchInput{color:#fff!important}
-body.highContrast .moabDashCard small,
-body.highContrast .moabDiscoDia p,
-body.highContrast .moabInstallHint small{color:#eee!important}
-body.highContrast .moabDashCard .ico,
-body.highContrast .moabDiscoDia .ddEyebrow,
-body.highContrast .moabInstallHint b{color:#ffeb3b!important}
-body.highContrast #moabHomeRail .railBtn.primary{background:#222!important;border-color:#ffeb3b!important;color:#ffeb3b!important}
-
-@media(max-width:900px){
-  .mainHeader .brandCopy h1{font-size:26px!important}
-  body.moabDashboardHome .mainHeader{padding:18px 14px 0!important;border-radius:18px 18px 0 0!important}
-  body.moabDashboardHome .heroVinyl{grid-template-columns:96px minmax(0,1fr)!important;padding:16px 18px!important;min-height:0!important;border-radius:0 0 18px 18px!important}
-  body.moabDashboardHome .heroVinyl .heroDisc{width:92px!important;height:92px!important}
-  body.moabDashboardHome .heroVinyl .heroCopy p{font-size:15px!important}
-  #moabHomeRail{width:auto!important}
-  #moabHomeRail .railBtn{flex:1 1 0!important;min-width:0!important;width:auto!important;height:54px!important}
-  #moabHomeRail .railBtn span{font-size:20px!important}
-  #moabHomeRail .railBtn small{font-size:10px!important}
-}
-@media(max-width:560px){
-  body.moabDashboardHome .heroVinyl{grid-template-columns:1fr!important}
-  body.moabDashboardHome .heroVinyl .heroCopy{text-align:center!important;padding:0!important}
-  #moabHomeSearch .moabSearchCard{padding:14px!important}
-  #moabHomeSearch .moabSearchBtn{font-size:0!important;padding:0!important;width:50px!important;min-height:50px!important;flex:0 0 50px!important}
-  #moabHomeSearch .moabSearchBtn::after{content:'⌕';font-size:20px}
-  #moabHomeSearch .moabAllBtn{width:100%!important}
-  .moabDiscoDia{flex-direction:column!important;align-items:flex-start!important}
-  .moabDiscoDia img,.moabDiscoDia .ddDisc{width:140px!important;height:140px!important;flex-basis:140px!important}
-  .moabDiscoDia .ddBody{width:100%!important}
-  .moabDiscoDia .ddActions{width:100%!important}
-  .moabDiscoDia .ddActions .btn{flex:1!important}
-}
 </style>
 <style id="moab-elegancia-v1">
-/* V16.14 — Refinamento de elegância (o Moab achou a V16.13 ainda crua).
-   Direção dele: coleção de vinil elegante, antiga, restrita, para pessoas
-   exigentes e de gosto depurado. Inspiração na logo do gramofone: latão
-   dourado, vinho profundo, filetes finos, serifada clássica, respiro.
-   Só aparência: nenhuma estrutura, dado, texto de função ou comportamento
-   foi alterado. Os textos descritivos dos cartões foram ESCONDIDOS via CSS
-   (não apagados do HTML) para poder reverter. Alto contraste restaurado. */
-
-/* ---------- Herói centrado: disco no topo, duas linhas ---------- */
-body.moabDashboardHome .heroVinyl{grid-template-columns:1fr!important;text-align:center!important;padding:32px 26px 30px!important;margin:0 0 24px!important;border-bottom:1px solid rgba(224,192,122,.45)!important}
-body.moabDashboardHome .heroVinyl .heroDisc{margin:0 auto 20px!important}
-body.moabDashboardHome .heroVinyl .heroCopy{padding:0!important;text-align:center!important;max-width:680px!important;margin:0 auto!important}
-body.moabDashboardHome .heroVinyl .heroCopy p{font-size:16px!important}
-.heroCount{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(46px,11vw,70px)!important;line-height:1.02!important;font-weight:700!important;color:#e0c07a!important;letter-spacing:.02em!important}
-.heroCount .heroNum{font-size:1.15em!important}
-.heroTagline{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-style:italic!important;font-size:clamp(17px,4.5vw,22px)!important;line-height:1.5!important;color:#f2e8dc!important;margin-top:12px!important}
-
-/* ---------- Respiro: mais espaço entre as seções ---------- */
-body.moabDashboardHome .moabInstallHint{margin:0 0 24px!important}
-#moabHomeSearch{margin:0 0 24px!important}
-#moabHomeDashboard{gap:16px!important;margin:0 0 24px!important}
-
-/* ---------- Cartões: só ícone + título elegante, sem explicação ---------- */
-#moabHomeDashboard .moabDashCard small{display:none!important}
-#moabHomeDashboard .moabDashCard{min-height:98px!important;padding:20px 48px 20px 22px!important}
-#moabHomeDashboard .moabDashCard .ico{font-size:28px!important;margin-bottom:10px!important}
-#moabHomeDashboard .moabDashCard b{font-family:Georgia,'Times New Roman',serif!important;font-size:23px!important;line-height:1.25!important;font-weight:700!important;font-variant:small-caps!important;letter-spacing:.07em!important}
-
-/* ---------- Botões: rótulos grandes, versalete dourado, como convite ---------- */
-#moabHomeSearch .moabSearchTitle{font-family:Georgia,'Times New Roman',serif!important;font-size:24px!important;letter-spacing:.02em!important}
-#moabPrimaryNav .moabNavBtn{font-size:16px!important;font-variant:small-caps!important;letter-spacing:.1em!important;font-weight:800!important}
-@media(min-width:561px){
-  #moabHomeSearch .moabSearchBtn{font-size:17px!important;font-variant:small-caps!important;letter-spacing:.14em!important;font-weight:800!important}
-  #moabHomeSearch .moabAllBtn{font-size:18px!important;font-variant:small-caps!important;letter-spacing:.18em!important;font-weight:700!important;color:#e0c07a!important}
-}
-@media(max-width:560px){
-  #moabHomeSearch .moabSearchBtn::after{font-size:22px!important}
-  #moabHomeSearch .moabAllBtn{font-size:17px!important;font-variant:small-caps!important;letter-spacing:.16em!important;font-weight:700!important;color:#e0c07a!important}
-}
-
-/* ---------- Cartão de instalação: discreto, não compete com o herói ---------- */
-.moabInstallHint{padding:14px 18px!important}
-.moabInstallHint b{font-size:15px!important;font-variant:small-caps!important;letter-spacing:.1em!important}
-.moabInstallHint small{font-size:12px!important}
-#moabInstallBtn{min-height:44px!important;font-size:16px!important;font-variant:small-caps!important;letter-spacing:.16em!important;font-weight:800!important;margin-top:10px!important}
-
-/* ---------- Disco do Dia: mesmo espírito ---------- */
-.moabDiscoDia h3{font-size:24px!important;line-height:1.25!important;letter-spacing:.01em!important}
-.moabDiscoDia .ddEyebrow{font-size:12px!important;letter-spacing:.26em!important}
-.moabDiscoDia .ddMotivo{font-size:13px!important}
-.moabDiscoDia .ddActions .btn{font-size:16px!important;font-variant:small-caps!important;letter-spacing:.12em!important;font-weight:800!important;min-height:48px!important}
-
-/* ---------- Menu inferior: rótulos maiores e legíveis, sem corte ---------- */
-#moabHomeRail .railBtn{height:62px!important}
-#moabHomeRail .railBtn small{font-size:11px!important;line-height:1.2!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;hyphens:auto!important;overflow-wrap:break-word!important;letter-spacing:.02em!important}
-
-/* ---------- Alto contraste: restaura o modo de acessibilidade ---------- */
-body.highContrast .heroCount{color:#ffeb3b!important}
-body.highContrast .heroTagline{color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard b{color:#fff!important}
-body.highContrast #moabHomeSearch .moabAllBtn{color:#ffeb3b!important}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 <style id="moab-charme-v1">
 /* V16.15 — Charme vintage / A viagem (o Moab achou a V16.14 ainda sem o
@@ -2651,80 +2191,11 @@ body.highContrast #moabHomeSearch .moabAllBtn{color:#ffeb3b!important}
   --text:#f5ead6;--muted:#d9c9a3;--accent:#d4af37;--accent2:#c9a227;
   --moab-gold:#d4af37;--moab-cream2:#f5ead6;--moab-muted:#d9c9a3;--moab-line:rgba(212,175,55,.42);
 }
-/* ---------- 4. Fim da fonte "robótica": serifa clássica em tudo ----------
-   (a base era Inter/sistema — fria e técnica. Georgia é serifa feita para
-   tela: legível até em tamanho pequeno, com o espírito antigo e clássico.) */
-body{font-family:Georgia,'Times New Roman',serif!important;background:linear-gradient(180deg,#241019,#2a0e14 55%,#1c0a10)!important}
+                                                                                                                                                                                                                                      
+body{font-family:Georgia,'Times New Roman',serif!important;}
 button,input,select,textarea{font-family:Georgia,'Times New Roman',serif!important}
 .moabDecade>button small{font-family:Georgia,'Times New Roman',serif!important}
-/* ---------- 1. Título estilizado + kicker "Acervo pessoal" ----------
-   REFUTAÇÃO (lei da redundância): o eyebrow "ACERVO MUSICAL • INVENTÁRIO
-   PESSOAL" dizia o mesmo que o kicker — um só basta, então o eyebrow sai
-   e o .sub vira o selo "Acervo pessoal" em versalete dourado. */
-.mainHeader .brandCopy .eyebrow{display:none!important}
-.mainHeader .brandCopy h1{font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(38px,7vw,58px)!important;line-height:1.02!important;letter-spacing:.02em!important;color:#d4af37!important;font-weight:700!important;text-shadow:0 2px 16px rgba(0,0,0,.5)!important}
-.mainHeader .brandCopy h1::after{content:""!important;display:block!important;width:72px!important;height:2px!important;background:linear-gradient(90deg,transparent,#d4af37,transparent)!important;margin:12px auto 0!important}
-.mainHeader .brandCopy .sub{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-variant:small-caps!important;font-size:13px!important;letter-spacing:.32em!important;color:#d4af37!important;margin:10px auto 0!important;max-width:600px!important;text-align:center!important}
-@media(max-width:900px){.mainHeader .brandCopy h1{font-size:34px!important}}
-/* ---------- 5. Painel fundido em madeira envernizada (mogno → vinho) ---------- */
-body.moabDashboardHome .mainHeader{background:linear-gradient(180deg,#3d1f1a,#2a0e14)!important;border-color:rgba(212,175,55,.4)!important}
-body.moabDashboardHome .heroVinyl{background:linear-gradient(160deg,#3d1f1a 0%,#2a0e14 55%,#1c0a10 100%)!important;border-color:rgba(212,175,55,.4)!important}
-/* REFUTAÇÃO (lei figura/fundo): o sulco de vinil sobre o herói era textura
-   por cima de texto — sai. O motivo do vinil passa para o anel duplo do
-   emblema e para o brilho quente atrás dele, longe de qualquer letra. */
-body.moabDashboardHome .heroVinyl::after{display:none!important}
-body.moabDashboardHome .heroVinyl:before{background:radial-gradient(circle,rgba(212,175,55,.22),transparent 65%)!important}
-/* ---------- 2. Logo do gramofone GRANDE, peça central do herói ----------
-   REFUTAÇÃO: o disco girando é metáfora da Sala de Audição, não de um
-   emblema — uma foto girando seria ruído de movimento e feriria a clareza.
-   O gramofone fica estático, emoldurado como o rótulo central de um disco
-   (anel duplo dourado) e com brilho quente de lamparina atrás. */
-body.moabDashboardHome .heroVinyl .heroDisc{width:230px!important;height:230px!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:cover!important;background-position:center!important;border-radius:50%!important;border:3px double #d4af37!important;outline:1px solid rgba(212,175,55,.55)!important;outline-offset:7px!important;box-shadow:0 24px 55px rgba(0,0,0,.6),0 0 60px rgba(212,175,55,.18)!important;animation:none!important;margin:0 auto 22px!important}
-body.moabDashboardHome .heroVinyl .heroDisc .heroGroove,body.moabDashboardHome .heroVinyl .heroDisc .heroLabel,body.moabDashboardHome .heroVinyl .heroDisc .heroHole{display:none!important}
-@media(max-width:900px){body.moabDashboardHome .heroVinyl .heroDisc{width:180px!important;height:180px!important}}
-@media(max-width:560px){body.moabDashboardHome .heroVinyl .heroDisc{width:190px!important;height:190px!important}}
-/* ---------- 6. A viagem: contagem e convite (cores latão + creme) ---------- */
-.heroCount{color:#d4af37!important}
-.heroTagline{color:#f5ead6!important}
-/* ---------- 3. Explicações de volta, COM HIERARQUIA (o denominador comum)
-   REFUTAÇÃO (lei da hierarquia visual): o conflito "explicação x elegância"
-   se resolve por peso visual — título protagonista (23px, dourado,
-   versalete) e explicação secundária discreta (13px, itálica, areia,
-   entrelinha 1,5). A explicação informa sem competir com o título. */
-#moabHomeDashboard .moabDashCard{background:linear-gradient(135deg,#33141c,#2a0e14)!important;border:1px solid rgba(212,175,55,.42)!important;border-left:3px solid #d4af37!important;min-height:120px!important}
-#moabHomeDashboard .moabDashCard.loginGold{background:linear-gradient(135deg,#4a2c17,#2a0e14)!important;border-color:#d4af37!important}
-#moabHomeDashboard .moabDashCard .ico{color:#d4af37!important}
-#moabHomeDashboard .moabDashCard b{color:#d4af37!important}
-#moabHomeDashboard .moabDashCard small{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-style:italic!important;font-size:13px!important;line-height:1.5!important;color:#e3d3ae!important;margin-top:6px!important}
-#moabHomeDashboard .moabDashCard:hover{border-color:#d4af37!important}
-/* ---------- Busca, botões e Disco do Dia no mesmo latão ---------- */
-#moabHomeSearch .moabSearchCard{border-color:rgba(212,175,55,.42)!important}
-#moabHomeSearch .moabSearchInput{border-color:rgba(212,175,55,.42)!important;color:#f5ead6!important;background:#241019!important}
-#moabHomeSearch .moabSearchInput::placeholder{color:#b39a7a!important}
-#moabHomeSearch .moabAllBtn{color:#d4af37!important}
-#moabHomeSearch .moabSearchTitle{color:#f5ead6!important}
-.moabNavBtn.primary{background:linear-gradient(135deg,#d4af37,#b8932a)!important;color:#241207!important;border-color:#d4af37!important}
-#moabInstallBtn{background:linear-gradient(135deg,#d4af37,#b8932a)!important;color:#241207!important;border-color:#d4af37!important}
-.moabInstallHint{border-color:rgba(212,175,55,.42)!important}
-.moabInstallHint b{color:#d4af37!important}
-.moabInstallHint small{color:#d9c9a3!important}
-.moabDiscoDia{background:linear-gradient(135deg,#3d1f1a,#2a0e14)!important;border-color:rgba(212,175,55,.42)!important}
-.moabDiscoDia .ddEyebrow{color:#d4af37!important}
-.moabDiscoDia h3{color:#f5ead6!important}
-.moabDiscoDia p{color:#e3d3ae!important}
-.moabDiscoDia .ddMotivo{color:#e3d3ae!important;font-style:italic!important}
-#moabHomeRail .railBtn small{color:#d9c9a3!important}
-#moabHomeRail .railBtn.primary{color:#d4af37!important;border-color:rgba(212,175,55,.45)!important}
-/* ---------- Alto contraste: restaura o modo de acessibilidade ---------- */
-body.highContrast .mainHeader .brandCopy h1{color:#ffeb3b!important;text-shadow:none!important}
-body.highContrast .mainHeader .brandCopy .sub{color:#ffeb3b!important}
-body.highContrast .heroCount{color:#ffeb3b!important}
-body.highContrast .heroTagline{color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard b{color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard small{color:#eee!important}
-body.highContrast #moabHomeDashboard .moabDashCard{border-color:#fff!important}
-body.highContrast .heroVinyl .heroDisc{border-color:#ffeb3b!important;outline-color:#ffeb3b!important;box-shadow:none!important}
-body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn{color:#000!important;background:#ffeb3b!important}
+
 }
 </style>
 <style id="moab-gramofone-v1">
@@ -2768,67 +2239,12 @@ body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn{color:#0
   --moab-gold:#c9a06a;--moab-cream2:#f2e6cf;--moab-muted:#d9c39a;--moab-line:rgba(201,160,106,.45);
 }
 html{scroll-padding-bottom:140px!important}
-body{background:linear-gradient(180deg,#2e1c0f,#271710 55%,#1e120a)!important}
-/* ---------- título e selo em latão antigo (amostrado da logo) ---------- */
-.mainHeader .brandCopy h1{color:#c9a06a!important;text-shadow:0 2px 16px rgba(0,0,0,.55)!important}
-.mainHeader .brandCopy h1::after{background:linear-gradient(90deg,transparent,#c9a06a,transparent)!important}
-.mainHeader .brandCopy .sub{color:#c9a06a!important}
-/* ---------- herói: madeira envernizada sépia + filete duplo ---------- */
-body.moabDashboardHome .mainHeader{background:linear-gradient(180deg,#462917,#271710)!important;border-color:rgba(201,160,106,.45)!important}
-body.moabDashboardHome .heroVinyl{background:linear-gradient(160deg,#462917 0%,#2e1c0f 55%,#271710 100%)!important;border-color:rgba(201,160,106,.5)!important;box-shadow:0 22px 60px rgba(0,0,0,.65),inset 0 0 0 1px rgba(201,160,106,.16)!important;margin-bottom:30px!important}
-body.moabDashboardHome .heroVinyl:before{background:radial-gradient(circle,rgba(224,192,128,.20),transparent 65%)!important}
-/* ---------- 1. gramofone INEQUÍVOCO: 300px desktop, 240px celular ----------
-   display:block é ESSENCIAL: o bloco antigo escondia .heroDisc em <=560px. */
-body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:300px!important;height:300px!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:cover!important;background-position:center!important;border-radius:50%!important;border:3px double #c9a06a!important;outline:1px solid rgba(201,160,106,.55)!important;outline-offset:7px!important;box-shadow:0 24px 55px rgba(0,0,0,.65),0 0 70px rgba(224,192,128,.16)!important;animation:none!important;margin:0 auto 22px!important}
-@media(max-width:900px){body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:240px!important;height:240px!important}}
-@media(max-width:560px){body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:240px!important;height:240px!important}}
-/* ---------- 2. "685 discos" nunca cortado pelo menu inferior fixo ----------
-   A barra fixa tem 66px + 8px de base = 74px; a folga agora é 130px. */
+
 @media(max-width:900px){
   .app{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
-  body.moabDashboardHome .heroVinyl{padding-bottom:36px!important}
-  body.moabDashboardHome .heroVinyl .heroCopy{padding-bottom:8px!important}
-  .heroVinyl{scroll-margin-bottom:140px!important}
-  #moabHomeDashboard .moabDashCard{scroll-margin-bottom:140px!important}
+
 }
-/* ---------- 3. paleta amostrada da logo em todos os detalhes ---------- */
-.heroCount{color:#c9a06a!important}
-.heroTagline{color:#f2e6cf!important}
-#moabHomeDashboard .moabDashCard{background:linear-gradient(135deg,#33200f,#271710)!important;border-color:rgba(201,160,106,.45)!important;border-left-color:#c9a06a!important}
-#moabHomeDashboard .moabDashCard .ico{color:#c9a06a!important}
-#moabHomeDashboard .moabDashCard b{color:#c9a06a!important}
-#moabHomeDashboard .moabDashCard small{color:#d9c39a!important}
-#moabHomeDashboard .moabDashCard:hover{border-color:#c9a06a!important}
-#moabHomeSearch .moabSearchCard{border-color:rgba(201,160,106,.45)!important}
-#moabHomeSearch .moabSearchInput{border-color:rgba(201,160,106,.45)!important;color:#f2e6cf!important;background:#241207!important}
-#moabHomeSearch .moabSearchInput::placeholder{color:#b39a7a!important}
-#moabHomeSearch .moabAllBtn{color:#c9a06a!important}
-#moabHomeSearch .moabSearchTitle{color:#f2e6cf!important}
-.moabNavBtn.primary{background:linear-gradient(135deg,#e0c080,#c9a06a)!important;color:#2a1a0e!important;border-color:#c9a06a!important}
-#moabInstallBtn{background:linear-gradient(135deg,#e0c080,#c9a06a)!important;color:#2a1a0e!important;border-color:#c9a06a!important}
-.moabInstallHint{border-color:rgba(201,160,106,.45)!important}
-.moabInstallHint b{color:#c9a06a!important}
-.moabInstallHint small{color:#d9c39a!important}
-.moabDiscoDia{background:linear-gradient(135deg,#462917,#271710)!important;border-color:rgba(201,160,106,.45)!important}
-.moabDiscoDia .ddEyebrow{color:#c9a06a!important}
-.moabDiscoDia h3{color:#f2e6cf!important}
-.moabDiscoDia p{color:#d9c39a!important}
-.moabDiscoDia .ddMotivo{color:#d9c39a!important;font-style:italic!important}
-#moabHomeRail .railBtn small{color:#d9c39a!important}
-#moabHomeRail .railBtn.primary{color:#c9a06a!important;border-color:rgba(201,160,106,.45)!important}
-/* ---------- 5. "OUVIR AGORA" numa linha só ---------- */
-.moabDiscoDia .ddActions{flex-wrap:nowrap!important}
-.moabDiscoDia .ddActions .btn{white-space:nowrap!important;letter-spacing:.05em!important;font-size:14px!important;flex:1 1 0!important;min-width:0!important;padding:11px 8px!important}
-/* ---------- alto contraste preservado (meu bloco vem depois do da V16.15) ---------- */
-body.highContrast .mainHeader .brandCopy h1{color:#ffeb3b!important;text-shadow:none!important}
-body.highContrast .mainHeader .brandCopy .sub{color:#ffeb3b!important}
-body.highContrast .heroCount{color:#ffeb3b!important}
-body.highContrast .heroTagline{color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard b{color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard small{color:#eee!important}
-body.highContrast #moabHomeDashboard .moabDashCard{border-color:#fff!important}
-body.highContrast .heroVinyl .heroDisc{border-color:#ffeb3b!important;outline-color:#ffeb3b!important;box-shadow:none!important}
-body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn{color:#000!important;background:#ffeb3b!important}
+
 }
 </style>
 
@@ -3349,91 +2765,28 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
   --moab-parchment:#F4EFE6;
 }
 html.moab-loading{background:#F4EFE6!important}
-body{font-family:'Lora',Georgia,'Times New Roman',serif!important;background:linear-gradient(180deg,#F4EFE6,#F1EAD9 60%,#F4EFE6)!important;color:#2B1B12!important}
+body{font-family:'Lora',Georgia,'Times New Roman',serif!important; color:#2B1B12!important;}
 button,input,select,textarea{font-family:'Lora',Georgia,'Times New Roman',serif!important}
 h1,h2,h3{font-family:'Cinzel',Georgia,'Times New Roman',serif!important}
 .titleLink{color:#7C5A20!important;text-decoration-color:#A67C37!important}
 .titleLink:hover{color:#2B1B12!important}
-/* ---------- cabeçalho: livro antigo, kicker em versalete + título Cinzel ---------- */
-.mainHeader{background:#FAF7F0!important;border:2px solid #A67C37!important;border-radius:18px!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 10px 30px rgba(43,27,18,.12)!important;padding:22px!important}
-body.moabDashboardHome .mainHeader{border-radius:22px 22px 0 0!important;border-bottom:0!important}
-.mainHeader .brandCopy h1{font-family:'Cinzel',Georgia,'Times New Roman',serif!important;font-weight:700!important;letter-spacing:.02em!important;color:#2B1B12!important;text-shadow:none!important}
-.mainHeader .brandCopy h1::after{content:"✦ ✦ ✦"!important;display:block!important;width:auto!important;height:auto!important;background:none!important;color:#A67C37!important;font-family:Georgia,serif!important;font-size:13px!important;letter-spacing:.6em!important;text-align:center!important;margin:12px auto 0!important}
-.mainHeader .brandCopy .sub{display:block!important;font-family:'Cinzel',Georgia,'Times New Roman',serif!important;font-variant:small-caps!important;font-size:13px!important;letter-spacing:.32em!important;color:#7C5A20!important;margin:10px auto 0!important;max-width:600px!important;text-align:center!important}
-.mainHeader .brandCopy .eyebrow{display:none!important}
-.mainHeader .brand .logo,.logo.gramophoneLogo{border-color:#A67C37!important}
-/* ---------- herói: moldura dupla, gramofone INTEIRO como gravura ---------- */
-body.moabDashboardHome .heroVinyl{background:#FAF7F0!important;border:2px solid #A67C37!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 14px 34px rgba(43,27,18,.14)!important;grid-template-columns:1fr!important;text-align:center!important}
-body.moabDashboardHome .heroVinyl:before{background:radial-gradient(circle,rgba(166,124,55,.16),transparent 65%)!important}
-body.moabDashboardHome .heroVinyl::after{content:"✦ ✦ ✦"!important;display:block!important;text-align:center!important;color:#A67C37!important;font-family:Georgia,serif!important;font-size:13px!important;letter-spacing:.6em!important;margin-top:24px!important}
-/* O gramofone INTEIRO: nada de círculo (cortava a corneta e a base).
-   background-size:contain + origin:content-box mostram a foto completa
-   dentro do respiro de 14px de pergaminho claro; moldura dupla dourada
-   fina (borda 2px + anel interno suave) como a "hero-imagem" do exemplo.
-   aspect-ratio 13/12 = 520:480, as dimensões reais da logo. */
-body.moabDashboardHome .heroVinyl .heroDisc{display:block!important;width:min(460px,92%)!important;aspect-ratio:13/12!important;height:auto!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-origin:content-box!important;background-color:#FAF7F0!important;border:2px solid #A67C37!important;border-radius:6px!important;outline:none!important;padding:14px!important;box-shadow:0 18px 40px rgba(43,27,18,.28),inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2!important;animation:none!important;margin:0 auto 24px!important}
-body.moabDashboardHome .heroVinyl .heroDisc .heroGroove,body.moabDashboardHome .heroVinyl .heroDisc .heroLabel,body.moabDashboardHome .heroVinyl .heroDisc .heroHole{display:none!important}
-body.moabDashboardHome .heroVinyl .heroCopy{text-align:center!important;padding:0!important;max-width:680px!important;margin:0 auto!important}
-.heroVinyl .heroKicker{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;font-size:11px!important;letter-spacing:.24em!important;color:#7C5A20!important}
-.heroVinyl .heroCopy h2{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;color:#2B1B12!important;text-shadow:none!important}
-.heroVinyl .heroCopy h2 em{font-family:'Playfair Display',Georgia,serif!important;font-style:italic!important;font-weight:700!important;color:#7C5A20!important}
-.heroVinyl .heroCopy p{font-family:'Lora',Georgia,serif!important;font-size:16px!important;line-height:1.55!important;color:#2B1B12!important;max-width:none!important}
-.heroCount{font-family:'Playfair Display',Georgia,serif!important;font-weight:700!important;color:#7C5A20!important}
-.heroTagline{font-family:'Lora',Georgia,serif!important;font-style:italic!important;font-size:17px!important;color:#2B1B12!important}
-.heroMetrics span{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#5C3A21!important}
-.heroMetrics b{color:#2B1B12!important}
-.heroVinyl .heroBadge{background:#F4EFE6!important;border:1px solid #A67C37!important;color:#2B1B12!important}
-.heroVinyl .heroBadge span{color:#7C5A20!important}
-.heroVinyl .heroBadge strong{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
-.heroVinyl .heroBadge small{color:#5C3A21!important}
-/* ---------- cartões: pergaminho claro, borda suave, filete dourado ---------- */
-#moabHomeDashboard .moabDashCard,.moabDashCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important;border-left:3px solid #A67C37!important;box-shadow:0 8px 20px rgba(43,27,18,.10)!important;color:#2B1B12!important}
-#moabHomeDashboard .moabDashCard .ico,.moabDashCard .ico{color:#A67C37!important}
-#moabHomeDashboard .moabDashCard b,.moabDashCard b{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;font-size:20px!important;letter-spacing:.02em!important;color:#2B1B12!important}
-#moabHomeDashboard .moabDashCard small,.moabDashCard small{display:block!important;font-family:'Lora',Georgia,serif!important;font-style:italic!important;font-size:13px!important;line-height:1.5!important;color:#5C3A21!important;margin-top:6px!important}
-.moabDashCard::after{background:#F4EFE6!important;color:#7C5A20!important;border:1px solid #D6C7B2!important}
-#moabHomeDashboard .moabDashCard:hover,.moabDashCard:hover{border-color:#A67C37!important;box-shadow:0 14px 28px rgba(43,27,18,.16)!important}
-#moabHomeDashboard .moabDashCard.loginGold{background:#FAF7F0!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important}
-.moabDashCard.blue,.moabDashCard.purple{background:#FAF7F0!important}
-/* ---------- busca ---------- */
-#moabHomeSearch .moabSearchCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important;box-shadow:0 8px 20px rgba(43,27,18,.10)!important}
-#moabHomeSearch .moabSearchEyebrow{font-family:'Cinzel',Georgia,serif!important;color:#7C5A20!important}
-#moabHomeSearch .moabSearchTitle{font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;color:#2B1B12!important}
-#moabHomeSearch .moabSearchSub{font-family:'Lora',Georgia,serif!important;color:#5C3A21!important}
-#moabHomeSearch .moabSearchInput{background:#FFFFFF!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
-#moabHomeSearch .moabSearchInput::placeholder{color:#7A6A52!important}
-#moabHomeSearch .moabSearchInput:focus{border-color:#A67C37!important;box-shadow:0 0 0 3px rgba(166,124,55,.22)!important;outline:none!important}
-#moabHomeSearch .moabAllBtn{background:transparent!important;border:1px solid #A67C37!important;color:#2B1B12!important;font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;letter-spacing:.06em!important}
+
 .moabPublicAccessNote{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#5C3A21!important}
 .moabPublicAccessNote b{color:#2B1B12!important}
-/* ---------- botões clássicos: placa de metal gravada (mogno + pergaminho + ouro) ---------- */
+                                                                                                
 .btn{background:#FAF7F0!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
 .btn:hover{border-color:#A67C37!important}
-.btn.primary,.moabNavBtn.primary,#moabInstallBtn,#moabHomeSearch .moabSearchBtn{background:#2B1B12!important;color:#F4EFE6!important;border:1px solid #A67C37!important;font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;letter-spacing:.05em!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.22)!important}
-.btn.primary:hover,.moabNavBtn.primary:hover,#moabInstallBtn:hover,#moabHomeSearch .moabSearchBtn:hover{background:#3A2415!important}
+.btn.primary{background:#2B1B12!important;color:#F4EFE6!important;border:1px solid #A67C37!important;font-family:'Cinzel',Georgia,serif!important;font-weight:700!important;letter-spacing:.05em!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.22)!important}
+.btn.primary:hover{background:#3A2415!important}
 .small{background:#F4EFE6!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
-.moabInstallHint{background:#F4EFE6!important;border:1px solid #D6C7B2!important}
-.moabInstallHint b{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
-.moabInstallHint small{font-family:'Lora',Georgia,serif!important;color:#5C3A21!important}
+
 .tab{background:#FAF7F0!important;color:#5C3A21!important;border:1px solid #D6C7B2!important}
 .tab.active{background:#2B1B12!important;color:#F4EFE6!important;border-color:#A67C37!important}
 .moodBtn{background:#FAF7F0!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
 .moodBtn:hover{border-color:#A67C37!important}
 .techTabs button{background:#FAF7F0!important;border:1px solid #D6C7B2!important;color:#2B1B12!important}
 .techTabs button.active{background:#2B1B12!important;color:#F4EFE6!important;border-color:#A67C37!important}
-/* ---------- menu inferior / trilho ---------- */
-#moabHomeRail{background:rgba(250,247,240,.98)!important;border:1px solid #D6C7B2!important;box-shadow:0 10px 30px rgba(43,27,18,.18)!important}
-#moabHomeRail .railBtn{color:#2B1B12!important}
-#moabHomeRail .railBtn small{color:#5C3A21!important}
-#moabHomeRail .railBtn.primary{color:#7C5A20!important;border-color:#A67C37!important}
-#moabHomeRail .railLogo,#moabHomeRail .railBrand{color:#2B1B12!important}
-/* ---------- Disco do Dia: destaque com moldura dupla ---------- */
-.moabDiscoDia{background:#FAF7F0!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 10px 26px rgba(43,27,18,.12)!important}
-.moabDiscoDia .ddEyebrow{font-family:'Cinzel',Georgia,serif!important;color:#7C5A20!important}
-.moabDiscoDia h3{font-family:'Cinzel',Georgia,serif!important;color:#2B1B12!important}
-.moabDiscoDia p{font-family:'Lora',Georgia,serif!important;color:#2B1B12!important}
-.moabDiscoDia .ddMotivo{font-family:'Lora',Georgia,serif!important;color:#5C3A21!important;font-style:italic!important}
-/* ---------- grade de discos: capas em moldura escura quente (o disco é preto) ---------- */
+
 .card{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
 .cover{background:#241A12!important}
 .card .artist{font-family:'Lora',Georgia,serif!important;font-weight:700!important;color:#2B1B12!important}
@@ -3446,7 +2799,7 @@ body.moabDashboardHome .heroVinyl .heroCopy{text-align:center!important;padding:
 .detailCover{border:1px solid #D6C7B2!important;background:#241A12!important}
 .listenCard{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
 .listenCard .miniCover{background:#241A12!important}
-/* ---------- painéis, estatísticas, formulários, modais ---------- */
+                                                                      
 .panel{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
 .stat{background:#FAF7F0!important;border:1px solid #D6C7B2!important}
 .stat b{font-family:'Playfair Display',Georgia,serif!important;color:#2B1B12!important}
@@ -3506,17 +2859,13 @@ body.moabDashboardHome .heroVinyl .heroCopy{text-align:center!important;padding:
 .creditsLarge h3{color:#2B1B12!important}
 .creditsLarge p{color:#5C3A21!important}
 .creditsLarge b{color:#7C5A20!important}
-/* ---------- alto contraste: restaura o modo de acessibilidade ----------
-   (meu bloco redefine :root depois da regra original; sem isto o modo
-   seria sobrescrito pelo pergaminho.) */
+                                                                                                                                                                                           
 body.highContrast{--bg:#000;--panel:#000;--panel2:#111;--line:#fff;--text:#fff;--muted:#eee;--accent:#ffeb3b}
-body.highContrast,body.highContrast .panel,body.highContrast .card,body.highContrast .sheet,body.highContrast .stat,body.highContrast #moabHomeDashboard .moabDashCard,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast .moabDiscoDia,body.highContrast .field input,body.highContrast .field select,body.highContrast .field textarea,body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
-body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroCount,body.highContrast .mainHeader .brandCopy .sub,body.highContrast .heroVinyl .heroCopy h2{color:#ffeb3b!important;text-shadow:none!important}
-body.highContrast .heroTagline,body.highContrast .heroCopy p,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast #moabHomeDashboard .moabDashCard small,body.highContrast .moabSearchTitle,body.highContrast .stat b{color:#fff!important}
-body.highContrast .btn.primary,body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast .tab.active{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
-body.highContrast .heroVinyl .heroDisc{border-color:#ffeb3b!important;box-shadow:none!important}
-body.highContrast #moabHomeRail{background:#000!important;border-color:#fff!important}
-body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
+body.highContrast, body.highContrast .panel, body.highContrast .card, body.highContrast .sheet, body.highContrast .stat, body.highContrast .field input, body.highContrast .field select, body.highContrast .field textarea{background:#000!important;color:#fff!important;border-color:#fff!important}
+
+body.highContrast .stat b{color:#fff!important}
+body.highContrast .btn.primary, body.highContrast .tab.active{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
+
 }
 </style>
 <style id="moab-cabecalho-v1">
@@ -3572,67 +2921,13 @@ body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBt
    comportamento foi alterado. Tudo dentro de @media screen para não
    tocar o catálogo impresso (A4). */
 @media screen{
-/* ---------- 1. cabeçalho CLARO no modo painel ---------- */
-body.moabDashboardHome .mainHeader{margin:0!important;padding:20px 22px 10px!important;background:#FAF7F0!important;border:2px solid #A67C37!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;box-shadow:inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2,0 10px 30px rgba(43,27,18,.12)!important}
-/* ---------- 3. sem o logo pequeno no cabeçalho ---------- */
-.mainHeader .brand .logo.gramophoneLogo{display:none!important}
-.mainHeader .brand{gap:4px!important}
-/* ---------- 2. herói fundido ao cabeçalho, sem vão ---------- */
-body.moabDashboardHome .heroVinyl{margin:0 0 16px!important;padding:14px 26px 22px!important}
-body.moabDashboardHome .moabInstallHint{margin:10px 0 6px!important}
-.mainHeader .brandCopy h1::after{margin:8px auto 0!important}
-#moabNetworkBadge{margin-top:4px!important;color:#5C3A21!important;font-size:12px!important}
-.moabInstallHint{background:#EFE4CB!important;border:1px solid #A67C37!important}
-.moabInstallHint b{color:#2B1B12!important}
-.moabInstallHint small{color:#5C3A21!important}
-/* ---------- contraste: nenhum texto em dourado ---------- */
-.mainHeader .brandCopy .sub{color:#2B1B12!important}
-.heroVinyl .heroKicker{color:#2B1B12!important}
-.heroVinyl .heroCopy h2 em{color:#2B1B12!important}
-.heroCount{color:#2B1B12!important}
+
 .titleLink{color:#2B1B12!important}
-#moabHomeSearch .moabSearchEyebrow{color:#2B1B12!important}
-.moabDashCard::after{color:#2B1B12!important}
-#moabHomeRail .railBtn.primary{color:#2B1B12!important}
-.moabDiscoDia .ddEyebrow{color:#2B1B12!important}
+
 .field label{color:#2B1B12!important}
 .chip.warn{color:#2B1B12!important}
 .creditsLarge b{color:#2B1B12!important}
-#moabHomeDashboard .moabDashCard .ico,.moabDashCard .ico{color:#7C5A20!important}
-/* ---------- cartões com definição: tom mais profundo + borda dourada ---------- */
-#moabHomeDashboard .moabDashCard,.moabDashCard{background:#EFE4CB!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:0 8px 20px rgba(43,27,18,.10)!important}
-#moabHomeDashboard .moabDashCard.loginGold{background:#EFE4CB!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important}
-#moabHomeSearch .moabSearchCard{background:#EFE4CB!important;border:1px solid #A67C37!important}
-.moabDiscoDia{background:#EFE4CB!important}
-/* ---------- 4. rótulos do trilho sem hífen, numa linha só ---------- */
-#moabHomeRail .railBtn small{font-size:6.5px!important;line-height:1.15!important;white-space:nowrap!important;hyphens:manual!important;overflow-wrap:normal!important;letter-spacing:0!important}
-#moabHomeRail .railBtn{padding:4px 1px!important}
-/* ---------- CLÁSSICO (norte do Moab: atemporal, contido, sem enfeite) ----------
-   Elegância pela sobriedade — o que era enfeite demais, simplifica:
-   - o segundo divisor "✦ ✦ ✦" ao fim do herói duplicava o que já está
-     sob o título: sai (fica só um, sob o título);
-   - o círculo decorativo dourado no canto do cabeçalho (regra antiga)
-     era um resto solto: sai;
-   - o brilho radial dourado atrás do gramofone era efeito: sai, a
-     gravura se basta sozinha emoldurada;
-   - a sombra do quadro do gramofone suaviza (o filete duplo clássico
-     fica);
-   - o botão de busca perde o emoji 🔎 e vira só "Pesquisar" em Cinzel
-     (só acima de 560px: abaixo disso ele continua sendo só o ícone ⌕,
-     como já era). */
-body.moabDashboardHome .heroVinyl::after{display:none!important}
-.mainHeader:after{display:none!important}
-body.moabDashboardHome .heroVinyl:before{background:none!important}
-body.moabDashboardHome .heroVinyl .heroDisc{box-shadow:0 10px 24px rgba(43,27,18,.18),inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2!important}
-@media(min-width:561px){
-#moabHomeSearch .moabSearchBtn{font-size:0!important}
-#moabHomeSearch .moabSearchBtn::after{content:"Pesquisar"!important;font-family:'Cinzel',Georgia,serif!important;font-size:15px!important;font-weight:700!important;letter-spacing:.06em!important}
-}
-/* ---------- alto contraste: restaura o modo de acessibilidade ---------- */
-body.highContrast .mainHeader,body.highContrast .heroVinyl,body.highContrast #moabHomeDashboard .moabDashCard,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast .moabDiscoDia{background:#000!important;color:#fff!important;border-color:#fff!important}
-body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroCount,body.highContrast .mainHeader .brandCopy .sub,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .moabSearchTitle{color:#ffeb3b!important}
-body.highContrast #moabHomeRail{background:#000!important;border-color:#fff!important}
-body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
+
 }
 </style>
 <style id="moab-classico-v1">
@@ -3665,145 +2960,18 @@ body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBt
    comportamento foi alterado. Tudo dentro de @media screen para não
    tocar o catálogo impresso (A4). */
 @media screen{
-/* ---------- 1. pergaminho antigo: vinheta + marcas do tempo ---------- */
-body{background:radial-gradient(ellipse 120% 90% at 50% 42%,rgba(0,0,0,0) 58%,rgba(90,58,33,.10) 100%),radial-gradient(420px 220px at 8% 6%,rgba(120,85,40,.06),transparent 70%),radial-gradient(380px 200px at 92% 18%,rgba(96,58,28,.06),transparent 70%),radial-gradient(90px 60px at 4% 88%,rgba(60,35,15,.07),transparent 70%),radial-gradient(70px 50px at 96% 82%,rgba(60,35,15,.06),transparent 70%),radial-gradient(560px 300px at 50% 100%,rgba(90,58,33,.07),transparent 70%),linear-gradient(180deg,#F4EFE6,#EFE7D3 60%,#F4EFE6)!important;background-attachment:fixed!important}
-/* ---------- 2. tábuas de mogno lustrado: cartões ---------- */
-#moabHomeDashboard .moabDashCard,.moabDashCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
-#moabHomeDashboard .moabDashCard.loginGold{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important}
-#moabHomeDashboard .moabDashCard:hover,.moabDashCard:hover{border-color:#C9A86A!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.22),0 14px 28px rgba(43,27,18,.28)!important}
-/* ---------- 4. títulos em bronze gravado + 3. texto claro sobre o mogno ---------- */
-#moabHomeDashboard .moabDashCard b,.moabDashCard b{color:#C9A86A!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.14)!important}
-#moabHomeDashboard .moabDashCard small,.moabDashCard small{color:#EFE6D2!important}
-#moabHomeDashboard .moabDashCard .ico,.moabDashCard .ico{color:#C9A86A!important}
-.moabDashCard::after{background:#2B1B12!important;color:#F4EFE6!important;border:1px solid #A67C37!important}
-/* ---------- Disco do Dia: também tábua de mogno ---------- */
-.moabDiscoDia{background:linear-gradient(180deg,#3A2415,#2B1B12 60%,#241610)!important;border:2px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),inset 0 0 0 3px #2B1B12,inset 0 0 0 4px #A67C37,0 10px 26px rgba(43,27,18,.22)!important}
-.moabDiscoDia .ddEyebrow{color:#C9A86A!important}
-.moabDiscoDia h3{color:#C9A86A!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.14)!important}
-.moabDiscoDia p{color:#F4EFE6!important}
-.moabDiscoDia .ddMotivo{color:#EFE6D2!important}
-/* ---------- 2. botões principais: tábuas de mogno lustrado ---------- */
-.btn.primary,.moabNavBtn.primary,#moabInstallBtn,#moabHomeSearch .moabSearchBtn{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;color:#F4EFE6!important;border:1px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.20)!important}
-.btn.primary:hover,.moabNavBtn.primary:hover,#moabInstallBtn:hover,#moabHomeSearch .moabSearchBtn:hover{background:linear-gradient(180deg,#4A2E1A,#33200F)!important}
-#moabHomeSearch .moabAllBtn{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;color:#F4EFE6!important;border:1px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.20)!important}
-/* ---------- alto contraste: restaura o modo de acessibilidade ---------- */
-body.highContrast,body.highContrast .panel,body.highContrast .card,body.highContrast .sheet,body.highContrast .stat,body.highContrast #moabHomeDashboard .moabDashCard,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast .moabDiscoDia,body.highContrast .field input,body.highContrast .field select,body.highContrast .field textarea,body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .heroCount,body.highContrast .mainHeader .brandCopy h1,body.highContrast .mainHeader .brandCopy .sub,body.highContrast .heroVinyl .heroCopy h2{color:#ffeb3b!important;text-shadow:none!important}
-body.highContrast #moabHomeDashboard .moabDashCard small,body.highContrast .moabDiscoDia p,body.highContrast .moabDiscoDia .ddMotivo{color:#fff!important}
-body.highContrast .btn.primary,body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast #moabHomeSearch .moabAllBtn,body.highContrast .tab.active{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
+
+.btn.primary{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;color:#F4EFE6!important;border:1px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.20)!important}
+.btn.primary:hover{background:linear-gradient(180deg,#4A2E1A,#33200F)!important}
+
+body.highContrast, body.highContrast .panel, body.highContrast .card, body.highContrast .sheet, body.highContrast .stat, body.highContrast .field input, body.highContrast .field select, body.highContrast .field textarea{background:#000!important;color:#fff!important;border-color:#fff!important}
+
+body.highContrast .btn.primary, body.highContrast .tab.active{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
 }
 </style>
 
 <style id="moab-espirito-v1">
-/* V16.23 — ESPÍRITO (a correção de verdade; o Moab não gostou da V16.22).
-   Diagnóstico honesto, visto no print do celular dele (7:40): a página
-   estava CLARA DEMAIS — quase branca, doía os olhos. O pergaminho da
-   V16.22 era um bege claro e plano (vinheta alfa 0,06–0,10, invisível),
-   o cartão "Leve o acervo no bolso" continuava CLARO (a V16.20 o tinha
-   deixado em #EFE4CB e a V16.22 não o tocou) e os títulos em bronze
-   eram marrom chapado, não metal. O espírito pedido — antigo, clássico,
-   erudito — não chegava. A correção: a página é uma SALA DE MADEIRA
-   ESCURA E QUENTE (biblioteca antiga, salão de fonógrafo); o pergaminho
-   é só o papel sobre a mesa.
-   1. PERGAMINHO VISIVELMENTE ENVELHECIDO: base mais quente e mais
-      profunda (#EFE0BC/#E9D8B0, nunca bege claro e plano), vinheta quente
-      forte nas bordas (até 0,30 nos cantos), manchas de idade visíveis
-      (alfa 0,07–0,18) e beiradas levemente chamuscadas. Lê como papel
-      antigo à primeira vista; o centro, onde se lê, fica limpo.
-   2. TÁBUAS DE MOGNO NA PRIMEIRA TELA: o cartão de instalar, o cartão
-      de busca e os cartões da tela inicial são tábuas de mogno polido
-      (gradiente #3A2415 → #2B1B12, brilho de verniz, filete dourado),
-      texto claro sobre a madeira. A madeira escura DOMINA a primeira
-      tela; o claro fica só para o papel. O trilho inferior também vira
-      mogno. Os botões sobre a madeira viram PLACAS DE BRONZE (latão
-      com texto escuro) — metal gravado, não madeira sobre madeira.
-   3. TÍTULOS EM BRONZE QUE LEEM COMO METAL: gradiente de bronze
-      (brilho claro no topo, bronze escuro na base) + relevo de sombra,
-      como letra cortada em placa de metal. Sobre o mogno o gradiente
-      vai do claro ao escuro (11,8:1 a 5,0:1); sobre o pergaminho o
-      gradiente é pesado para o bronze escuro, porque bronze claro sobre
-      pergaminho não passa (o #C9A86A dá só 1,56:1). O corpo das letras
-      sobre pergaminho fica em #8A6D2B–#6B4E1A (3,36–4,5:1, texto grande
-      AA = 3:1); o brilho superior é só o filete de luz do metal.
-      Regra de segurança: o gradiente só aplica dentro de @supports
-      (background-clip:text); fora dele o título fica em bronze sólido
-      #8A6D2B (3,36:1) — nunca some. E o -webkit-text-fill-color dos
-      filhos (ornamento ✦, tagline em itálico) é restaurado
-      explicitamente, para o gradiente não apagar nada.
-   4. FUSÃO cabeçalho/herói: margem zero dos dois lados (o vão que
-      restava some) e herói em pergaminho mais profundo.
-   Contraste medido por cálculo (WCAG): bronze #C9A86A 7,33:1 no mogno
-   (7,76:1 no mogno mais escuro #241610); creme #EFE6D2 13,34:1 no mogno;
-   #8A6D2B 3,36:1 no pergaminho do cabeçalho e 3,73:1 no pergaminho do
-   herói (texto grande AA); #7C5A20 4,33:1 / 4,81:1; mogno #2B1B12
-   12,19:1 no pergaminho mais profundo; madeira #5C3A21 7,43:1; texto
-   escuro #2B1B12 sobre placa de bronze #B08D3E 5,0:1. Tudo AA.
-   Só aparência; nenhuma estrutura, dado, texto de função ou
-   comportamento foi alterado. Tudo dentro de @media screen para não
-   tocar o catálogo impresso (A4). */
-@media screen{
-/* ---------- 1. pergaminho VISIVELMENTE envelhecido ---------- */
-body{background:radial-gradient(ellipse 130% 100% at 50% 40%,rgba(0,0,0,0) 46%,rgba(96,58,28,.16) 78%,rgba(58,32,12,.30) 100%),radial-gradient(480px 260px at 6% 4%,rgba(122,84,38,.14),transparent 70%),radial-gradient(420px 240px at 94% 14%,rgba(96,58,28,.13),transparent 70%),radial-gradient(200px 140px at 2% 92%,rgba(58,32,12,.18),transparent 70%),radial-gradient(180px 130px at 98% 88%,rgba(58,32,12,.16),transparent 70%),radial-gradient(700px 380px at 50% 108%,rgba(96,58,28,.12),transparent 70%),radial-gradient(120px 90px at 22% 55%,rgba(122,84,38,.07),transparent 70%),radial-gradient(90px 70px at 78% 62%,rgba(96,58,28,.07),transparent 70%),linear-gradient(180deg,#EFE0BC,#E9D8B0 55%,#EFE0BC)!important;background-attachment:fixed!important}
-/* ---------- 2. cabeçalho: pergaminho mais profundo ---------- */
-.mainHeader{background:linear-gradient(180deg,#E6D8B4,#DCC79C)!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 10px 30px rgba(43,27,18,.12)!important}
-body.moabDashboardHome .mainHeader{border-bottom:0!important;border-radius:22px 22px 0 0!important;margin-bottom:0!important}
-/* ---------- 3. título do app em bronze metal (sobre pergaminho) ---------- */
-.mainHeader .brandCopy h1{color:#8A6D2B!important}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-.mainHeader .brandCopy h1{background:linear-gradient(180deg,#D9BE7A 0%,#B08D3E 15%,#8A6D2B 45%,#6B4E1A 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(43,27,18,.55),0 -1px 0 rgba(255,248,225,.45)!important}
-}
-.mainHeader .brandCopy h1::after{-webkit-text-fill-color:#A67C37!important}
-/* ---------- 4. fusão cabeçalho/herói: sem vão ---------- */
-body.moabDashboardHome .heroVinyl{margin-top:0!important}
-.mainHeader + .heroVinyl{margin-top:0!important}
-body.moabDashboardHome .heroVinyl{background:linear-gradient(180deg,#EFE0BC,#E9D8B0)!important;border:2px solid #A67C37!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.14)!important}
-/* ---------- 3b. contagem "685 discos" em bronze metal (texto grande) ---------- */
-.heroCount{color:#8A6D2B!important}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-.heroCount,.heroVinyl .heroCopy h2{background:linear-gradient(180deg,#D9BE7A 0%,#B08D3E 15%,#8A6D2B 45%,#6B4E1A 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(43,27,18,.55),0 -1px 0 rgba(255,248,225,.45)!important}
-}
-.heroVinyl .heroCopy h2 em{-webkit-text-fill-color:#2B1B12!important;color:#2B1B12!important}
-/* ---------- 2b. cartão de instalar: tábua de mogno lustrado ---------- */
-.moabInstallHint{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
-.moabInstallHint b{color:#C9A86A!important}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-.moabInstallHint b{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
-}
-.moabInstallHint small{color:#EFE6D2!important}
-/* ---------- 2c. botão de instalar: placa de bronze ---------- */
-#moabInstallBtn{background:linear-gradient(180deg,#D9BE7A,#B08D3E 55%,#A67C37)!important;color:#2B1B12!important;border:1px solid #7C5A20!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.55),0 4px 12px rgba(0,0,0,.35)!important}
-#moabInstallBtn.waiting{opacity:.75!important}
-/* ---------- 2d. cartão de busca: tábua de mogno lustrado ---------- */
-#moabHomeSearch .moabSearchCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important}
-#moabHomeSearch .moabSearchEyebrow{color:#C9A86A!important}
-#moabHomeSearch .moabSearchSub{color:#EFE6D2!important}
-#moabHomeSearch .moabSearchInput{background:#F4EFE6!important;color:#2B1B12!important;border:1px solid #A67C37!important}
-#moabHomeSearch .moabSearchInput::placeholder{color:#7A6A52!important}
-#moabHomeSearch .moabSearchTitle{color:#C9A86A!important}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-#moabHomeSearch .moabSearchTitle{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
-}
-/* ---------- 2e. botões da busca: placas de bronze ---------- */
-#moabHomeSearch .moabSearchBtn,#moabHomeSearch .moabAllBtn{background:linear-gradient(180deg,#D9BE7A,#B08D3E 55%,#A67C37)!important;color:#2B1B12!important;border:1px solid #7C5A20!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.55),0 4px 12px rgba(0,0,0,.35)!important}
-/* ---------- 3c. títulos dos cartões e do Disco do Dia: bronze metal ---------- */
-#moabHomeDashboard .moabDashCard b,.moabDashCard b{color:#C9A86A!important}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-#moabHomeDashboard .moabDashCard b,.moabDashCard b{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
-.moabDiscoDia h3{background:linear-gradient(180deg,#F2E3B0 0%,#D9BE7A 30%,#C9A86A 55%,#A67C37 80%,#8A6D2B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
-}
-/* ---------- 2f. trilho inferior: mogno lustrado ---------- */
-#moabHomeRail{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;border:1px solid #A67C37!important;box-shadow:0 -4px 18px rgba(43,27,18,.35)!important}
-#moabHomeRail .railBtn{color:#EFE6D2!important;background:transparent!important}
-#moabHomeRail .railBtn small{color:#EFE6D2!important}
-#moabHomeRail .railBtn.primary{background:linear-gradient(145deg,#4A3418,#2B1B12)!important;border-color:#A67C37!important;color:#C9A86A!important}
-#moabHomeRail .railBtn.primary small{color:#C9A86A!important}
-/* ---------- alto contraste: restaura o modo de acessibilidade ---------- */
-body.highContrast .moabInstallHint,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast #moabHomeRail,body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
-body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroCount,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeSearch .moabSearchTitle,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .moabInstallHint b{color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;background:none!important}
-body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast #moabHomeSearch .moabAllBtn{color:#000!important;background:#ffeb3b!important;border-color:#ffeb3b!important}
-body.highContrast #moabHomeRail .railBtn,body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
-body.highContrast .moabInstallHint small,body.highContrast #moabHomeSearch .moabSearchSub,body.highContrast #moabHomeRail .railBtn.primary,body.highContrast #moabHomeRail .railBtn.primary small{color:#fff!important}
-}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
 </style>
 <style id="moab-pergaminho-vivo-v1">
 /* V16.24 — PERGAMINHO VIVO (fechamento da V16.23, conferida em tela real).
@@ -3840,35 +3008,12 @@ body.highContrast .moabInstallHint small,body.highContrast #moabHomeSearch .moab
       escuros. Contraste AA mantido (creme 13,34:1 no mogno; bronze 7,33:1;
       mogno 12,19:1 no pergaminho mais profundo). Só aparência. */
 @media screen{
-/* ---------- A. pergaminho vivo: base mais quente + vinheta da viewport ---------- */
-html{background:#2B1B12!important}
-body{background:linear-gradient(180deg,#E7D2A4,#DCC491 55%,#E7D2A4)!important;background-attachment:scroll!important}
+
 body::before{content:""!important;position:fixed!important;inset:0!important;z-index:0!important;pointer-events:none!important;background:radial-gradient(ellipse 118% 88% at 50% 45%,rgba(0,0,0,0) 52%,rgba(96,58,28,.20) 82%,rgba(58,32,12,.38) 100%),radial-gradient(300px 200px at 8% 6%,rgba(122,84,38,.20),transparent 70%),radial-gradient(280px 190px at 92% 12%,rgba(96,58,28,.18),transparent 70%),radial-gradient(220px 160px at 4% 88%,rgba(58,32,12,.22),transparent 70%),radial-gradient(200px 150px at 96% 90%,rgba(58,32,12,.20),transparent 70%),radial-gradient(140px 100px at 30% 40%,rgba(122,84,38,.10),transparent 70%),radial-gradient(120px 90px at 70% 60%,rgba(96,58,28,.10),transparent 70%)!important}
 .app{position:relative!important;z-index:1!important}
-/* ---------- B. cabeçalho e herói envelhecidos (nada plano) ---------- */
-.mainHeader{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.16),transparent 60%),radial-gradient(220px 120px at 6% 90%,rgba(122,84,38,.18),transparent 70%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.30),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 10px 30px rgba(43,27,18,.18)!important}
-body.moabDashboardHome .mainHeader{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.16),transparent 60%),radial-gradient(220px 120px at 6% 90%,rgba(122,84,38,.18),transparent 70%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.30),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 10px 30px rgba(43,27,18,.18)!important}
-.heroVinyl{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.14),transparent 60%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.28),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.16)!important}
-body.moabDashboardHome .heroVinyl{background:radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.14),transparent 60%),linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;box-shadow:inset 0 0 60px rgba(96,58,28,.28),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.16)!important}
-/* ---------- C. fusão cabeçalho/herói — sem vão, com e sem a classe ---------- */
-.app > .mainHeader{margin-bottom:0!important;padding-bottom:10px!important}
-.mainHeader{margin-bottom:0!important}
-.mainHeader + .heroVinyl{margin-top:-2px!important;padding-top:10px!important;min-height:0!important}
-body.moabDashboardHome .mainHeader{margin-bottom:0!important;padding-bottom:10px!important}
-body.moabDashboardHome .heroVinyl{margin-top:-2px!important;padding-top:10px!important;min-height:0!important}
-.moabInstallHint{margin-bottom:0!important}
-body.moabDashboardHome .moabInstallHint{margin-bottom:0!important}
-.heroVinyl > *:first-child{margin-top:0!important}
-.heroVinyl > .heroDisc{margin-top:0!important}
-/* ---------- D. todos os cartões de atalho = tábuas de mogno ---------- */
-#moabHomeDashboard .moabDashCard,.moabDashCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
-#moabHomeDashboard .moabDashCard.blue,#moabHomeDashboard .moabDashCard.green,#moabHomeDashboard .moabDashCard.red,#moabHomeDashboard .moabDashCard.brown,#moabHomeDashboard .moabDashCard.purple,#moabHomeDashboard .moabDashCard.teal,#moabHomeDashboard .moabDashCard.loginGold,.moabDashCard.blue,.moabDashCard.green,.moabDashCard.red,.moabDashCard.brown,.moabDashCard.purple,.moabDashCard.teal,.moabDashCard.loginGold{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border-color:#A67C37!important;border-left-color:#A67C37!important;color:#F4EFE6!important}
-#moabHomeDashboard .moabDashCard small,.moabDashCard small{color:#EFE6D2!important}
-#moabHomeDashboard .moabDashCard .ico,.moabDashCard .ico{color:#C9A86A!important}
-/* ---------- alto contraste ---------- */
+
 body.highContrast::before{display:none!important}
-body.highContrast .mainHeader,body.highContrast .heroVinyl,body.highContrast #moabHomeDashboard .moabDashCard{background:#000!important;color:#fff!important;border-color:#fff!important}
-body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast #moabHomeDashboard .moabDashCard small{color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;background:none!important}
+
 }
 </style>
 <style id="moab-classico-v16-25">
@@ -3907,51 +3052,9 @@ body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroVinyl .heroCo
    contagem dinâmica, tagline, explicações, ícone de chave, contraste AA.
    Só apresentação — nenhum registro, chave ou função foi tocado. */
 @media screen{
-/* --- 3. ENVELHECIMENTO NAS SUPERFÍCIES VISÍVEIS --- */
-body{background:linear-gradient(180deg,#E7D2A4,#DCC491)!important}
-.app,.app{background:
- radial-gradient(520px 260px at 12% 90px,rgba(122,84,38,.24),transparent 70%),
- radial-gradient(460px 240px at 88% 380px,rgba(96,58,28,.20),transparent 70%),
- radial-gradient(620px 300px at 55% 820px,rgba(140,100,50,.14),transparent 70%),
- radial-gradient(700px 340px at 50% 0%,rgba(96,58,28,.10),transparent 65%),
- linear-gradient(180deg,#E9D8B0 0%,#E5D3A6 45%,#DCC491 100%)!important}
-.mainHeader,body.moabDashboardHome .mainHeader{background:
- radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.28),transparent 60%),
- radial-gradient(220px 120px at 6% 90%,rgba(122,84,38,.30),transparent 70%),
- radial-gradient(200px 110px at 92% 8%,rgba(96,58,28,.22),transparent 70%),
- radial-gradient(300px 160px at 50% 108%,rgba(58,32,12,.20),transparent 70%),
- linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;
- box-shadow:inset 0 0 60px rgba(96,58,28,.42),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183!important}
-.heroVinyl,body.moabDashboardHome .heroVinyl{background:
- radial-gradient(ellipse 120% 100% at 50% 0%,rgba(96,58,28,.26),transparent 60%),
- radial-gradient(240px 130px at 8% 4%,rgba(122,84,38,.26),transparent 70%),
- radial-gradient(220px 120px at 94% 20%,rgba(96,58,28,.20),transparent 70%),
- radial-gradient(340px 180px at 50% 108%,rgba(58,32,12,.18),transparent 70%),
- linear-gradient(180deg,#E2C896,#D3B87E 60%,#C9AC72)!important;
- box-shadow:inset 0 0 60px rgba(96,58,28,.40),inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 14px 34px rgba(43,27,18,.16)!important}
-/* --- 4. FUSÃO CABEÇALHO + HERÓI: UM BLOCO CONTÍNUO --- */
-.mainHeader,body.moabDashboardHome .mainHeader{margin:0!important;margin-bottom:0!important;padding-bottom:0!important;min-height:0!important;border-bottom:0!important}
-.mainHeader .brand,.mainHeader .brandCopy{margin-bottom:0!important;padding-bottom:0!important}
-#moabInstallHint{margin-bottom:0!important}
-#moabNetworkBadge{margin-bottom:0!important}
-.heroVinyl,body.moabDashboardHome .heroVinyl{margin:0!important;margin-top:-6px!important;padding:0 14px 22px!important;min-height:0!important;border-top:0!important;gap:18px!important}
-/* --- 5. GRAMOFONE INTEIRO, MAIOR, SEM NADA POR CIMA --- */
-.heroDisc,body.moabDashboardHome .heroVinyl .heroDisc{width:100%!important;max-width:520px!important;aspect-ratio:13/12!important;height:auto!important;padding:10px!important;background-color:#F4EFE6!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-origin:content-box!important;border:2px solid #A67C37!important;border-radius:6px!important;box-shadow:inset 0 0 0 3px #F4EFE6,inset 0 0 0 4px #A67C37,0 10px 26px rgba(43,27,18,.20)!important;margin:0 auto!important}
-.heroDisc>.heroGroove,.heroDisc>.heroLabel,.heroDisc>.heroHole,.heroDisc::before,.heroDisc::after{display:none!important}
-/* --- 1. LETRAS MAIORES (clássico, mas visível) --- */
-.moabDashCard small{font-size:15px!important;line-height:1.5!important}
-.moabDashCard b{font-size:21px!important}
-.heroCopy p{font-size:17px!important;line-height:1.55!important}
-.heroCopy p .heroTagline{font-size:17px!important;line-height:1.55!important}
-.mainHeader .brandCopy .sub{font-size:14px!important;letter-spacing:.22em!important}
-.moabInstallHint b{font-size:17px!important}
-.moabInstallHint small{font-size:14px!important;line-height:1.55!important}
-#moabHomeRail .railBtn small{font-size:9px!important;line-height:1.25!important;white-space:normal!important;hyphens:none!important;overflow-wrap:break-word!important}
-.moabDiscoDia p{font-size:15px!important;line-height:1.6!important}
-.moabDiscoDia .ddMotivo{font-size:15px!important;line-height:1.6!important}
-.moabDiscoDia .ddEyebrow{font-size:13px!important}
+
 .moabManagerSheet small,.moabCloudSheet small{font-size:14px!important;line-height:1.45!important}
-/* --- 2. MODAIS NO MESMO CLIMA QUENTE E ESCURO --- */
+                                                      
 .modal{background:rgba(20,12,6,.78)!important}
 .modal .sheet{background:linear-gradient(160deg,#E7D6AC,#D9C08C 70%,#CDB27E)!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 -20px 70px rgba(0,0,0,.5)!important;color:#2B1B12!important;font-size:17px!important;line-height:1.55!important}
 .modal .sheet h2{color:#2B1B12!important;font-size:22px!important}
@@ -3960,9 +3063,9 @@ body{background:linear-gradient(180deg,#E7D2A4,#DCC491)!important}
 .modal .sheet .acervoInfoBtn{background:linear-gradient(135deg,#3A2415,#2B1B12)!important;border:1px solid rgba(201,168,106,.65)!important;color:#F2E6CF!important}
 .modal .sheet .acervoInfoBtn b{color:#C9A86A!important;font-size:21px!important}
 .modal .sheet .acervoInfoBtn small{color:#E3D3AE!important;font-size:16px!important;line-height:1.45!important}
-.modal .sheet .techNote{color:#2B1B12!important;font-size:17px!important;line-height:1.6!important;background:rgba(220,196,145,.55)!important;border:1px solid #C9B18A!important;border-radius:10px!important;padding:14px!important}
+
 .modal .sheet .field label{color:#2B1B12!important;font-size:16px!important}
-.modal .sheet .btn{font-size:16px!important;min-height:48px!important}
+
 .modal .sheet .detailGrid,.modal .sheet .infoTable{font-size:16px!important}
 }
 </style>
@@ -3976,45 +3079,14 @@ body{background:linear-gradient(180deg,#E7D2A4,#DCC491)!important}
    lamparina. A sala vira madeira escura; o pergaminho vira o PAPEL dentro dela
    (rótulos, molduras, a placa do "685 discos", o campo de busca, a ficha).
    Sobre o escuro, a luz quente e o envelhecimento finalmente aparecem. */
-/* 1 — A sala: madeira escura e quente, luz de lamparina vinda de cima, cantos escuros */
-html{background:#160D07!important}
-body{background:radial-gradient(ellipse 130% 55% at 50% 0%,rgba(224,178,94,.22),rgba(224,178,94,0) 62%),radial-gradient(ellipse 150% 110% at 50% 55%,rgba(0,0,0,0) 52%,rgba(0,0,0,.45) 100%),repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 2px,rgba(0,0,0,0) 2px 110px),linear-gradient(180deg,#2B1A0D,#1E120A 45%,#150C06)!important;background-color:#1E120A!important}
-.app{background:transparent!important;padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}
-/* 2 — Cabeçalho e herói: UM SÓ bloco de madeira, sem borda clara entre eles.
-   O vão de ~275px medido em tela não tinha elemento nem margem que o explicasse
-   (o CSS já dizia margin-top:-6px); com o mesmo fundo escuro dos dois lados,
-   qualquer espaço restante lê como madeira, nunca como faixa bege. */
-.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{margin:0!important;margin-bottom:0!important;padding:20px 20px 0!important;min-height:0!important;border:2px solid #8A6D2B!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;background:linear-gradient(180deg,#2E1E10,#241608 65%,#1E120A)!important;box-shadow:none!important}
-.app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{margin:0 0 16px!important;margin-top:0!important;padding:0 14px 22px!important;min-height:0!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;background:linear-gradient(180deg,#1E120A,#1A0E08 70%,#160D07)!important;box-shadow:none!important;grid-template-columns:1fr!important;align-items:start!important;gap:18px!important;scroll-margin-bottom:120px!important}
-.heroVinyl>*:first-child{margin-top:0!important}
-.heroVinyl>.heroDisc{margin-top:0!important}
-.mainHeader .sub{color:#D9C39A!important;font-size:14px!important}
-.mainHeader .eyebrow{color:#C9A86A!important}
-#moabNetworkBadge{color:#D9C39A!important}
-.moabInstallHint small{font-size:15px!important;line-height:1.55!important}
-/* 3 — Gramofone inteiro e cabendo na tela: altura limitada, largura automática, centrado.
-   Antes renderizava 763x718px e só 473px cabiam na primeira tela. */
-.heroVinyl .heroDisc,.heroDisc{width:auto!important;max-width:min(520px,100%)!important;max-height:46vh!important;aspect-ratio:13/12!important;height:auto!important;margin:0 auto!important;padding:10px!important;background-color:#F4EFE6!important}
-/* A placa do "685 discos": PAPEL pergaminho com bronze escuro gravado (5,30:1, AA).
-   O título "VINIL DO MEU PREZADO" continua bronze metálico em gradiente sobre a madeira. */
-body.moabDashboardHome .heroVinyl .heroCopy h2,.heroVinyl .heroCopy h2{display:inline-block!important;background:linear-gradient(180deg,#F2E8D2,#E4D2A8)!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#6B4E1A!important;color:#6B4E1A!important;text-shadow:0 1px 0 rgba(255,248,225,.75)!important;border:1px solid #A67C37!important;border-radius:12px!important;padding:12px 24px!important;box-shadow:inset 0 0 0 2px #F7F0DC,inset 0 0 0 3px #C9B183,0 8px 22px rgba(0,0,0,.5)!important;font-size:clamp(40px,10vw,64px)!important;line-height:1.05!important}
-.heroCopy p{color:#F2E6CF!important;font-size:17px!important}
-.heroMetrics{color:#D9C39A!important;font-size:12px!important}
-.heroMetrics b{color:#F2E6CF!important;font-size:13px!important}
-/* 4 — Letras visíveis de verdade (a V16.25 subiu, mas a conferência em tela disse
-   que os textos pequenos continuavam pequenos) */
-.moabDashCard small{font-size:16px!important;line-height:1.55!important}
-.moabDashCard b{font-size:22px!important}
-.moabDashCard{scroll-margin-bottom:120px!important}
+.app{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important;}
+
 .moabSearchInput{font-size:16px!important}
-.moabSearchSub{font-size:15px!important;line-height:1.5!important}
+
 .ddMotivo{font-size:16px!important;line-height:1.6!important}
-.ddEyebrow{font-size:14px!important}
+
 .ddBody h3{font-size:22px!important;line-height:1.3!important}
-#moabHomeRail .railBtn small,.railBtn small{font-size:11px!important;line-height:1.3!important}
-#moabHomeRail .railBtn span{font-size:21px!important}
-/* 5 — Modais e menus no mesmo clima: madeira escura, texto creme, títulos em bronze.
-   A ficha interna (.techNote) continua pergaminho: é o papel sobre a mesa de madeira. */
+
 .modal{background:rgba(10,6,3,.85)!important}
 .modal .sheet,.sheet{background:linear-gradient(180deg,#2B1B12,#241608 70%,#1E120A)!important;border:2px solid #8A6D2B!important;color:#F2E6CF!important;font-size:17px!important;line-height:1.55!important;box-shadow:inset 0 0 0 3px #2B1B12,inset 0 0 0 4px #8A6D2B,0 -20px 70px rgba(0,0,0,.6)!important}
 .modal .sheet h2,.sheet h2{color:#C9A86A!important}
@@ -4026,139 +3098,131 @@ body.moabDashboardHome .heroVinyl .heroCopy h2,.heroVinyl .heroCopy h2{display:i
 .moabPublicAccessNote b{color:#C9A86A!important}
 .moabPublicAccessNote small{color:#EFE6D2!important}
 .footer{color:#B09A6A!important;font-size:12px!important}
-/* Alto contraste continua valendo */
-body.highContrast .heroVinyl .heroCopy h2{background:none!important;color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;border-color:#ffeb3b!important;box-shadow:none!important}
+
 body.highContrast .modal .sheet,body.highContrast .sheet{background:#000!important;color:#fff!important}
 </style>
 
 <style id="moab-sala-fechamento-v1">
-/* V16.27 — FECHAMENTO DA SALA DO CASTELO.
-   A sala chegou na V16.26; restavam 6 defeitos vistos em tela real. A direção é a
-   mesma: a sala de um castelo — madeira escura, latão, luz de lamparina — onde se
-   ouve um vinil tomando um bom vinho. Nada de bege claro, nada de letra que some. */
-/* 1 — A frase do Moab tem que se ler. Causa: a tagline ainda carregava a cor
-   mogno escuro #2B1B12 da era do pergaminho claro (linha ~3382) sobre a madeira
-   escura. Agora é creme claro sobre a madeira: ~14,6:1 (AA folgado). */
-.heroCopy p .heroTagline,.heroTagline{color:#F2E6CF!important;text-shadow:0 1px 3px rgba(0,0,0,.65)!important}
-/* 2 — Gramofone inteiro numa tela só. Causa: a foto era larga demais (520px de
-   largura = 480px de altura) para o espaço que sobra depois do cabeçalho
-   (~1140px) e antes da barra inferior, ainda mais com a barra de endereço do
-   navegador roubando altura da viewport. Conta: viewport 1920 − cabeçalho
-   ~1110 (compactado) − barra ~90 = ~720px livres; a foto agora tem no máximo
-   400px de largura = 369px de altura (32vh = 614px não limita), e o herói
-   inteiro (foto + placa + frase + métricas ≈ 566px) cabe antes da barra.
-   Como o fundo é background-size:contain, encolher a caixa nunca corta a foto. */
-body.moabDashboardHome .heroVinyl .heroDisc,.heroVinyl .heroDisc{width:auto!important;max-width:min(400px,92%)!important;max-height:32vh!important;aspect-ratio:13/12!important;height:auto!important}
-/* Compactar o cabeçalho para dar ar à foto: menos padding no topo e no cartão
-   de instalar, menos margem entre o cartão e o selo de rede. */
-.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{padding:14px 16px 0!important}
-.moabInstallHint{margin:10px 0 6px!important;padding:12px 14px!important}
-#moabNetworkBadge{margin:2px 0 0!important}
-/* 3 — Cabeçalho e herói: UM SÓ painel. A emenda vinha do fundo em gradiente
-   (cada painel calculava o seu, e qualquer fresta mostrava o fundo do body) e
-   de sobras de margem/padding na junção. Agora os dois têm o MESMO fundo
-   sólido de madeira, a mesma borda dourada, sem sombra, sem raio separado na
-   junção, e o herói sobrepõe o cabeçalho em 2px — não há mais onde aparecer
-   uma linha. */
-.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{background:#211507!important;border:2px solid #8A6D2B!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;box-shadow:none!important;margin-bottom:0!important}
-.app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{background:#211507!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:none!important;margin-top:-2px!important}
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
+</style>
+
+<style id="moab-sala-v16-28">
+/* V16.29: consolidado em #moab-sala-consolidada-v1 — regras removidas; original preservado em git tag v16.28 */
+</style>
+<style id="moab-sala-consolidada-v1">
+/* ============ V16.29 — "CONSOLIDAÇÃO DA SALA" (2026-12-06) ============
+   O CSS da tela inicial tinha 51 blocos e ~1460 regras empilhadas desde a
+   V16.3 (pergaminho claro, mogno, bronze, gradientes de texto) — e a tela
+   renderizada já contradizia a cascata. Por decisão do Moab, esta versão
+   CONSOLIDA: 725 regras antigas de cabeçalho, herói, foto, busca, cartões,
+   Disco do Dia, trilho, botão de instalar e modal da Ficha foram REMOVIDAS
+   dos blocos antigos (ver git tag v16.28 — nada se perdeu) e substituídas
+   por este ÚNICO conjunto. Regras da casa, aprendidas na tela real:
+   (1) nunca gradiente de texto (background-clip:text) — vira tom apagado;
+   (2) nunca width:auto em caixa vazia — a caixa colapsa e a foto some;
+   (3) o pergaminho é o PAPEL dentro da sala (moldura fina da foto, placa
+   do "685 discos", campo de busca) e nunca o fundo de um cartão grande.
+   Conta de alturas (viewport ~893px CSS, barra inferior ~68px, sobram ~825px):
+   cabeçalho compactado ~266px + herói (foto 340px→313px + título + placa +
+   frase) ~527px = ~793px — cabe numa tela só.
+   Letras: por pedido do Moab, as letras AUMENTAM (nunca diminuem) — títulos
+   dos cartões 24px, descrições 17px, rótulos do trilho 10,5px. O espaço do
+   trilho vem do ícone menor (16px), do padding menor e de flex-grow maior
+   nos dois rótulos longos (Prateleira e Identificar) — sem hífen e sem
+   cortar letra. A cor dos cartões (mogno escuro, dourado, creme) está certa
+   no telefone do Moab e não muda. */
+
+/* ---------- A. A sala: madeira escura, luz de lamparina ---------- */
+html{background:#160D07!important}
+body{background:radial-gradient(ellipse 130% 55% at 50% 0%,rgba(224,178,94,.22),rgba(224,178,94,0) 62%),radial-gradient(ellipse 150% 110% at 50% 55%,rgba(0,0,0,0) 52%,rgba(0,0,0,.45) 100%),repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 2px,rgba(0,0,0,0) 2px 110px),linear-gradient(180deg,#2B1A0D,#1E120A 55%,#150C06)!important;margin:0!important}
+.app{background:transparent!important}
+
+/* ---------- B. Cabeçalho compactado: um só painel com o herói ---------- */
+.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{display:flex!important;flex-direction:column!important;align-items:center!important;background:#211507!important;border:2px solid #8A6D2B!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;box-shadow:none!important;margin:0!important;margin-bottom:0!important;padding:12px 16px 0!important;min-height:0!important}
+.mainHeader::after{display:none!important}
+.mainHeader .brand{display:flex!important;flex-direction:column!important;align-items:center!important;width:100%!important;gap:0!important;margin:0!important;margin-bottom:0!important;padding:0!important}
+.mainHeader .logo.gramophoneLogo{display:none!important}
+.mainHeader .brandCopy{margin:0!important;margin-bottom:0!important;padding:0!important;text-align:center!important}
+.mainHeader .brandCopy .eyebrow{font-size:10px!important;letter-spacing:.2em!important;color:#C9A86A!important;font-weight:800!important;margin:0 0 4px!important}
+.mainHeader .brandCopy h1{font-family:'Cinzel',Georgia,'Times New Roman',serif!important;font-size:clamp(26px,6.5vw,34px)!important;line-height:1.05!important;letter-spacing:.02em!important;font-weight:700!important;color:#E0C080!important;background:none!important;-webkit-text-fill-color:#E0C080!important;text-shadow:0 1px 0 rgba(0,0,0,.65)!important;margin:0!important}
+.mainHeader .brandCopy h1::after{content:""!important;display:block!important;height:2px!important;width:120px!important;margin:8px auto 0!important;background:#8A6D2B!important}
+.mainHeader .brandCopy .sub{color:#F2E6CF!important;font-size:13px!important;line-height:1.45!important;margin:8px auto 0!important}
 .mainHeader>*:last-child,.mainHeader .brandCopy>*:last-child{margin-bottom:0!important}
+
+/* ---------- C. Cartão de instalar + botão + selo de rede ---------- */
+.moabInstallHint,#moabInstallHint{display:block!important;margin:10px 0 6px!important;padding:12px 14px!important;background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;border-radius:14px!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
+.moabInstallHint b{color:#E0C080!important;background:none!important;-webkit-text-fill-color:#E0C080!important;font-family:'Cinzel',Georgia,serif!important}
+.moabInstallHint small{display:block!important;color:#EFE6D2!important;margin-top:4px!important;line-height:1.45!important;font-size:12px!important}
+#moabInstallBtn,#moabInstallBtn.waiting,#moabInstallBtn:disabled{display:block!important;width:100%!important;min-height:44px!important;font-size:16px!important;font-variant:small-caps!important;letter-spacing:.16em!important;font-weight:800!important;margin-top:10px!important;padding:12px 16px!important;border-radius:14px!important;background:#D9BE7A!important;color:#211507!important;border:1px solid #8A6D2B!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.6),0 4px 12px rgba(0,0,0,.4)!important;opacity:1!important;-webkit-text-fill-color:#211507!important}
+#moabNetworkBadge{margin:2px 0 0!important}
+
+/* ---------- D. Herói: madeira escura, sem emenda com o cabeçalho ---------- */
+.app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{display:grid!important;grid-template-columns:1fr!important;gap:12px!important;align-items:center!important;text-align:center!important;background:#211507!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;box-shadow:none!important;margin:0 0 16px!important;margin-top:-2px!important;padding:0 14px 22px!important;min-height:0!important;scroll-margin-bottom:140px!important;position:relative!important}
+.heroVinyl::before,.heroVinyl::after{display:none!important}
 .heroVinyl>*:first-child{margin-top:0!important}
-/* 4 — Rótulos do trilho inferior sem grudar. Causa: 11px com quebra livre
-   transbordava dos botões de ~46px e pintava por cima do vizinho
-   ("PrateleiraEstante", "IdentificaGestão"). Agora 9,5px sem tracking, com
-   hifenização em pt-BR ("Prate-leira", "Identi-ficar"), ícone menor para a
-   segunda linha caber, e overflow cortado dentro do próprio botão — um rótulo
-   nunca mais pinta por cima do outro. */
-#moabHomeRail{height:68px!important;left:6px!important;right:6px!important;padding:5px 6px!important}
-#moabHomeRail .railBtn{height:56px!important;padding:3px 1px!important;min-width:0!important;overflow:hidden!important}
-#moabHomeRail .railBtn span{font-size:19px!important;line-height:1!important;color:#E0C080!important}
-#moabHomeRail .railBtn small{font-size:9.5px!important;line-height:1.2!important;white-space:normal!important;hyphens:auto!important;overflow-wrap:break-word!important;letter-spacing:0!important;text-align:center!important;color:#EFE6D2!important}
-/* 5 — Títulos dourados dos cartões com contraste firme. Causa: o gradiente de
-   bronze da V16.23 descia até #8A6D2B (3,36:1) na base das letras. Novo
-   gradiente vai do dourado claro #E0C080 ao bronze #C9A86A: 9,6:1 a 7,4:1
-   sobre o mogno — firme em toda a letra, mantendo o relevo de metal. */
-#moabHomeDashboard .moabDashCard b,.moabDashCard b,.moabDiscoDia h3{color:#E0C080!important}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-#moabHomeDashboard .moabDashCard b,.moabDashCard b,.moabDiscoDia h3{background:linear-gradient(180deg,#F6E7B8 0%,#EED9A0 25%,#E0C080 50%,#D9BE7A 75%,#C9A86A 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:0 1px 0 rgba(0,0,0,.65),0 -1px 0 rgba(244,239,230,.16)!important}
-}
-/* 6 — Modal da Ficha: o botão "Fechar" era um retângulo bege claro porque o
-   .btn genérico ainda carregava o fundo #FAF7F0 da era do pergaminho (linha
-   ~3410); a caixa "Selecione um tópico" (.techNote) era pergaminho claro por
-   decisão da V16.25. Ambos agora são madeira escura com texto creme. */
+.heroVinyl>.heroDisc{margin-top:0!important}
+.heroDisc,body.moabDashboardHome .heroVinyl .heroDisc,.heroVinyl .heroDisc{display:block!important;width:100%!important;max-width:340px!important;aspect-ratio:13/12!important;height:auto!important;max-height:32vh!important;margin:0 auto!important;padding:6px!important;background-color:#F4EFE6!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-origin:content-box!important;border:2px solid #A67C37!important;border-radius:6px!important;box-shadow:0 10px 24px rgba(43,27,18,.18),inset 0 0 0 3px #FAF7F0,inset 0 0 0 4px #D6C7B2!important}
+.heroDisc>.heroGroove,.heroDisc>.heroLabel,.heroDisc>.heroHole,.heroDisc::before,.heroDisc::after{display:none!important}
+.heroVinyl .heroKicker,.heroVinyl .heroBadge,.heroVinyl .heroMetrics{display:none!important}
+.heroVinyl .heroCopy{text-align:center!important;padding:0!important;max-width:680px!important;margin:0 auto!important}
+.heroVinyl .heroCopy h2{display:block!important;background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#E0C080!important;color:#E0C080!important;font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(28px,6.5vw,40px)!important;line-height:1.08!important;margin:0 0 10px!important;padding:0!important;border:0!important;text-shadow:0 1px 0 rgba(0,0,0,.65)!important}
+.heroVinyl .heroCopy h2 em{color:#F2E6CF!important;font-style:italic!important;-webkit-text-fill-color:#F2E6CF!important}
+.heroVinyl .heroCopy p{color:#F2E6CF!important;font-size:17px!important;line-height:1.55!important;margin:0!important;max-width:680px!important}
+.heroCopy p .heroTagline,.heroTagline{color:#F2E6CF!important;text-shadow:0 1px 3px rgba(0,0,0,.65)!important;font-size:18px!important;line-height:1.55!important}
+.heroVinyl .heroCopy p .heroCount,.heroCount{display:inline-block!important;background:linear-gradient(180deg,#F2E8D2,#E4D2A8)!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#6B4E1A!important;color:#6B4E1A!important;border:1px solid #A67C37!important;border-radius:8px!important;padding:8px 18px!important;margin:0 6px 0 0!important;font-size:22px!important;font-weight:700!important;font-family:Georgia,serif!important}
+.heroVinyl .heroCopy p .heroCount .heroNum,.heroCount .heroNum{font-size:1.15em!important}
+
+/* ---------- E. Busca na tela inicial ---------- */
+#moabHomeSearch{margin:0 0 16px!important;max-width:none!important;padding:0!important}
+#moabHomeSearch .moabSearchCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important}
+#moabHomeSearch .moabSearchTitle{color:#E0C080!important;background:none!important;-webkit-text-fill-color:#E0C080!important;font-family:Georgia,'Times New Roman',serif!important;font-size:26px!important;line-height:1.1!important;text-align:center!important}
+#moabHomeSearch .moabSearchSub{color:#EFE6D2!important;font-size:15px!important;line-height:1.5!important}
+#moabHomeSearch .moabSearchInput{background:#F4EFE6!important;color:#2B1B12!important;border:1px solid #A67C37!important;font-size:16px!important}
+#moabHomeSearch .moabSearchInput::placeholder{color:#7A6A52!important}
+#moabHomeSearch .moabSearchInput:focus{border-color:#A67C37!important;box-shadow:0 0 0 3px rgba(166,124,55,.22)!important;outline:none!important}
+#moabHomeSearch .moabSearchBtn,#moabHomeSearch .moabAllBtn{background:linear-gradient(180deg,#D9BE7A,#B08D3E 55%,#A67C37)!important;color:#2B1B12!important;border:1px solid #7C5A20!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.55),0 4px 12px rgba(0,0,0,.35)!important}
+
+/* ---------- F. Cartões de atalho: tábuas de mogno, títulos em ouro vivo ---------- */
+#moabHomeDashboard{display:grid!important;grid-template-columns:1fr!important;gap:16px!important;margin:0 0 24px!important}
+#moabHomeDashboard .moabDashCard,.moabDashCard{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important;border:1px solid #A67C37!important;border-left:3px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),0 8px 20px rgba(43,27,18,.25)!important;color:#F4EFE6!important;scroll-margin-bottom:120px!important}
+#moabHomeDashboard .moabDashCard.blue,#moabHomeDashboard .moabDashCard.green,#moabHomeDashboard .moabDashCard.red,#moabHomeDashboard .moabDashCard.brown,#moabHomeDashboard .moabDashCard.purple,#moabHomeDashboard .moabDashCard.teal,#moabHomeDashboard .moabDashCard.loginGold,.moabDashCard.blue,.moabDashCard.green,.moabDashCard.red,.moabDashCard.brown,.moabDashCard.purple,.moabDashCard.teal,.moabDashCard.loginGold{background:linear-gradient(180deg,#3A2415,#2B1B12 55%,#241610)!important}
+#moabHomeDashboard .moabDashCard b,.moabDashCard b,.moabDiscoDia h3{color:#E0C080!important;background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#E0C080!important;text-shadow:0 1px 0 rgba(0,0,0,.7)!important}
+#moabHomeDashboard .moabDashCard b,.moabDashCard b{font-family:Georgia,'Times New Roman',serif!important;font-size:24px!important;line-height:1.25!important;font-weight:700!important;font-variant:small-caps!important;letter-spacing:.07em!important}
+.moabDashCard small{font-size:17px!important;line-height:1.55!important;color:#EFE6D2!important}
+.moabDashCard .ico{color:#C9A86A!important}
+.moabDiscoDia{background:linear-gradient(180deg,#3A2415,#2B1B12 60%,#241610)!important;border:2px solid #A67C37!important;box-shadow:inset 0 1px 0 rgba(244,239,230,.18),inset 0 0 0 3px #2B1B12,inset 0 0 0 4px #A67C37,0 10px 26px rgba(43,27,18,.22)!important}
+.moabDiscoDia img,.moabDiscoDia .ddDisc{width:140px!important;height:140px!important;flex-basis:140px!important}
+.moabDiscoDia p{color:#F4EFE6!important;font-size:15px!important;line-height:1.6!important}
+.moabDiscoDia .ddEyebrow{color:#C9A86A!important;font-size:14px!important}
+
+/* ---------- G. Trilho inferior: letras MAIORES, sem hífen e sem corte ----------
+   Os dois rótulos longos ("Prateleira", "Identificar") não cabem numa linha
+   em botões de largura igual — por isso os botões deles têm flex-grow maior
+   (seletor por onclick, estável mesmo com a inserção do botão Estante).
+   O espaço vem do ícone menor (16px) e do padding menor, nunca do texto. */
+#moabHomeRail{position:fixed!important;left:2px!important;right:2px!important;bottom:8px!important;height:60px!important;padding:5px 2px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:0!important;background:linear-gradient(180deg,#3A2415,#2B1B12)!important;border:1px solid #A67C37!important;border-radius:18px!important;box-shadow:0 -4px 18px rgba(43,27,18,.35)!important;z-index:65!important;overflow:visible!important}
+#moabHomeRail .railLogo,#moabHomeRail .railBrand,#moabHomeRail .railSpacer{display:none!important}
+#moabHomeRail .railBtn{flex:1 1 0!important;min-width:0!important;height:48px!important;padding:2px 0!important;display:grid!important;place-items:center!important;gap:1px!important;background:transparent!important;border:1px solid transparent!important;border-radius:13px!important;color:#EFE6D2!important;overflow:hidden!important;cursor:pointer!important}
+#moabHomeRail .railBtn[onclick*="prateleiras"]{flex-grow:1.45!important}
+#moabHomeRail .railBtn[onclick*="centralFotos"]{flex-grow:1.55!important}
+#moabHomeRail .railBtn span{font-size:16px!important;line-height:1!important;color:#E0C080!important}
+#moabHomeRail .railBtn small{font-size:10.5px!important;line-height:1.2!important;white-space:nowrap!important;hyphens:none!important;overflow-wrap:normal!important;word-break:normal!important;letter-spacing:0!important;text-align:center!important;color:#EFE6D2!important;max-width:100%!important}
+
+/* ---------- H. Modal da Ficha: pergaminho envelhecido, cromo escuro ---------- */
+.modal{background:rgba(10,6,3,.85)!important}
+.modal .sheet{background:linear-gradient(160deg,#E7D6AC,#D9C08C 70%,#CDB27E)!important;border:2px solid #A67C37!important;box-shadow:inset 0 0 0 3px #EFE0BC,inset 0 0 0 4px #C9B183,0 -20px 70px rgba(0,0,0,.5)!important;color:#2B1B12!important;font-size:17px!important;line-height:1.55!important}
 .modal .sheet .btn{background:linear-gradient(180deg,#3A2415,#2B1B12)!important;color:#EFE6D2!important;border:1px solid #8A6D2B!important}
 .modal .sheet .techNote{background:#241608!important;border:1px solid #5C3A21!important;color:#EFE6D2!important}
 .modal .sheet .techNote b{color:#E0C080!important}
 .modal .sheet .techNote p{color:#EFE6D2!important}
-/* Alto contraste continua valendo */
-body.highContrast .heroCopy p .heroTagline{color:#fff!important;text-shadow:none!important}
-body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDashCard b,body.highContrast .moabDiscoDia h3{background:none!important;color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important}
-body.highContrast .modal .sheet .btn{background:#000!important;color:#fff!important;border-color:#fff!important}
-body.highContrast .modal .sheet .techNote{background:#000!important;color:#fff!important}
-</style>
 
-<style id="moab-sala-v16-28">
-/* V16.28 — A FOTO VOLTA E A SALA FICA DE UMA PEÇA.
-   Direção: a sala do castelo — madeira escura, latão, luz de lamparina — onde se
-   ouve um vinil tomando um bom vinho. O pergaminho é o PAPEL dentro da sala
-   (a moldura da foto, a placa do "685 discos"), nunca o fundo. */
-/* 1 — A FOTO DO GRAMOFONE VOLTA. Causa confirmada no código: a V16.26 trocou o
-   .heroDisc para width:auto + margin:0 auto e a V16.27 manteve. Num item de grade
-   com margens automáticas, o stretch é ignorado e a largura vira fit-content;
-   a caixa está VAZIA (os filhos estão com display:none), o fit-content é zero,
-   e o aspect-ratio zera a altura — sem caixa, o background-image não tem onde
-   pintar. A V16.25 usava width:100% e a foto aparecia (763x718px medidos).
-   Correção: width:100% de volta (o max-width de 400px limita), aspect-ratio
-   13/12, max-height 32vh; a foto cabe inteira numa tela. */
-.heroDisc,body.moabDashboardHome .heroVinyl .heroDisc,.heroVinyl .heroDisc{display:block!important;width:100%!important;max-width:400px!important;aspect-ratio:13/12!important;height:auto!important;max-height:32vh!important;margin:0 auto!important;padding:10px!important;background-color:#F4EFE6!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-origin:content-box!important;border:2px solid #A67C37!important;border-radius:6px!important;box-shadow:inset 0 0 0 3px #F4EFE6,inset 0 0 0 4px #A67C37,0 10px 26px rgba(0,0,0,.45)!important}
-.heroDisc>.heroGroove,.heroDisc>.heroLabel,.heroDisc>.heroHole,.heroDisc::before,.heroDisc::after{display:none!important}
-/* 2 + 3 — CABEÇALHO E HERÓI: UM SÓ PAINEL. Auditoria feita: a cascata já dizia
-   fundo sólido #211507 nos dois, sem borda e sem raio na junção, margin-top -2px
-   — e mesmo assim a emenda persistia em tela. A causa é o que fica ATRÁS de
-   qualquer fresta: o fundo do body é um gradiente (luz de lamparina + vinheta),
-   diferente do sólido #211507 dos painéis — qualquer fresta lia como faixa.
-   Correção estrutural: os painéis viram JANELAS TRANSPARENTES sobre o ÚNICO
-   fundo da sala (o gradiente do body, contínuo por trás de tudo). Não há mais
-   dois fundos para discordar: painel e fresta mostram a mesma madeira, e a
-   moldura dourada externa continua uma só. Junção reafirmada com a maior
-   especificidade: sem raio, sem borda, sem margem, sem padding, sem sombra. */
-.app{background:transparent!important}
-.app>.mainHeader,body.moabDashboardHome .mainHeader,.mainHeader{margin:0!important;margin-bottom:0!important;padding:14px 16px 0!important;min-height:0!important;border:2px solid #8A6D2B!important;border-bottom:0!important;border-radius:22px 22px 0 0!important;background:transparent!important;box-shadow:none!important}
-.app>.heroVinyl,body.moabDashboardHome .heroVinyl,.heroVinyl{margin:0 0 16px!important;margin-top:-2px!important;padding:0 14px 22px!important;min-height:0!important;border:2px solid #8A6D2B!important;border-top:0!important;border-radius:0 0 22px 22px!important;background:transparent!important;box-shadow:none!important}
-.mainHeader>*:last-child,.mainHeader .brandCopy>*:last-child{margin-bottom:0!important}
-.heroVinyl>*:first-child{margin-top:0!important}
-.mainHeader .brand,.mainHeader .brandCopy{margin-bottom:0!important;padding-bottom:0!important}
-#moabInstallHint{margin-bottom:0!important}
-#moabNetworkBadge{margin-bottom:0!important}
-/* 4 — RÓTULOS DO TRILHO SEM HÍFEN. Causa: a V16.27 pôs hyphens:auto a 9,5px e o
-   navegador hifenizou ("Prate-leira", "Identi-ficar") — hífen já tinha sido
-   vetado pelo Moab. Correção: hifenização removida, uma linha só por rótulo
-   (nowrap), 9px. Conta: trilho com ~862px úteis / 8 botões ≈ 107px por botão;
-   "Identificar" a 9px mede ~55px — cabe com folga, sem grudar nem hifenizar. */
-#moabHomeRail .railBtn{flex:1 1 0!important;min-width:0!important;overflow:hidden!important}
-#moabHomeRail .railBtn small{font-size:9px!important;line-height:1.2!important;white-space:nowrap!important;hyphens:none!important;overflow-wrap:normal!important;word-break:normal!important;letter-spacing:0!important;text-align:center!important;color:#EFE6D2!important}
-/* 5 — TÍTULOS DOS CARTÕES EM OURO SÓLIDO. Causa: o gradiente com
-   background-clip:text não rende dourado vivo neste navegador — nas letras
-   pequenas (22px) os tons escuros da base dominam e o título lê como
-   dourado-oliva apagado. Correção: NUNCA mais gradiente de texto — cor sólida
-   dourada clara e viva #F6E7B8 (~12:1 sobre o mogno, AA) com relevo de sombra.
-   O mesmo vale para o título do cartão de instalar, que usava a mesma técnica. */
-#moabHomeDashboard .moabDashCard b,.moabDashCard b,.moabDiscoDia h3,.moabInstallHint b{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#F6E7B8!important;color:#F6E7B8!important;text-shadow:0 1px 0 rgba(0,0,0,.7),0 0 14px rgba(238,217,160,.28)!important}
-/* 6 — SELO E BOTÃO DE INSTALAR LEGÍVEIS. Causa do selo "Acervo pessoal":
-   a regra da V16.26 (.mainHeader .sub, 0,2,0) perdia para a regra antiga
-   (.mainHeader .brandCopy .sub, 0,3,0, cor #7C5A20) — especificidade vence
-   ordem. O selo ficava dourado-oliva escuro (~2,5:1) sobre a madeira.
-   Correção: mesma especificidade 0,3,0 com creme claro (~13:1). Botão:
-   gradiente dourado com texto escuro a 75% de opacidade (estado "waiting")
-   apagava a leitura — agora é latão sólido, texto escuro, opacidade total. */
-.mainHeader .brandCopy .sub{color:#F2E6CF!important;font-size:14px!important;text-shadow:0 1px 3px rgba(0,0,0,.6)!important}
-#moabInstallBtn,#moabInstallBtn.waiting{background:#D9BE7A!important;color:#211507!important;border:1px solid #8A6D2B!important;box-shadow:inset 0 1px 0 rgba(255,248,225,.6),0 4px 12px rgba(0,0,0,.4)!important;opacity:1!important;font-weight:800!important}
-/* Alto contraste continua valendo (as transparências não podem vazar para ele) */
-body.highContrast .mainHeader,body.highContrast .heroVinyl{background:#000!important;color:#fff!important;border-color:#fff!important}
-body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast .moabInstallHint b{background:none!important;color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important}
-body.highContrast .mainHeader .brandCopy .sub{color:#fff!important;text-shadow:none!important}
-body.highContrast #moabInstallBtn{background:#ffeb3b!important;color:#000!important;border-color:#ffeb3b!important}
-body.highContrast #moabHomeRail .railBtn small{color:#fff!important}
+/* ---------- I. Alto contraste (preservado) ---------- */
+body.highContrast .mainHeader,body.highContrast .heroVinyl,body.highContrast #moabHomeDashboard .moabDashCard,body.highContrast #moabHomeSearch .moabSearchCard,body.highContrast .moabDiscoDia,body.highContrast .moabInstallHint,body.highContrast #moabHomeRail{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast .mainHeader .brandCopy h1,body.highContrast .heroVinyl .heroCopy h2,body.highContrast #moabHomeDashboard .moabDashCard b,body.highContrast .moabDiscoDia h3,body.highContrast #moabHomeSearch .moabSearchTitle,body.highContrast .moabInstallHint b,body.highContrast .heroCount,body.highContrast .heroVinyl .heroCopy p .heroCount{color:#ffeb3b!important;-webkit-text-fill-color:#ffeb3b!important;text-shadow:none!important;background:none!important}
+body.highContrast .heroVinyl .heroCopy p,body.highContrast .heroTagline,body.highContrast .moabDashCard small,body.highContrast .moabDiscoDia p,body.highContrast #moabHomeSearch .moabSearchSub{color:#fff!important}
+body.highContrast #moabInstallBtn,body.highContrast #moabHomeSearch .moabSearchBtn,body.highContrast #moabHomeSearch .moabAllBtn{background:#ffeb3b!important;color:#000!important;border-color:#ffeb3b!important}
+body.highContrast .modal .sheet .btn,body.highContrast .modal .sheet .techNote{background:#000!important;color:#fff!important;border-color:#fff!important}
+body.highContrast .heroVinyl .heroCopy p .heroCount{background:#ffeb3b!important;color:#000!important;-webkit-text-fill-color:#000!important}
 </style>
 
 
