@@ -2620,6 +2620,123 @@ body.highContrast .heroTagline{color:#fff!important}
 body.highContrast #moabHomeDashboard .moabDashCard b{color:#fff!important}
 body.highContrast #moabHomeSearch .moabAllBtn{color:#ffeb3b!important}
 </style>
+<style id="moab-charme-v1">
+/* V16.15 — Charme vintage / A viagem (o Moab achou a V16.14 ainda sem o
+   charme antigo: título sem presença, logo pequeno, fonte "robótica" e
+   paleta sóbria demais). Direção dele: elegante, antigo, restrito, para
+   pessoas exigentes — como o início de uma viagem para escolher o vinil
+   certo para o momento. Inspiração na logo do gramofone: latão, mogno,
+   creme papel antigo, serifa clássica, filetes dourados.
+   LIMITE DE CLAREZA (refinamento do Moab): o vintage nunca custa
+   legibilidade — contraste WCAG AA mantido, letras em tamanho suficiente,
+   hierarquia clara (título > explicação > detalhe) e NENHUMA textura ou
+   ornamento por cima de texto. Só aparência: nada de estrutura, dados,
+   textos de função ou comportamento foi alterado.
+   Tudo dentro de @media screen para não tocar o catálogo impresso (A4). */
+@media screen{
+:root{
+  --moab-brass:#d4af37;--moab-brass2:#c9a227;--moab-mahogany:#3d1f1a;
+  --moab-wine:#2a0e14;--moab-wine2:#33141c;--moab-cream:#f5ead6;--moab-sand:#e3d3ae;
+  --bg:#2a0e14;--panel:#33141c;--panel2:#3d1f1a;--line:rgba(212,175,55,.42);
+  --text:#f5ead6;--muted:#d9c9a3;--accent:#d4af37;--accent2:#c9a227;
+  --moab-gold:#d4af37;--moab-cream2:#f5ead6;--moab-muted:#d9c9a3;--moab-line:rgba(212,175,55,.42);
+}
+/* ---------- 4. Fim da fonte "robótica": serifa clássica em tudo ----------
+   (a base era Inter/sistema — fria e técnica. Georgia é serifa feita para
+   tela: legível até em tamanho pequeno, com o espírito antigo e clássico.) */
+body{font-family:Georgia,'Times New Roman',serif!important;background:linear-gradient(180deg,#241019,#2a0e14 55%,#1c0a10)!important}
+button,input,select,textarea{font-family:Georgia,'Times New Roman',serif!important}
+.moabDecade>button small{font-family:Georgia,'Times New Roman',serif!important}
+/* ---------- 1. Título estilizado + kicker "Acervo pessoal" ----------
+   REFUTAÇÃO (lei da redundância): o eyebrow "ACERVO MUSICAL • INVENTÁRIO
+   PESSOAL" dizia o mesmo que o kicker — um só basta, então o eyebrow sai
+   e o .sub vira o selo "Acervo pessoal" em versalete dourado. */
+.mainHeader .brandCopy .eyebrow{display:none!important}
+.mainHeader .brandCopy h1{font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(38px,7vw,58px)!important;line-height:1.02!important;letter-spacing:.02em!important;color:#d4af37!important;font-weight:700!important;text-shadow:0 2px 16px rgba(0,0,0,.5)!important}
+.mainHeader .brandCopy h1::after{content:""!important;display:block!important;width:72px!important;height:2px!important;background:linear-gradient(90deg,transparent,#d4af37,transparent)!important;margin:12px auto 0!important}
+.mainHeader .brandCopy .sub{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-variant:small-caps!important;font-size:13px!important;letter-spacing:.32em!important;color:#d4af37!important;margin:10px auto 0!important;max-width:600px!important;text-align:center!important}
+@media(max-width:900px){.mainHeader .brandCopy h1{font-size:34px!important}}
+/* ---------- 5. Painel fundido em madeira envernizada (mogno → vinho) ---------- */
+body.moabDashboardHome .mainHeader{background:linear-gradient(180deg,#3d1f1a,#2a0e14)!important;border-color:rgba(212,175,55,.4)!important}
+body.moabDashboardHome .heroVinyl{background:linear-gradient(160deg,#3d1f1a 0%,#2a0e14 55%,#1c0a10 100%)!important;border-color:rgba(212,175,55,.4)!important}
+/* REFUTAÇÃO (lei figura/fundo): o sulco de vinil sobre o herói era textura
+   por cima de texto — sai. O motivo do vinil passa para o anel duplo do
+   emblema e para o brilho quente atrás dele, longe de qualquer letra. */
+body.moabDashboardHome .heroVinyl::after{display:none!important}
+body.moabDashboardHome .heroVinyl:before{background:radial-gradient(circle,rgba(212,175,55,.22),transparent 65%)!important}
+/* ---------- 2. Logo do gramofone GRANDE, peça central do herói ----------
+   REFUTAÇÃO: o disco girando é metáfora da Sala de Audição, não de um
+   emblema — uma foto girando seria ruído de movimento e feriria a clareza.
+   O gramofone fica estático, emoldurado como o rótulo central de um disco
+   (anel duplo dourado) e com brilho quente de lamparina atrás. */
+body.moabDashboardHome .heroVinyl .heroDisc{width:230px!important;height:230px!important;background-image:url('./assets/logo-gramofone.jpg')!important;background-size:cover!important;background-position:center!important;border-radius:50%!important;border:3px double #d4af37!important;outline:1px solid rgba(212,175,55,.55)!important;outline-offset:7px!important;box-shadow:0 24px 55px rgba(0,0,0,.6),0 0 60px rgba(212,175,55,.18)!important;animation:none!important;margin:0 auto 22px!important}
+body.moabDashboardHome .heroVinyl .heroDisc .heroGroove,body.moabDashboardHome .heroVinyl .heroDisc .heroLabel,body.moabDashboardHome .heroVinyl .heroDisc .heroHole{display:none!important}
+@media(max-width:900px){body.moabDashboardHome .heroVinyl .heroDisc{width:180px!important;height:180px!important}}
+@media(max-width:560px){body.moabDashboardHome .heroVinyl .heroDisc{width:190px!important;height:190px!important}}
+/* ---------- 6. A viagem: contagem e convite (cores latão + creme) ---------- */
+.heroCount{color:#d4af37!important}
+.heroTagline{color:#f5ead6!important}
+/* ---------- 3. Explicações de volta, COM HIERARQUIA (o denominador comum)
+   REFUTAÇÃO (lei da hierarquia visual): o conflito "explicação x elegância"
+   se resolve por peso visual — título protagonista (23px, dourado,
+   versalete) e explicação secundária discreta (13px, itálica, areia,
+   entrelinha 1,5). A explicação informa sem competir com o título. */
+#moabHomeDashboard .moabDashCard{background:linear-gradient(135deg,#33141c,#2a0e14)!important;border:1px solid rgba(212,175,55,.42)!important;border-left:3px solid #d4af37!important;min-height:120px!important}
+#moabHomeDashboard .moabDashCard.loginGold{background:linear-gradient(135deg,#4a2c17,#2a0e14)!important;border-color:#d4af37!important}
+#moabHomeDashboard .moabDashCard .ico{color:#d4af37!important}
+#moabHomeDashboard .moabDashCard b{color:#d4af37!important}
+#moabHomeDashboard .moabDashCard small{display:block!important;font-family:Georgia,'Times New Roman',serif!important;font-style:italic!important;font-size:13px!important;line-height:1.5!important;color:#e3d3ae!important;margin-top:6px!important}
+#moabHomeDashboard .moabDashCard:hover{border-color:#d4af37!important}
+/* ---------- Busca, botões e Disco do Dia no mesmo latão ---------- */
+#moabHomeSearch .moabSearchCard{border-color:rgba(212,175,55,.42)!important}
+#moabHomeSearch .moabSearchInput{border-color:rgba(212,175,55,.42)!important;color:#f5ead6!important;background:#241019!important}
+#moabHomeSearch .moabSearchInput::placeholder{color:#b39a7a!important}
+#moabHomeSearch .moabAllBtn{color:#d4af37!important}
+#moabHomeSearch .moabSearchTitle{color:#f5ead6!important}
+.moabNavBtn.primary{background:linear-gradient(135deg,#d4af37,#b8932a)!important;color:#241207!important;border-color:#d4af37!important}
+#moabInstallBtn{background:linear-gradient(135deg,#d4af37,#b8932a)!important;color:#241207!important;border-color:#d4af37!important}
+.moabInstallHint{border-color:rgba(212,175,55,.42)!important}
+.moabInstallHint b{color:#d4af37!important}
+.moabInstallHint small{color:#d9c9a3!important}
+.moabDiscoDia{background:linear-gradient(135deg,#3d1f1a,#2a0e14)!important;border-color:rgba(212,175,55,.42)!important}
+.moabDiscoDia .ddEyebrow{color:#d4af37!important}
+.moabDiscoDia h3{color:#f5ead6!important}
+.moabDiscoDia p{color:#e3d3ae!important}
+.moabDiscoDia .ddMotivo{color:#e3d3ae!important;font-style:italic!important}
+#moabHomeRail .railBtn small{color:#d9c9a3!important}
+#moabHomeRail .railBtn.primary{color:#d4af37!important;border-color:rgba(212,175,55,.45)!important}
+/* ---------- Alto contraste: restaura o modo de acessibilidade ---------- */
+body.highContrast .mainHeader .brandCopy h1{color:#ffeb3b!important;text-shadow:none!important}
+body.highContrast .mainHeader .brandCopy .sub{color:#ffeb3b!important}
+body.highContrast .heroCount{color:#ffeb3b!important}
+body.highContrast .heroTagline{color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard b{color:#fff!important}
+body.highContrast #moabHomeDashboard .moabDashCard small{color:#eee!important}
+body.highContrast #moabHomeDashboard .moabDashCard{border-color:#fff!important}
+body.highContrast .heroVinyl .heroDisc{border-color:#ffeb3b!important;outline-color:#ffeb3b!important;box-shadow:none!important}
+body.highContrast .moabNavBtn.primary,body.highContrast #moabInstallBtn{color:#000!important;background:#ffeb3b!important}
+}
+</style>
+<script id="moab-charme-v1-js">
+/* V16.15 — Charme vintage: tagline da viagem + kicker "Acervo pessoal".
+   cleanHome() (V16.14) reaplica o subtítulo antigo 250ms depois do load;
+   este script reaplica por cima aos 400ms e 900ms. Nenhum dado é alterado;
+   só o texto do herói e o selo do cabeçalho. */
+(function(){
+  function charmeHome(){
+    try{
+      var p=document.querySelector('.heroCopy p');
+      if(p && typeof records!=='undefined' && records && records.length){
+        p.innerHTML='<span class="heroCount"><span class="heroNum">'+records.length+'</span> discos</span><span class="heroTagline">Escolha o vinil certo para o momento.</span>';
+      }
+      var sub=document.querySelector('.mainHeader .brandCopy .sub');
+      if(sub) sub.textContent='Acervo pessoal';
+    }catch(e){}
+  }
+  function ready(fn){if(document.readyState!=='loading')fn();else document.addEventListener('DOMContentLoaded',fn);}
+  ready(function(){charmeHome();setTimeout(charmeHome,400);setTimeout(charmeHome,900);});
+})();
+</script>
 <script id="moab-imersao-v1-js">
 /* V16.9 — Sala de Audição: imersão completa no acervo.
    Estante virtual (por gênero e por década), Disco do dia, Diário de audição,
