@@ -45,7 +45,7 @@ html.moab-loading body{visibility:visible!important}html.moab-loading{background
     <h2>Uma coleção feita para ser ouvida.</h2>
     <p><span id="heroTotal">685</span> posições físicas catalogadas, preservando a história de cada disco e o prazer de redescobrir a música.</p>
     <!-- V16.47 — plaquinha de bronze do valor estimado da coleção (aprovada pelo Moab). Toca para abrir as observações do asterisco. Os números vêm de MOAB_VALOR_COLECAO (script moab-valor-colecao-v1647-js); não edite o texto aqui — troque só o objeto. -->
-    <button type="button" class="heroValuePlaque" id="moabValuePlaque" onclick="openMoabValueNotes()" aria-label="Valor estimado da coleção: R$ 10.670 a R$ 18.340, 139 de 685 precificados. Toque para ver as observações."><span class="heroValueTitle">Valor estimado da coleção *</span><span class="heroValueRange">R$ 10.670 – R$ 18.340</span><span class="heroValueCount">139 de 685 precificados</span></button>
+    <button type="button" class="heroValuePlaque" id="moabValuePlaque" onclick="openMoabValueNotes()" aria-label="Valor estimado da coleção: R$ 13.740 a R$ 23.660, 180 de 685 precificados. Toque para ver as observações."><span class="heroValueTitle">Valor estimado da coleção *</span><span class="heroValueRange">R$ 13.740 – R$ 23.660</span><span class="heroValueCount">180 de 685 precificados</span></button>
     <div class="heroMetrics"><span><b>685</b> discos</span><span><b>001–685</b> sequência física</span><span><b>Offline</b> dados e fotos</span></div>
   </div>
   <div class="heroBadge"><span>COLEÇÃO</span><strong>MOAB</strong><small>ED. 2026</small></div>
@@ -89,7 +89,7 @@ records.forEach(r=>{r.type=(Number(r.id)===1?'MENOR':'LP'); if(r.shelf==null)r.s
 let coverCache={}; try{coverCache=JSON.parse(moabStorage.getItem(KEY+'_covers')||'{}')}catch(e){}
 /* V16.33 — MIGRAÇÃO DE DADOS (autodiagnóstico, área B): telefones que abriram o app antes da V16.20 guardam em localStorage uma cópia sem as faixas do enriquecimento; moabBaseOk só confere os ids, não a atualidade — por isso a ficha do #375 mostrava "Ainda não pesquisada". Canário: o #375 só ganhou faixas na V16.20. Se o canário falhar, re-semeia a partir do BASE preservando só os campos do usuário e guarda backup pré-migração. */
 /* V16.49 — versão do app exibida em Gestão → Créditos segue AUTOMATICAMENTE a DATA_VERSION (única fonte de verdade); MOAB_APP_VERSION é derivado, nunca editar à mão. */
-const DATA_VERSION='v16.50';
+const DATA_VERSION='v16.51';
 /* V16.49 — a versão exibida em Gestão → Créditos segue AUTOMATICAMENTE a DATA_VERSION (única fonte de verdade); nunca mais editar o número exibido à mão. */
 const MOAB_APP_VERSION=DATA_VERSION.replace(/^v/,'');
 function moabDataFresh(rs){try{if(!Array.isArray(rs)||rs.length<685)return false;var b=(typeof BASE!=='undefined'?BASE:null);if(!b)return true;var cb=b.find(function(r){return Number(r.id)===375});if(!cb||!Array.isArray(cb.tracksA)||!cb.tracksA.length)return true;var c=rs.find(function(r){return Number(r.id)===375});/* V16.36 — canário #040: artista corrigido Jagner→Fagner no BASE; se a cópia guardada ainda tem o erro, migra. */var b40=b.find(function(r){return Number(r.id)===40});if(b40&&b40.artist){var c40=rs.find(function(r){return Number(r.id)===40});if(!c40||c40.artist!==b40.artist)return false;}/* V16.41 — canário #009: título corrigido Beatles Forever→Rubber Soul no BASE (lote 1); se a cópia guardada ainda tem o erro, migra. */var b9=b.find(function(r){return Number(r.id)===9});if(b9&&b9.title){var c9=rs.find(function(r){return Number(r.id)===9});if(!c9||c9.title!==b9.title)return false;}/* V16.43 — canário lote 1: capa da internet baixada para uso offline (:coverHD) ainda presa no registro esconde a foto real do exemplar; se existir em #001–#080, migra. */for(var ci=0;ci<rs.length;ci++){var cr=rs[ci];if(Number(cr.id)>=1&&Number(cr.id)<=80&&cr.coverBlobKey&&/:coverHD$/.test(cr.coverBlobKey))return false;}/* V16.44 — canário #009: link do álbum no Spotify corrigido (Rubber Soul verificado); se a cópia guardada ainda tem o link errado, migra. */var c9s=rs.find(function(r){return Number(r.id)===9});if(c9s&&c9s.spotifyAlbum!=='https://open.spotify.com/album/50o7kf2wLwVmOTVYJOTplm')return false;/* V16.45 — canários lotes 2/3: #026 retitulado Anarkophobia, #052 retitulado Works, #010 com o link do Spotify com Z, #001 com prateleira "1", #060 com valueTier "$$$$". Se a cópia guardada divergir em qualquer um, migra. */
@@ -2038,6 +2038,8 @@ function moabRefreshValuePlaque(){
     if(range) range.textContent = moabValorFmt(v.min) + ' – ' + moabValorFmt(v.max);
     var count = document.querySelector('#moabValuePlaque .heroValueCount');
     if(count) count.textContent = v.precificados + ' de ' + v.total + ' precificados';
+    var btn = document.getElementById('moabValuePlaque');
+    if(btn) btn.setAttribute('aria-label', 'Valor estimado da coleção: ' + moabValorFmt(v.min) + ' a ' + moabValorFmt(v.max) + ', ' + v.precificados + ' de ' + v.total + ' precificados. Toque para ver as observações.');
   }catch(e){}
 }
 function openMoabValueNotes(){
