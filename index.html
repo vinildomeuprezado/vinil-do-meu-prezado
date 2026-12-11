@@ -89,7 +89,7 @@ records.forEach(r=>{r.type=(Number(r.id)===1?'MENOR':'LP'); if(r.shelf==null)r.s
 let coverCache={}; try{coverCache=JSON.parse(moabStorage.getItem(KEY+'_covers')||'{}')}catch(e){}
 /* V16.33 — MIGRAÇÃO DE DADOS (autodiagnóstico, área B): telefones que abriram o app antes da V16.20 guardam em localStorage uma cópia sem as faixas do enriquecimento; moabBaseOk só confere os ids, não a atualidade — por isso a ficha do #375 mostrava "Ainda não pesquisada". Canário: o #375 só ganhou faixas na V16.20. Se o canário falhar, re-semeia a partir do BASE preservando só os campos do usuário e guarda backup pré-migração. */
 /* V16.49 — versão do app exibida em Gestão → Créditos segue AUTOMATICAMENTE a DATA_VERSION (única fonte de verdade); MOAB_APP_VERSION é derivado, nunca editar à mão. */
-const DATA_VERSION='v16.52';
+const DATA_VERSION='v16.53';
 /* V16.49 — a versão exibida em Gestão → Créditos segue AUTOMATICAMENTE a DATA_VERSION (única fonte de verdade); nunca mais editar o número exibido à mão. */
 const MOAB_APP_VERSION=DATA_VERSION.replace(/^v/,'');
 /* V16.52 — A5/M3: movimento reduzido — rolagem suave vira instantânea quando o usuário prefere. Definido aqui, no primeiro script, para existir antes de qualquer uso. */
@@ -2299,7 +2299,7 @@ window.moabRenderDiario=moabRenderDiario;
 
 /* ---------- sala de audição ---------- */
 var moabSalaId=null;
-var moabSalaTocando=false; /* V16.48 — o disco só gira no toque; o estado vive na sessão da Sala e sobrevive a re-renderizações e à ida à ficha. */
+var moabSalaTocando=true; /* V16.53 — a Sala abre com o disco girando (pedido do Moab 2026-12-11); o estado vive na sessão e sobrevive a re-renderizações e à ida à ficha. */
 function moabSalaShell(){
   var s=imEl('moabSala');
   if(s)return s;
@@ -2312,7 +2312,7 @@ function moabSalaShell(){
 }
 function moabAbrirSala(id){
   var r=imRecord(id);if(!r)return;
-  if(moabSalaId!==Number(id))moabSalaTocando=false; /* outro disco: a Sala abre com o disco parado */
+  if(moabSalaId!==Number(id))moabSalaTocando=true; /* outro disco: a Sala abre com o disco girando */
   moabSalaId=Number(id);
   var s=moabSalaShell();
   s.classList.toggle('playing',moabSalaTocando);
@@ -3093,6 +3093,8 @@ body::-webkit-scrollbar-thumb{background:var(--ouro-filete);border-radius:5px}
 .moabCloudStatus.ok{border-color:#1E6B3A}
 .moabCloudStatus.warn{border-color:var(--ouro-filete)}
 .moabCloudStatus.err{border-color:#8C2B1F}
+/* V16.53 — o <b> do status da nuvem (e-mail e perfil) herdava o creme de .moabManageItem b e ficava invisível sobre o pergaminho; volta ao texto escuro e em linha. */
+.moabManageItem .moabCloudStatus b,.moabCloudStatus b{color:var(--papel-texto);display:inline}
 .moabCloudGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .moabCloudGrid .wide{grid-column:1/-1}
 .moabCloudGrid label{display:block;font-size:var(--t-micro);color:var(--papel-rotulo);margin-bottom:4px}
